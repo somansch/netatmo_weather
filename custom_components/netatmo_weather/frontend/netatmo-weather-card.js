@@ -5404,7 +5404,9 @@
     // is what tells the layout editor that the card can be resized.
     getGridOptions() {
       const config = this._config || DEFAULTS;
-      if (config.layout === "minimal") return { columns: 12, rows: 1, min_columns: 3, min_rows: 1 };
+      // Minimal is one line where it has the room, but its devices wrap onto
+      // further lines in a narrow card: a fixed single row would cut those off.
+      if (config.layout === "minimal") return { columns: 12, rows: "auto", min_columns: 3, min_rows: 1 };
       return { columns: 12, rows: "auto", min_columns: 3, min_rows: 2 };
     }
 
@@ -8534,7 +8536,9 @@
     .kv.link:focus-visible { outline: 2px solid var(--primary-color); outline-offset: 1px; }
 
     /* One line. */
-    ha-card.layout-minimal { padding: 10px 14px; justify-content: center; }
+    /* In a sections view (which sets --row-height) one line still fills one
+       grid row, as it did while the card asked for a fixed single row. */
+    ha-card.layout-minimal { padding: 10px 14px; justify-content: center; min-height: var(--row-height, 0px); box-sizing: border-box; }
     .min { display: flex; align-items: center; gap: 12px; min-width: 0; }
     .min .brand { --mdc-icon-size: 22px; }
     .min .title { font-size: 1em; flex: 0 1 auto; min-width: 0; }
