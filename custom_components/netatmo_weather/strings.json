@@ -1,0 +1,296 @@
+{
+  "application_credentials": {
+    "description": "Create your own app at [dev.netatmo.com]({apps_url}) and enter `{redirect_url}` there as the redirect URI. Then copy its client ID and client secret into the fields below."
+  },
+  "config": {
+    "abort": {
+      "already_configured": "The integration is already set up.",
+      "authorize_url_timeout": "Netatmo did not answer in time.",
+      "missing_configuration": "No Netatmo app is stored yet. Add its client ID and secret under Application credentials.",
+      "missing_credentials": "No Netatmo app is stored yet. Add its client ID and secret under Application credentials.",
+      "no_url_available": "Home Assistant has no address Netatmo could send you back to.",
+      "oauth_error": "Netatmo sent back an answer that could not be used.",
+      "oauth_failed": "Netatmo refused the sign-in.",
+      "oauth_timeout": "Netatmo did not answer in time.",
+      "oauth_unauthorized": "Netatmo refused the sign-in.",
+      "reauth_successful": "Signed in again.",
+      "single_instance_allowed": "The integration is already set up.",
+      "user_rejected_authorize": "The sign-in was cancelled."
+    },
+    "create_entry": {
+      "default": "Signed in to Netatmo."
+    },
+    "step": {
+      "areas": {
+        "title": "Public weather areas",
+        "data": {
+          "take_over_areas": "Areas to take over"
+        },
+        "data_description": {
+          "take_over_areas": "The chosen areas of the built-in Netatmo integration keep their entity IDs, names and history."
+        }
+      },
+      "device": {
+        "title": "Device {number} of {total}: {device}",
+        "description": "{model} “{device}” from the Netatmo app.",
+        "data": {
+          "name": "Name",
+          "existing": "Existing entities"
+        },
+        "data_description": {
+          "name": "Becomes the name of the device and the start of its entity names.",
+          "existing": "The built-in Netatmo integration already has entities for this device. Taking them over switches the built-in integration off."
+        }
+      },
+      "pick_implementation": {
+        "title": "Choose the Netatmo app"
+      },
+      "reauth_confirm": {
+        "description": "Netatmo no longer accepts the stored sign-in. Sign in again.",
+        "title": "Sign in to Netatmo again"
+      },
+      "take_over": {
+        "data": {
+          "take_over": "Take over the existing entities"
+        },
+        "data_description": {
+          "take_over": "The weather entities keep their IDs, names and history. The built-in Netatmo integration is switched off for this, so other Netatmo devices in it stop until you switch it on again."
+        },
+        "description": "Netatmo did not deliver the list of devices, so they cannot be set up one by one. The built-in Netatmo integration is set up in this Home Assistant: its weather entities can be taken over as a whole.",
+        "title": "Continue the existing entities"
+      },
+      "webhook": {
+        "title": "Webhook",
+        "description": "With the webhook, Netatmo sends new values of the station to Home Assistant by itself, in addition to the regular requests. It needs an address Netatmo can reach from the internet over https.\n\nA Netatmo app only has room for a few webhook addresses. If the built-in Netatmo integration uses the same app for other devices and needs the webhook, switch the webhook off here. This can be changed later under Configure.",
+        "data": {
+          "webhook": "Use the webhook"
+        }
+      }
+    }
+  },
+  "entity": {
+    "binary_sensor": {
+      "co2_calibrating": {
+        "name": "CO₂ calibration"
+      }
+    },
+    "sensor": {
+      "absolute_pressure": {
+        "name": "Absolute pressure"
+      },
+      "api_requests": {
+        "name": "API requests in the last hour"
+      },
+      "battery_voltage": {
+        "name": "Battery voltage"
+      },
+      "date_max_temp": {
+        "name": "Time of highest temperature"
+      },
+      "date_max_wind": {
+        "name": "Time of strongest wind"
+      },
+      "date_min_temp": {
+        "name": "Time of lowest temperature"
+      },
+      "gust_angle": {
+        "name": "Gust direction"
+      },
+      "gust_strength": {
+        "name": "Gust strength"
+      },
+      "last_measurement": {
+        "name": "Last measurement"
+      },
+      "last_seen": {
+        "name": "Last seen"
+      },
+      "last_setup": {
+        "name": "Set up"
+      },
+      "max_temp": {
+        "name": "Highest temperature today"
+      },
+      "max_wind_angle": {
+        "name": "Angle of strongest wind"
+      },
+      "max_wind_strength": {
+        "name": "Strongest wind today"
+      },
+      "min_temp": {
+        "name": "Lowest temperature today"
+      },
+      "noise": {
+        "name": "Noise"
+      },
+      "oldest_measurement": {
+        "name": "Oldest measurement"
+      },
+      "pressure_trend": {
+        "name": "Pressure trend",
+        "state": {
+          "up": "Rising",
+          "stable": "Stable",
+          "down": "Falling"
+        }
+      },
+      "rain": {
+        "name": "Current precipitation"
+      },
+      "rf_strength": {
+        "name": "RF strength"
+      },
+      "stations": {
+        "name": "Stations"
+      },
+      "stations_rain": {
+        "name": "Stations with rain gauge"
+      },
+      "stations_wind": {
+        "name": "Stations with wind gauge"
+      },
+      "sum_rain_1": {
+        "name": "Precipitation last hour"
+      },
+      "sum_rain_24": {
+        "name": "Precipitation today"
+      },
+      "sum_rain_24_trend": {
+        "name": "Precipitation today trend",
+        "state": {
+          "up": "Rising",
+          "stable": "Stable",
+          "down": "Falling"
+        }
+      },
+      "temp_trend": {
+        "name": "Temperature trend",
+        "state": {
+          "up": "Rising",
+          "stable": "Stable",
+          "down": "Falling"
+        }
+      },
+      "webhook_events": {
+        "name": "Webhook events"
+      },
+      "webhook_last_event": {
+        "name": "Last webhook event"
+      },
+      "wifi_strength": {
+        "name": "Wi-Fi strength"
+      }
+    }
+  },
+  "options": {
+    "abort": {
+      "no_stations": "Netatmo has not delivered any stations for this area yet."
+    },
+    "error": {
+      "name_exists": "An area with this name already exists.",
+      "name_missing": "Enter a name."
+    },
+    "step": {
+      "add_area": {
+        "data": {
+          "area_name": "Name",
+          "location": "Area",
+          "mode": "Calculation"
+        },
+        "data_description": {
+          "area_name": "Becomes the name of the device and the start of the entity names.",
+          "location": "Public stations inside the circle are used.",
+          "mode": "How the values of several stations become one."
+        },
+        "title": "Add a public weather area"
+      },
+      "exclude_stations": {
+        "title": "Exclude stations",
+        "data": {
+          "area": "Area"
+        }
+      },
+      "init": {
+        "menu_options": {
+          "station": "Requests and webhook of the station",
+          "interval": "Update interval of the areas",
+          "add_area": "Add a public weather area",
+          "remove_area": "Remove public weather areas",
+          "exclude_stations": "Exclude stations from an area",
+          "edit_area": "Change a public weather area"
+        },
+        "title": "Settings"
+      },
+      "interval": {
+        "title": "Update interval of the areas",
+        "description": "How often Netatmo is asked for every public weather area. Every area costs one request per interval.\n\n**Your own station** has its own two intervals under “Requests and webhook of the station”.\n\n**Plan:** with the current settings the integration sends about {planned} requests an hour; the plan is made for {limit}. The areas may use {budget} of them together.\n\n**Shortest interval by number of areas:** {table}",
+        "data": {
+          "interval": "Interval"
+        }
+      },
+      "pick_stations": {
+        "title": "Exclude stations from {area}",
+        "description": "Stations reporting in this area: {total}. The nearest to your home comes first.",
+        "data": {
+          "excluded": "Excluded stations"
+        },
+        "data_description": {
+          "excluded": "Their values no longer count. Each line shows the distance from your home, place, temperature, whether the station has a rain or wind gauge, and the age of its last measurement."
+        }
+      },
+      "remove_area": {
+        "data": {
+          "weather_areas": "Areas to remove"
+        },
+        "title": "Remove public weather areas"
+      },
+      "edit_area": {
+        "title": "Change a public weather area",
+        "data": {
+          "area": "Area"
+        }
+      },
+      "change_area": {
+        "title": "Change {area}",
+        "description": "The name stays, because the entities are tied to it. Rename the device in Home Assistant if you want another one.",
+        "data": {
+          "location": "Area",
+          "mode": "Calculation"
+        },
+        "data_description": {
+          "location": "Public stations inside the circle are used. Stations you excluded stay excluded.",
+          "mode": "How the values of several stations become one."
+        }
+      },
+      "station": {
+        "title": "Requests and webhook of the station",
+        "description": "With these settings and the public weather areas the integration sends about **{planned} requests an hour**; in the last 60 minutes it sent {sent}. The plan is made for {limit} requests an hour. Nothing is held back above that: if Netatmo refuses a request as one too many, the log and a notification say so.",
+        "data": {
+          "interval_station": "Station (live values)",
+          "interval_modules": "Modules and all other values",
+          "webhook": "Use the webhook"
+        },
+        "data_description": {
+          "interval_station": "How often the station itself is asked for what it measures right now: temperature, humidity, CO₂, noise and absolute pressure. 0 switches this off.",
+          "interval_modules": "How often Netatmo is asked for everything else: the modules, rain totals, the day's extremes, trends and batteries. The modules hand their measurements on every 10 minutes, so there is nothing newer in between.",
+          "webhook": "Netatmo sends new values of the station by itself. Switch this off if the built-in Netatmo integration needs the webhook of the same Netatmo app."
+        }
+      }
+    }
+  },
+  "selector": {
+    "existing": {
+      "options": {
+        "take_over": "Take over: entity IDs, names and history stay",
+        "new": "Create new: new entity IDs, history is loaded from Netatmo"
+      }
+    },
+    "mode": {
+      "options": {
+        "avg": "Average",
+        "max": "Highest value",
+        "min": "Lowest value"
+      }
+    }
+  }
+}

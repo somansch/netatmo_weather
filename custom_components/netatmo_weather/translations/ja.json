@@ -1,0 +1,296 @@
+{
+  "application_credentials": {
+    "description": "[dev.netatmo.com]({apps_url}) で自分のアプリを作成し、リダイレクト URI に `{redirect_url}` を入力します。その後、クライアント ID とクライアントシークレットを下の欄にコピーしてください。"
+  },
+  "config": {
+    "abort": {
+      "already_configured": "この統合はすでに設定されています。",
+      "authorize_url_timeout": "Netatmo から時間内に応答がありませんでした。",
+      "missing_configuration": "Netatmo アプリがまだ登録されていません。アプリケーション認証でクライアント ID とシークレットを追加してください。",
+      "missing_credentials": "Netatmo アプリがまだ登録されていません。アプリケーション認証でクライアント ID とシークレットを追加してください。",
+      "no_url_available": "Netatmo からリダイレクトで戻るための Home Assistant のアドレスがありません。",
+      "oauth_error": "Netatmo から利用できない応答が返されました。",
+      "oauth_failed": "Netatmo がサインインを拒否しました。",
+      "oauth_timeout": "Netatmo から時間内に応答がありませんでした。",
+      "oauth_unauthorized": "Netatmo がサインインを拒否しました。",
+      "reauth_successful": "再度サインインしました。",
+      "single_instance_allowed": "この統合はすでに設定されています。",
+      "user_rejected_authorize": "サインインがキャンセルされました。"
+    },
+    "create_entry": {
+      "default": "Netatmo にサインインしました。"
+    },
+    "step": {
+      "areas": {
+        "title": "公開気象エリア",
+        "data": {
+          "take_over_areas": "引き継ぐエリア"
+        },
+        "data_description": {
+          "take_over_areas": "組み込みの Netatmo 統合から選んだエリアは、エンティティ ID、名前、履歴をそのまま保持します。"
+        }
+      },
+      "device": {
+        "title": "デバイス {number} / {total}: {device}",
+        "description": "Netatmo アプリの {model}「{device}」。",
+        "data": {
+          "name": "名前",
+          "existing": "既存のエンティティ"
+        },
+        "data_description": {
+          "name": "デバイスの名前になり、エンティティ名の先頭に付きます。",
+          "existing": "組み込みの Netatmo 統合にこのデバイスのエンティティがすでにあります。引き継ぐと組み込みの統合はオフになります。"
+        }
+      },
+      "pick_implementation": {
+        "title": "Netatmo アプリを選択"
+      },
+      "reauth_confirm": {
+        "description": "保存されているサインイン情報を Netatmo が受け付けなくなりました。もう一度サインインしてください。",
+        "title": "Netatmo に再度サインイン"
+      },
+      "take_over": {
+        "data": {
+          "take_over": "既存のエンティティを引き継ぐ"
+        },
+        "data_description": {
+          "take_over": "気象エンティティは ID、名前、履歴を保持します。そのために組み込みの Netatmo 統合はオフになり、そこにあるほかの Netatmo デバイスは、再びオンにするまで停止します。"
+        },
+        "description": "Netatmo からデバイスの一覧が届かなかったため、デバイスを 1 台ずつ設定できません。この Home Assistant には組み込みの Netatmo 統合が設定されているため、その気象エンティティをまとめて引き継げます。",
+        "title": "既存のエンティティを使い続ける"
+      },
+      "webhook": {
+        "title": "Webhook",
+        "description": "Webhook を使うと、定期的なリクエストに加えて、Netatmo がステーションの新しい値を自動的に Home Assistant へ送ります。Netatmo がインターネットから https で到達できるアドレスが必要です。\n\nNetatmo アプリに登録できる Webhook アドレスはわずかです。組み込みの Netatmo 統合が同じアプリをほかのデバイスに使っていて Webhook を必要とする場合は、ここでオフにしてください。あとから「設定」で変更できます。",
+        "data": {
+          "webhook": "Webhook を使用"
+        }
+      }
+    }
+  },
+  "entity": {
+    "binary_sensor": {
+      "co2_calibrating": {
+        "name": "CO₂ キャリブレーション"
+      }
+    },
+    "sensor": {
+      "absolute_pressure": {
+        "name": "絶対気圧"
+      },
+      "api_requests": {
+        "name": "直近 1 時間の API リクエスト"
+      },
+      "battery_voltage": {
+        "name": "バッテリー電圧"
+      },
+      "date_max_temp": {
+        "name": "最高気温の時刻"
+      },
+      "date_max_wind": {
+        "name": "最大風速の時刻"
+      },
+      "date_min_temp": {
+        "name": "最低気温の時刻"
+      },
+      "gust_angle": {
+        "name": "突風の風向"
+      },
+      "gust_strength": {
+        "name": "突風の強さ"
+      },
+      "last_measurement": {
+        "name": "最終測定"
+      },
+      "last_seen": {
+        "name": "最終確認"
+      },
+      "last_setup": {
+        "name": "セットアップ日"
+      },
+      "max_temp": {
+        "name": "今日の最高気温"
+      },
+      "max_wind_angle": {
+        "name": "最大風速の風向"
+      },
+      "max_wind_strength": {
+        "name": "今日の最大風速"
+      },
+      "min_temp": {
+        "name": "今日の最低気温"
+      },
+      "noise": {
+        "name": "騒音"
+      },
+      "oldest_measurement": {
+        "name": "最も古い測定"
+      },
+      "pressure_trend": {
+        "name": "気圧の傾向",
+        "state": {
+          "up": "上昇",
+          "stable": "安定",
+          "down": "下降"
+        }
+      },
+      "rain": {
+        "name": "現在の降水量"
+      },
+      "rf_strength": {
+        "name": "無線信号強度"
+      },
+      "stations": {
+        "name": "ステーション"
+      },
+      "stations_rain": {
+        "name": "雨量計のあるステーション"
+      },
+      "stations_wind": {
+        "name": "風速計のあるステーション"
+      },
+      "sum_rain_1": {
+        "name": "直近 1 時間の降水量"
+      },
+      "sum_rain_24": {
+        "name": "今日の降水量"
+      },
+      "sum_rain_24_trend": {
+        "name": "今日の降水量の傾向",
+        "state": {
+          "up": "上昇",
+          "stable": "安定",
+          "down": "下降"
+        }
+      },
+      "temp_trend": {
+        "name": "気温の傾向",
+        "state": {
+          "up": "上昇",
+          "stable": "安定",
+          "down": "下降"
+        }
+      },
+      "webhook_events": {
+        "name": "Webhook イベント"
+      },
+      "webhook_last_event": {
+        "name": "最後の Webhook イベント"
+      },
+      "wifi_strength": {
+        "name": "Wi-Fi 信号強度"
+      }
+    }
+  },
+  "options": {
+    "abort": {
+      "no_stations": "このエリアのステーションがまだ Netatmo から届いていません。"
+    },
+    "error": {
+      "name_exists": "この名前のエリアはすでにあります。",
+      "name_missing": "名前を入力してください。"
+    },
+    "step": {
+      "add_area": {
+        "data": {
+          "area_name": "名前",
+          "location": "エリア",
+          "mode": "計算方法"
+        },
+        "data_description": {
+          "area_name": "デバイスの名前になり、エンティティ名の先頭に付きます。",
+          "location": "円の中にある公開ステーションを使います。",
+          "mode": "複数のステーションの値を 1 つにまとめる方法です。"
+        },
+        "title": "公開気象エリアを追加"
+      },
+      "exclude_stations": {
+        "title": "ステーションを除外",
+        "data": {
+          "area": "エリア"
+        }
+      },
+      "init": {
+        "menu_options": {
+          "station": "ステーションのリクエストと Webhook",
+          "interval": "エリアの更新間隔",
+          "add_area": "公開気象エリアを追加",
+          "remove_area": "公開気象エリアを削除",
+          "exclude_stations": "エリアからステーションを除外",
+          "edit_area": "公開気象エリアを変更"
+        },
+        "title": "設定"
+      },
+      "interval": {
+        "title": "エリアの更新間隔",
+        "description": "各公開気象エリアについて Netatmo に問い合わせる頻度です。エリア 1 つにつき、間隔ごとに 1 リクエストかかります。\n\n**自分のステーション**には、「ステーションのリクエストと Webhook」に専用の 2 つの間隔があります。\n\n**計画:** 現在の設定では、統合は 1 時間に約 {planned} 件のリクエストを送り、{limit} 件を上限として計画します。エリア全体でそのうち {budget} 件を使えます。\n\n**エリア数ごとの最短間隔:** {table}",
+        "data": {
+          "interval": "間隔"
+        }
+      },
+      "pick_stations": {
+        "title": "{area} からステーションを除外",
+        "description": "このエリアでは {total} 台のステーションがデータを送信しています。自宅に近い順に並んでいます。",
+        "data": {
+          "excluded": "除外するステーション"
+        },
+        "data_description": {
+          "excluded": "これらのステーションの値は計算に含まれなくなります。各行には自宅からの距離、場所、気温、雨量計・風速計の有無、最終測定からの経過時間が表示されます。"
+        }
+      },
+      "remove_area": {
+        "data": {
+          "weather_areas": "削除するエリア"
+        },
+        "title": "公開気象エリアを削除"
+      },
+      "edit_area": {
+        "title": "公開気象エリアを変更",
+        "data": {
+          "area": "エリア"
+        }
+      },
+      "change_area": {
+        "title": "{area} を変更",
+        "description": "エンティティが名前に結び付いているため、名前は変わりません。別の名前にしたい場合は Home Assistant でデバイスの名前を変更してください。",
+        "data": {
+          "location": "エリア",
+          "mode": "計算方法"
+        },
+        "data_description": {
+          "location": "円の中にある公開ステーションを使います。除外したステーションは除外されたままです。",
+          "mode": "複数のステーションの値を 1 つにまとめる方法です。"
+        }
+      },
+      "station": {
+        "title": "ステーションのリクエストと Webhook",
+        "description": "この設定と公開気象エリアを合わせて、統合は **1 時間に約 {planned} 件のリクエスト**を送ります。直近 60 分間に送ったのは {sent} 件です。計画は 1 時間あたり {limit} 件を前提にしています。それを超えても送信は抑えられません。Netatmo が多すぎるとしてリクエストを拒否した場合は、ログと通知でお知らせします。",
+        "data": {
+          "interval_station": "ステーション (現在値)",
+          "interval_modules": "モジュールとその他すべての値",
+          "webhook": "Webhook を使用"
+        },
+        "data_description": {
+          "interval_station": "ステーション本体に現在の測定値 (気温、湿度、CO₂、騒音、絶対気圧) を問い合わせる頻度です。0 でオフになります。",
+          "interval_modules": "それ以外のすべて (モジュール、雨量の合計、1 日の最高・最低値、傾向、バッテリー) を Netatmo に問い合わせる頻度です。モジュールが測定値を渡すのは 10 分ごとなので、その間に新しい値はありません。",
+          "webhook": "Netatmo がステーションの新しい値を自動的に送ります。組み込みの Netatmo 統合が同じ Netatmo アプリの Webhook を必要とする場合はオフにしてください。"
+        }
+      }
+    }
+  },
+  "selector": {
+    "existing": {
+      "options": {
+        "take_over": "引き継ぐ: エンティティ ID、名前、履歴はそのまま",
+        "new": "新規作成: 新しいエンティティ ID、履歴は Netatmo から読み込み"
+      }
+    },
+    "mode": {
+      "options": {
+        "avg": "平均",
+        "max": "最高値",
+        "min": "最低値"
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "entity": {
+    "sensor": {
+      "api_requests": {
+        "default": "mdi:api"
+      },
+      "pressure_trend": {
+        "default": "mdi:trending-neutral",
+        "state": {
+          "up": "mdi:trending-up",
+          "stable": "mdi:trending-neutral",
+          "down": "mdi:trending-down"
+        }
+      },
+      "sum_rain_24_trend": {
+        "default": "mdi:trending-neutral",
+        "state": {
+          "up": "mdi:trending-up",
+          "stable": "mdi:trending-neutral",
+          "down": "mdi:trending-down"
+        }
+      },
+      "temp_trend": {
+        "default": "mdi:trending-neutral",
+        "state": {
+          "up": "mdi:trending-up",
+          "stable": "mdi:trending-neutral",
+          "down": "mdi:trending-down"
+        }
+      }
+    }
+  }
+}

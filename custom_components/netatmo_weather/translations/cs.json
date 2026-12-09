@@ -1,0 +1,296 @@
+{
+  "application_credentials": {
+    "description": "Vytvořte si vlastní aplikaci na [dev.netatmo.com]({apps_url}) a zadejte tam `{redirect_url}` jako adresu přesměrování (redirect URI). Poté zkopírujte její ID klienta (client ID) a tajný klíč klienta (client secret) do polí níže."
+  },
+  "config": {
+    "abort": {
+      "already_configured": "Integrace je již nastavena.",
+      "authorize_url_timeout": "Netatmo neodpovědělo včas.",
+      "missing_configuration": "Zatím není uložena žádná aplikace Netatmo. Přidejte její ID klienta a tajný klíč v části Přihlašovací údaje aplikace.",
+      "missing_credentials": "Zatím není uložena žádná aplikace Netatmo. Přidejte její ID klienta a tajný klíč v části Přihlašovací údaje aplikace.",
+      "no_url_available": "Home Assistant nemá adresu, na kterou by vás Netatmo mohlo poslat zpět.",
+      "oauth_error": "Netatmo poslalo odpověď, kterou nebylo možné použít.",
+      "oauth_failed": "Netatmo přihlášení odmítlo.",
+      "oauth_timeout": "Netatmo neodpovědělo včas.",
+      "oauth_unauthorized": "Netatmo přihlášení odmítlo.",
+      "reauth_successful": "Přihlášení bylo obnoveno.",
+      "single_instance_allowed": "Integrace je již nastavena.",
+      "user_rejected_authorize": "Přihlášení bylo zrušeno."
+    },
+    "create_entry": {
+      "default": "Přihlášeno k Netatmo."
+    },
+    "step": {
+      "areas": {
+        "title": "Veřejné oblasti počasí",
+        "data": {
+          "take_over_areas": "Oblasti k převzetí"
+        },
+        "data_description": {
+          "take_over_areas": "Vybrané oblasti vestavěné integrace Netatmo si ponechají ID entit, názvy a historii."
+        }
+      },
+      "device": {
+        "title": "Zařízení {number} z {total}: {device}",
+        "description": "{model} „{device}“ z aplikace Netatmo.",
+        "data": {
+          "name": "Název",
+          "existing": "Existující entity"
+        },
+        "data_description": {
+          "name": "Stane se názvem zařízení a začátkem názvů jeho entit.",
+          "existing": "Vestavěná integrace Netatmo už pro toto zařízení entity má. Jejich převzetí vestavěnou integraci vypne."
+        }
+      },
+      "pick_implementation": {
+        "title": "Vyberte aplikaci Netatmo"
+      },
+      "reauth_confirm": {
+        "description": "Netatmo už uložené přihlášení nepřijímá. Přihlaste se znovu.",
+        "title": "Přihlaste se k Netatmo znovu"
+      },
+      "take_over": {
+        "data": {
+          "take_over": "Převzít existující entity"
+        },
+        "data_description": {
+          "take_over": "Entity počasí si ponechají ID, názvy a historii. Vestavěná integrace Netatmo se kvůli tomu vypne, takže její ostatní zařízení Netatmo přestanou fungovat, dokud ji znovu nezapnete."
+        },
+        "description": "Netatmo nedodalo seznam zařízení, takže je nelze nastavit jedno po druhém. Vestavěná integrace Netatmo je v tomto Home Assistant nastavena: její entity počasí lze převzít najednou.",
+        "title": "Pokračovat s existujícími entitami"
+      },
+      "webhook": {
+        "title": "Webhook",
+        "description": "S webhookem posílá Netatmo nové hodnoty stanice do Home Assistant samo, navíc k pravidelným požadavkům. Je k tomu potřeba adresa, na kterou se Netatmo dostane z internetu přes https.\n\nAplikace Netatmo má místo jen na několik adres webhooku. Pokud vestavěná integrace Netatmo používá stejnou aplikaci pro jiná zařízení a webhook potřebuje, zde ho vypněte. Později to lze změnit v části Nastavit.",
+        "data": {
+          "webhook": "Používat webhook"
+        }
+      }
+    }
+  },
+  "entity": {
+    "binary_sensor": {
+      "co2_calibrating": {
+        "name": "Kalibrace CO₂"
+      }
+    },
+    "sensor": {
+      "absolute_pressure": {
+        "name": "Absolutní tlak"
+      },
+      "api_requests": {
+        "name": "Požadavky API za poslední hodinu"
+      },
+      "battery_voltage": {
+        "name": "Napětí baterie"
+      },
+      "date_max_temp": {
+        "name": "Čas nejvyšší teploty"
+      },
+      "date_max_wind": {
+        "name": "Čas nejsilnějšího větru"
+      },
+      "date_min_temp": {
+        "name": "Čas nejnižší teploty"
+      },
+      "gust_angle": {
+        "name": "Směr nárazů"
+      },
+      "gust_strength": {
+        "name": "Síla nárazů"
+      },
+      "last_measurement": {
+        "name": "Poslední měření"
+      },
+      "last_seen": {
+        "name": "Naposledy viděno"
+      },
+      "last_setup": {
+        "name": "Nastaveno"
+      },
+      "max_temp": {
+        "name": "Nejvyšší teplota dnes"
+      },
+      "max_wind_angle": {
+        "name": "Směr nejsilnějšího větru"
+      },
+      "max_wind_strength": {
+        "name": "Nejsilnější vítr dnes"
+      },
+      "min_temp": {
+        "name": "Nejnižší teplota dnes"
+      },
+      "noise": {
+        "name": "Hluk"
+      },
+      "oldest_measurement": {
+        "name": "Nejstarší měření"
+      },
+      "pressure_trend": {
+        "name": "Trend tlaku",
+        "state": {
+          "up": "Stoupá",
+          "stable": "Stabilní",
+          "down": "Klesá"
+        }
+      },
+      "rain": {
+        "name": "Aktuální srážky"
+      },
+      "rf_strength": {
+        "name": "Síla rádiového signálu"
+      },
+      "stations": {
+        "name": "Stanice"
+      },
+      "stations_rain": {
+        "name": "Stanice se srážkoměrem"
+      },
+      "stations_wind": {
+        "name": "Stanice s anemometrem"
+      },
+      "sum_rain_1": {
+        "name": "Srážky za poslední hodinu"
+      },
+      "sum_rain_24": {
+        "name": "Srážky dnes"
+      },
+      "sum_rain_24_trend": {
+        "name": "Trend srážek dnes",
+        "state": {
+          "up": "Stoupá",
+          "stable": "Stabilní",
+          "down": "Klesá"
+        }
+      },
+      "temp_trend": {
+        "name": "Trend teploty",
+        "state": {
+          "up": "Stoupá",
+          "stable": "Stabilní",
+          "down": "Klesá"
+        }
+      },
+      "webhook_events": {
+        "name": "Události webhooku"
+      },
+      "webhook_last_event": {
+        "name": "Poslední událost webhooku"
+      },
+      "wifi_strength": {
+        "name": "Síla signálu Wi-Fi"
+      }
+    }
+  },
+  "options": {
+    "abort": {
+      "no_stations": "Netatmo pro tuto oblast zatím nedodalo žádné stanice."
+    },
+    "error": {
+      "name_exists": "Oblast s tímto názvem už existuje.",
+      "name_missing": "Zadejte název."
+    },
+    "step": {
+      "add_area": {
+        "data": {
+          "area_name": "Název",
+          "location": "Oblast",
+          "mode": "Způsob výpočtu"
+        },
+        "data_description": {
+          "area_name": "Stane se názvem zařízení a začátkem názvů entit.",
+          "location": "Použijí se veřejné stanice uvnitř kruhu.",
+          "mode": "Jak se z hodnot více stanic stane jedna."
+        },
+        "title": "Přidat veřejnou oblast počasí"
+      },
+      "exclude_stations": {
+        "title": "Vyloučit stanice",
+        "data": {
+          "area": "Oblast"
+        }
+      },
+      "init": {
+        "menu_options": {
+          "station": "Požadavky a webhook stanice",
+          "interval": "Interval aktualizace oblastí",
+          "add_area": "Přidat veřejnou oblast počasí",
+          "remove_area": "Odebrat veřejné oblasti počasí",
+          "exclude_stations": "Vyloučit stanice z oblasti",
+          "edit_area": "Změnit veřejnou oblast počasí"
+        },
+        "title": "Nastavení"
+      },
+      "interval": {
+        "title": "Interval aktualizace oblastí",
+        "description": "Jak často se integrace ptá Netatmo na každou veřejnou oblast počasí. Každá oblast stojí jeden požadavek za interval.\n\n**Vaše vlastní stanice** má své dva intervaly v části „Požadavky a webhook stanice“.\n\n**Plán:** při současném nastavení je počet požadavků za hodinu asi {planned} a integrace počítá s {limit}. Oblasti jich mohou dohromady využít {budget}.\n\n**Nejkratší interval podle počtu oblastí:** {table}",
+        "data": {
+          "interval": "Interval"
+        }
+      },
+      "pick_stations": {
+        "title": "Vyloučit stanice z oblasti {area}",
+        "description": "Počet stanic hlásících v této oblasti: {total}. Seřazeny jsou od stanice nejblíže vašemu domovu.",
+        "data": {
+          "excluded": "Vyloučené stanice"
+        },
+        "data_description": {
+          "excluded": "Jejich hodnoty se už nezapočítávají. Každý řádek ukazuje vzdálenost od vašeho domova, místo, teplotu, zda má stanice srážkoměr nebo anemometr, a stáří jejího posledního měření."
+        }
+      },
+      "remove_area": {
+        "data": {
+          "weather_areas": "Oblasti k odebrání"
+        },
+        "title": "Odebrat veřejné oblasti počasí"
+      },
+      "edit_area": {
+        "title": "Změnit veřejnou oblast počasí",
+        "data": {
+          "area": "Oblast"
+        }
+      },
+      "change_area": {
+        "title": "Změnit {area}",
+        "description": "Název zůstává, protože jsou na něj navázány entity. Chcete-li jiný, přejmenujte zařízení v Home Assistant.",
+        "data": {
+          "location": "Oblast",
+          "mode": "Způsob výpočtu"
+        },
+        "data_description": {
+          "location": "Použijí se veřejné stanice uvnitř kruhu. Stanice, které jste vyloučili, zůstávají vyloučené.",
+          "mode": "Jak se z hodnot více stanic stane jedna."
+        }
+      },
+      "station": {
+        "title": "Požadavky a webhook stanice",
+        "description": "S tímto nastavením a veřejnými oblastmi počasí je počet požadavků integrace **asi {planned} za hodinu**; za posledních 60 minut: {sent}. Plán počítá s {limit} za hodinu. Nad tuto hranici se nic nezadržuje: pokud Netatmo některý požadavek odmítne jako nadbytečný, objeví se o tom záznam v protokolu a oznámení.",
+        "data": {
+          "interval_station": "Stanice (aktuální hodnoty)",
+          "interval_modules": "Moduly a všechny ostatní hodnoty",
+          "webhook": "Používat webhook"
+        },
+        "data_description": {
+          "interval_station": "Jak často se integrace ptá samotné stanice na to, co právě měří: teplotu, vlhkost, CO₂, hluk a absolutní tlak. 0 toto dotazování vypne.",
+          "interval_modules": "Jak často se integrace ptá Netatmo na vše ostatní: moduly, úhrny srážek, denní extrémy, trendy a baterie. Moduly předávají svá měření každých 10 minut, takže mezitím není nic novějšího.",
+          "webhook": "Netatmo posílá nové hodnoty stanice samo. Vypněte tuto volbu, pokud webhook téže aplikace Netatmo potřebuje vestavěná integrace Netatmo."
+        }
+      }
+    }
+  },
+  "selector": {
+    "existing": {
+      "options": {
+        "take_over": "Převzít: ID entit, názvy a historie zůstávají",
+        "new": "Vytvořit nové: nová ID entit, historie se načte z Netatmo"
+      }
+    },
+    "mode": {
+      "options": {
+        "avg": "Průměr",
+        "max": "Nejvyšší hodnota",
+        "min": "Nejnižší hodnota"
+      }
+    }
+  }
+}

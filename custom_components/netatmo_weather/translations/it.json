@@ -1,0 +1,296 @@
+{
+  "application_credentials": {
+    "description": "Crea una tua app su [dev.netatmo.com]({apps_url}) e inserisci lì `{redirect_url}` come URI di reindirizzamento. Poi copia il suo ID client e il suo segreto client nei campi qui sotto."
+  },
+  "config": {
+    "abort": {
+      "already_configured": "L'integrazione è già configurata.",
+      "authorize_url_timeout": "Netatmo non ha risposto in tempo.",
+      "missing_configuration": "Non è ancora memorizzata nessuna app Netatmo. Aggiungi il suo ID client e il suo segreto in Credenziali dell'applicazione.",
+      "missing_credentials": "Non è ancora memorizzata nessuna app Netatmo. Aggiungi il suo ID client e il suo segreto in Credenziali dell'applicazione.",
+      "no_url_available": "Home Assistant non ha un indirizzo a cui Netatmo possa rimandarti.",
+      "oauth_error": "Netatmo ha inviato una risposta inutilizzabile.",
+      "oauth_failed": "Netatmo ha rifiutato l'accesso.",
+      "oauth_timeout": "Netatmo non ha risposto in tempo.",
+      "oauth_unauthorized": "Netatmo ha rifiutato l'accesso.",
+      "reauth_successful": "Accesso eseguito di nuovo.",
+      "single_instance_allowed": "L'integrazione è già configurata.",
+      "user_rejected_authorize": "L'accesso è stato annullato."
+    },
+    "create_entry": {
+      "default": "Accesso a Netatmo eseguito."
+    },
+    "step": {
+      "areas": {
+        "title": "Aree meteo pubbliche",
+        "data": {
+          "take_over_areas": "Aree da acquisire"
+        },
+        "data_description": {
+          "take_over_areas": "Le aree scelte dell'integrazione Netatmo nativa mantengono ID entità, nomi e cronologia."
+        }
+      },
+      "device": {
+        "title": "Dispositivo {number} di {total}: {device}",
+        "description": "{model} “{device}” dall'app Netatmo.",
+        "data": {
+          "name": "Nome",
+          "existing": "Entità esistenti"
+        },
+        "data_description": {
+          "name": "Diventa il nome del dispositivo e l'inizio dei nomi delle sue entità.",
+          "existing": "L'integrazione Netatmo nativa ha già entità per questo dispositivo. Acquisirle disattiva l'integrazione nativa."
+        }
+      },
+      "pick_implementation": {
+        "title": "Scegli l'app Netatmo"
+      },
+      "reauth_confirm": {
+        "description": "Netatmo non accetta più l'accesso memorizzato. Accedi di nuovo.",
+        "title": "Accedi di nuovo a Netatmo"
+      },
+      "take_over": {
+        "data": {
+          "take_over": "Acquisisci le entità esistenti"
+        },
+        "data_description": {
+          "take_over": "Le entità meteo mantengono ID, nomi e cronologia. Per questo l'integrazione Netatmo nativa viene disattivata, quindi gli altri dispositivi Netatmo al suo interno si fermano finché non la riattivi."
+        },
+        "description": "Netatmo non ha fornito l'elenco dei dispositivi, quindi non possono essere configurati uno per uno. L'integrazione Netatmo nativa è configurata in questo Home Assistant: le sue entità meteo possono essere acquisite in blocco.",
+        "title": "Continua con le entità esistenti"
+      },
+      "webhook": {
+        "title": "Webhook",
+        "description": "Con il webhook Netatmo invia da solo i nuovi valori della stazione a Home Assistant, in aggiunta alle richieste regolari. Serve un indirizzo che Netatmo possa raggiungere da Internet tramite https.\n\nUn'app Netatmo ha spazio solo per pochi indirizzi webhook. Se l'integrazione Netatmo nativa usa la stessa app per altri dispositivi e ha bisogno del webhook, disattivalo qui. Si può cambiare in seguito in Configura.",
+        "data": {
+          "webhook": "Usa il webhook"
+        }
+      }
+    }
+  },
+  "entity": {
+    "binary_sensor": {
+      "co2_calibrating": {
+        "name": "Calibrazione CO₂"
+      }
+    },
+    "sensor": {
+      "absolute_pressure": {
+        "name": "Pressione assoluta"
+      },
+      "api_requests": {
+        "name": "Richieste API nell'ultima ora"
+      },
+      "battery_voltage": {
+        "name": "Tensione della batteria"
+      },
+      "date_max_temp": {
+        "name": "Ora della temperatura massima"
+      },
+      "date_max_wind": {
+        "name": "Ora del vento più forte"
+      },
+      "date_min_temp": {
+        "name": "Ora della temperatura minima"
+      },
+      "gust_angle": {
+        "name": "Direzione delle raffiche"
+      },
+      "gust_strength": {
+        "name": "Forza delle raffiche"
+      },
+      "last_measurement": {
+        "name": "Ultima misurazione"
+      },
+      "last_seen": {
+        "name": "Visto l'ultima volta"
+      },
+      "last_setup": {
+        "name": "Installazione"
+      },
+      "max_temp": {
+        "name": "Temperatura massima oggi"
+      },
+      "max_wind_angle": {
+        "name": "Direzione del vento più forte"
+      },
+      "max_wind_strength": {
+        "name": "Vento più forte oggi"
+      },
+      "min_temp": {
+        "name": "Temperatura minima oggi"
+      },
+      "noise": {
+        "name": "Rumore"
+      },
+      "oldest_measurement": {
+        "name": "Misurazione più vecchia"
+      },
+      "pressure_trend": {
+        "name": "Tendenza della pressione",
+        "state": {
+          "up": "In aumento",
+          "stable": "Stabile",
+          "down": "In calo"
+        }
+      },
+      "rain": {
+        "name": "Precipitazioni attuali"
+      },
+      "rf_strength": {
+        "name": "Intensità del segnale radio"
+      },
+      "stations": {
+        "name": "Stazioni"
+      },
+      "stations_rain": {
+        "name": "Stazioni con pluviometro"
+      },
+      "stations_wind": {
+        "name": "Stazioni con anemometro"
+      },
+      "sum_rain_1": {
+        "name": "Precipitazioni nell'ultima ora"
+      },
+      "sum_rain_24": {
+        "name": "Precipitazioni oggi"
+      },
+      "sum_rain_24_trend": {
+        "name": "Tendenza delle precipitazioni oggi",
+        "state": {
+          "up": "In aumento",
+          "stable": "Stabile",
+          "down": "In calo"
+        }
+      },
+      "temp_trend": {
+        "name": "Tendenza della temperatura",
+        "state": {
+          "up": "In aumento",
+          "stable": "Stabile",
+          "down": "In calo"
+        }
+      },
+      "webhook_events": {
+        "name": "Eventi webhook"
+      },
+      "webhook_last_event": {
+        "name": "Ultimo evento webhook"
+      },
+      "wifi_strength": {
+        "name": "Intensità del segnale Wi-Fi"
+      }
+    }
+  },
+  "options": {
+    "abort": {
+      "no_stations": "Netatmo non ha ancora fornito stazioni per quest'area."
+    },
+    "error": {
+      "name_exists": "Esiste già un'area con questo nome.",
+      "name_missing": "Inserisci un nome."
+    },
+    "step": {
+      "add_area": {
+        "data": {
+          "area_name": "Nome",
+          "location": "Area",
+          "mode": "Calcolo"
+        },
+        "data_description": {
+          "area_name": "Diventa il nome del dispositivo e l'inizio dei nomi delle entità.",
+          "location": "Vengono usate le stazioni pubbliche all'interno del cerchio.",
+          "mode": "Come i valori di più stazioni diventano uno solo."
+        },
+        "title": "Aggiungi un'area meteo pubblica"
+      },
+      "exclude_stations": {
+        "title": "Escludi stazioni",
+        "data": {
+          "area": "Area"
+        }
+      },
+      "init": {
+        "menu_options": {
+          "station": "Richieste e webhook della stazione",
+          "interval": "Intervallo di aggiornamento delle aree",
+          "add_area": "Aggiungi un'area meteo pubblica",
+          "remove_area": "Rimuovi aree meteo pubbliche",
+          "exclude_stations": "Escludi stazioni da un'area",
+          "edit_area": "Modifica un'area meteo pubblica"
+        },
+        "title": "Impostazioni"
+      },
+      "interval": {
+        "title": "Intervallo di aggiornamento delle aree",
+        "description": "Ogni quanto Netatmo viene interrogato per ogni area meteo pubblica. Ogni area costa una richiesta per intervallo.\n\n**La tua stazione** ha i suoi due intervalli in “Richieste e webhook della stazione”.\n\n**Piano:** con le impostazioni attuali l'integrazione invia circa {planned} richieste all'ora; il piano è pensato per {limit}. Le aree possono usarne {budget} in tutto.\n\n**Intervallo più breve per numero di aree:** {table}",
+        "data": {
+          "interval": "Intervallo"
+        }
+      },
+      "pick_stations": {
+        "title": "Escludi stazioni da {area}",
+        "description": "Stazioni che trasmettono in quest'area: {total}, elencate a partire dalla più vicina a casa tua.",
+        "data": {
+          "excluded": "Stazioni escluse"
+        },
+        "data_description": {
+          "excluded": "I loro valori non contano più. Ogni riga mostra la distanza da casa tua, il luogo, la temperatura, se la stazione ha un pluviometro o un anemometro e l'età della sua ultima misurazione."
+        }
+      },
+      "remove_area": {
+        "data": {
+          "weather_areas": "Aree da rimuovere"
+        },
+        "title": "Rimuovi aree meteo pubbliche"
+      },
+      "edit_area": {
+        "title": "Modifica un'area meteo pubblica",
+        "data": {
+          "area": "Area"
+        }
+      },
+      "change_area": {
+        "title": "Modifica {area}",
+        "description": "Il nome rimane, perché le entità vi sono legate. Rinomina il dispositivo in Home Assistant se ne vuoi un altro.",
+        "data": {
+          "location": "Area",
+          "mode": "Calcolo"
+        },
+        "data_description": {
+          "location": "Vengono usate le stazioni pubbliche all'interno del cerchio. Le stazioni che hai escluso restano escluse.",
+          "mode": "Come i valori di più stazioni diventano uno solo."
+        }
+      },
+      "station": {
+        "title": "Richieste e webhook della stazione",
+        "description": "Con queste impostazioni e le aree meteo pubbliche l'integrazione invia circa **{planned} richieste all'ora**; negli ultimi 60 minuti: {sent}. Il piano è pensato per {limit} richieste all'ora. Oltre questo valore nulla viene trattenuto: se Netatmo rifiuta una richiesta perché è una di troppo, lo segnalano il registro e una notifica.",
+        "data": {
+          "interval_station": "Stazione (valori in tempo reale)",
+          "interval_modules": "Moduli e tutti gli altri valori",
+          "webhook": "Usa il webhook"
+        },
+        "data_description": {
+          "interval_station": "Ogni quanto viene chiesto alla stazione stessa cosa misura in questo momento: temperatura, umidità, CO₂, rumore e pressione assoluta. 0 disattiva questa richiesta.",
+          "interval_modules": "Ogni quanto viene chiesto a Netatmo tutto il resto: i moduli, le precipitazioni cumulate, gli estremi del giorno, le tendenze e le batterie. I moduli trasmettono le loro misurazioni ogni 10 minuti, quindi nel frattempo non c'è nulla di più recente.",
+          "webhook": "Netatmo invia da solo i nuovi valori della stazione. Disattiva questa opzione se l'integrazione Netatmo nativa ha bisogno del webhook della stessa app Netatmo."
+        }
+      }
+    }
+  },
+  "selector": {
+    "existing": {
+      "options": {
+        "take_over": "Acquisisci: ID entità, nomi e cronologia restano",
+        "new": "Crea nuove: nuovi ID entità, la cronologia viene caricata da Netatmo"
+      }
+    },
+    "mode": {
+      "options": {
+        "avg": "Media",
+        "max": "Valore più alto",
+        "min": "Valore più basso"
+      }
+    }
+  }
+}

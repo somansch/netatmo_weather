@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.vscode/
+.idea/
+*.zip
+.DS_Store
+.claude/
+
+# agent skills (npx skills)
+.agents/
+skills-lock.json
+
+# test helpers and icon sources, not part of the integration
+dev/

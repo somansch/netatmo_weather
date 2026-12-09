@@ -1,0 +1,296 @@
+{
+  "application_credentials": {
+    "description": "Maak een eigen app aan op [dev.netatmo.com]({apps_url}) en vul daar `{redirect_url}` in als redirect-URI. Kopieer daarna de client-ID en het client-secret naar de velden hieronder."
+  },
+  "config": {
+    "abort": {
+      "already_configured": "De integratie is al ingesteld.",
+      "authorize_url_timeout": "Netatmo heeft niet op tijd geantwoord.",
+      "missing_configuration": "Er is nog geen Netatmo-app opgeslagen. Voeg de client-ID en het client-secret toe onder Toegangsgegevens voor applicaties.",
+      "missing_credentials": "Er is nog geen Netatmo-app opgeslagen. Voeg de client-ID en het client-secret toe onder Toegangsgegevens voor applicaties.",
+      "no_url_available": "Home Assistant heeft geen adres waarnaar Netatmo je kan terugsturen.",
+      "oauth_error": "Netatmo stuurde een antwoord terug dat niet bruikbaar was.",
+      "oauth_failed": "Netatmo heeft de aanmelding geweigerd.",
+      "oauth_timeout": "Netatmo heeft niet op tijd geantwoord.",
+      "oauth_unauthorized": "Netatmo heeft de aanmelding geweigerd.",
+      "reauth_successful": "Opnieuw aangemeld.",
+      "single_instance_allowed": "De integratie is al ingesteld.",
+      "user_rejected_authorize": "De aanmelding is geannuleerd."
+    },
+    "create_entry": {
+      "default": "Aangemeld bij Netatmo."
+    },
+    "step": {
+      "areas": {
+        "title": "Openbare weergebieden",
+        "data": {
+          "take_over_areas": "Over te nemen gebieden"
+        },
+        "data_description": {
+          "take_over_areas": "De gekozen gebieden van de ingebouwde Netatmo-integratie behouden hun entiteits-ID's, namen en geschiedenis."
+        }
+      },
+      "device": {
+        "title": "Apparaat {number} van {total}: {device}",
+        "description": "{model} “{device}” uit de Netatmo-app.",
+        "data": {
+          "name": "Naam",
+          "existing": "Bestaande entiteiten"
+        },
+        "data_description": {
+          "name": "Wordt de naam van het apparaat en het begin van de entiteitsnamen.",
+          "existing": "De ingebouwde Netatmo-integratie heeft al entiteiten voor dit apparaat. Als je ze overneemt, wordt de ingebouwde integratie uitgeschakeld."
+        }
+      },
+      "pick_implementation": {
+        "title": "Kies de Netatmo-app"
+      },
+      "reauth_confirm": {
+        "description": "Netatmo accepteert de opgeslagen aanmelding niet meer. Meld je opnieuw aan.",
+        "title": "Opnieuw aanmelden bij Netatmo"
+      },
+      "take_over": {
+        "data": {
+          "take_over": "De bestaande entiteiten overnemen"
+        },
+        "data_description": {
+          "take_over": "De weerentiteiten behouden hun ID's, namen en geschiedenis. Daarvoor wordt de ingebouwde Netatmo-integratie uitgeschakeld, dus andere Netatmo-apparaten daarin stoppen tot je de integratie weer inschakelt."
+        },
+        "description": "Netatmo heeft de lijst met apparaten niet geleverd, dus ze kunnen niet één voor één worden ingesteld. De ingebouwde Netatmo-integratie is in deze Home Assistant ingesteld: de weerentiteiten ervan kunnen in hun geheel worden overgenomen.",
+        "title": "De bestaande entiteiten voortzetten"
+      },
+      "webhook": {
+        "title": "Webhook",
+        "description": "Met de webhook stuurt Netatmo nieuwe waarden van het station uit zichzelf naar Home Assistant, naast de gewone verzoeken. Daarvoor is een adres nodig dat Netatmo vanaf internet via https kan bereiken.\n\nEen Netatmo-app heeft maar ruimte voor een paar webhookadressen. Als de ingebouwde Netatmo-integratie dezelfde app voor andere apparaten gebruikt en de webhook nodig heeft, schakel hem dan hier uit. Je kunt dit later wijzigen onder Configureer.",
+        "data": {
+          "webhook": "De webhook gebruiken"
+        }
+      }
+    }
+  },
+  "entity": {
+    "binary_sensor": {
+      "co2_calibrating": {
+        "name": "CO₂-kalibratie"
+      }
+    },
+    "sensor": {
+      "absolute_pressure": {
+        "name": "Absolute luchtdruk"
+      },
+      "api_requests": {
+        "name": "API-verzoeken in het afgelopen uur"
+      },
+      "battery_voltage": {
+        "name": "Batterijspanning"
+      },
+      "date_max_temp": {
+        "name": "Tijdstip van de hoogste temperatuur"
+      },
+      "date_max_wind": {
+        "name": "Tijdstip van de sterkste wind"
+      },
+      "date_min_temp": {
+        "name": "Tijdstip van de laagste temperatuur"
+      },
+      "gust_angle": {
+        "name": "Richting van de windstoten"
+      },
+      "gust_strength": {
+        "name": "Sterkte van de windstoten"
+      },
+      "last_measurement": {
+        "name": "Laatste meting"
+      },
+      "last_seen": {
+        "name": "Laatst gezien"
+      },
+      "last_setup": {
+        "name": "Ingesteld"
+      },
+      "max_temp": {
+        "name": "Hoogste temperatuur vandaag"
+      },
+      "max_wind_angle": {
+        "name": "Hoek van de sterkste wind"
+      },
+      "max_wind_strength": {
+        "name": "Sterkste wind vandaag"
+      },
+      "min_temp": {
+        "name": "Laagste temperatuur vandaag"
+      },
+      "noise": {
+        "name": "Geluid"
+      },
+      "oldest_measurement": {
+        "name": "Oudste meting"
+      },
+      "pressure_trend": {
+        "name": "Luchtdruktrend",
+        "state": {
+          "up": "Stijgend",
+          "stable": "Stabiel",
+          "down": "Dalend"
+        }
+      },
+      "rain": {
+        "name": "Huidige neerslag"
+      },
+      "rf_strength": {
+        "name": "Sterkte radiosignaal"
+      },
+      "stations": {
+        "name": "Stations"
+      },
+      "stations_rain": {
+        "name": "Stations met regenmeter"
+      },
+      "stations_wind": {
+        "name": "Stations met windmeter"
+      },
+      "sum_rain_1": {
+        "name": "Neerslag afgelopen uur"
+      },
+      "sum_rain_24": {
+        "name": "Neerslag vandaag"
+      },
+      "sum_rain_24_trend": {
+        "name": "Trend neerslag vandaag",
+        "state": {
+          "up": "Stijgend",
+          "stable": "Stabiel",
+          "down": "Dalend"
+        }
+      },
+      "temp_trend": {
+        "name": "Temperatuurtrend",
+        "state": {
+          "up": "Stijgend",
+          "stable": "Stabiel",
+          "down": "Dalend"
+        }
+      },
+      "webhook_events": {
+        "name": "Webhookgebeurtenissen"
+      },
+      "webhook_last_event": {
+        "name": "Laatste webhookgebeurtenis"
+      },
+      "wifi_strength": {
+        "name": "Sterkte wifi-signaal"
+      }
+    }
+  },
+  "options": {
+    "abort": {
+      "no_stations": "Netatmo heeft voor dit gebied nog geen stations geleverd."
+    },
+    "error": {
+      "name_exists": "Er bestaat al een gebied met deze naam.",
+      "name_missing": "Vul een naam in."
+    },
+    "step": {
+      "add_area": {
+        "data": {
+          "area_name": "Naam",
+          "location": "Gebied",
+          "mode": "Berekening"
+        },
+        "data_description": {
+          "area_name": "Wordt de naam van het apparaat en het begin van de entiteitsnamen.",
+          "location": "Openbare stations binnen de cirkel worden gebruikt.",
+          "mode": "Hoe de waarden van meerdere stations één waarde worden."
+        },
+        "title": "Openbaar weergebied toevoegen"
+      },
+      "exclude_stations": {
+        "title": "Stations uitsluiten",
+        "data": {
+          "area": "Gebied"
+        }
+      },
+      "init": {
+        "menu_options": {
+          "station": "Verzoeken en webhook van het station",
+          "interval": "Update-interval van de gebieden",
+          "add_area": "Openbaar weergebied toevoegen",
+          "remove_area": "Openbare weergebieden verwijderen",
+          "exclude_stations": "Stations uitsluiten van een gebied",
+          "edit_area": "Openbaar weergebied wijzigen"
+        },
+        "title": "Instellingen"
+      },
+      "interval": {
+        "title": "Update-interval van de gebieden",
+        "description": "Hoe vaak Netatmo voor elk openbaar weergebied wordt bevraagd. Elk gebied kost één verzoek per interval.\n\n**Je eigen station** heeft zijn eigen twee intervallen onder “Verzoeken en webhook van het station”.\n\n**Plan:** met de huidige instellingen stuurt de integratie ongeveer {planned} verzoeken per uur en gaat ze uit van {limit}. De gebieden mogen er samen {budget} gebruiken.\n\n**Kortste interval per aantal gebieden:** {table}",
+        "data": {
+          "interval": "Interval"
+        }
+      },
+      "pick_stations": {
+        "title": "Stations uitsluiten van {area}",
+        "description": "Stations die zich in dit gebied melden: {total}. De dichtstbijzijnde bij je huis staat bovenaan.",
+        "data": {
+          "excluded": "Uitgesloten stations"
+        },
+        "data_description": {
+          "excluded": "Hun waarden tellen niet meer mee. Elke regel toont de afstand tot je huis, de plaats, de temperatuur, of het station een regen- of windmeter heeft, en hoe oud de laatste meting is."
+        }
+      },
+      "remove_area": {
+        "data": {
+          "weather_areas": "Te verwijderen gebieden"
+        },
+        "title": "Openbare weergebieden verwijderen"
+      },
+      "edit_area": {
+        "title": "Openbaar weergebied wijzigen",
+        "data": {
+          "area": "Gebied"
+        }
+      },
+      "change_area": {
+        "title": "{area} wijzigen",
+        "description": "De naam blijft, omdat de entiteiten eraan vastzitten. Hernoem het apparaat in Home Assistant als je een andere naam wilt.",
+        "data": {
+          "location": "Gebied",
+          "mode": "Berekening"
+        },
+        "data_description": {
+          "location": "Openbare stations binnen de cirkel worden gebruikt. Stations die je hebt uitgesloten, blijven uitgesloten.",
+          "mode": "Hoe de waarden van meerdere stations één waarde worden."
+        }
+      },
+      "station": {
+        "title": "Verzoeken en webhook van het station",
+        "description": "Met deze instellingen en de openbare weergebieden stuurt de integratie ongeveer **{planned} verzoeken per uur**; in de afgelopen 60 minuten waren het er {sent}. Het plan gaat uit van {limit} verzoeken per uur. Daarboven wordt niets tegengehouden: als Netatmo een verzoek weigert omdat het er te veel zijn, staat dat in de logboeken en in een notificatie.",
+        "data": {
+          "interval_station": "Station (live-waarden)",
+          "interval_modules": "Modules en alle andere waarden",
+          "webhook": "De webhook gebruiken"
+        },
+        "data_description": {
+          "interval_station": "Hoe vaak het station zelf wordt gevraagd wat het op dit moment meet: temperatuur, luchtvochtigheid, CO₂, geluid en absolute luchtdruk. 0 schakelt dit uit.",
+          "interval_modules": "Hoe vaak Netatmo om al het andere wordt gevraagd: de modules, regensommen, de uitersten van de dag, trends en batterijen. De modules geven hun metingen elke 10 minuten door, dus tussendoor is er niets nieuwers.",
+          "webhook": "Netatmo stuurt nieuwe waarden van het station uit zichzelf. Schakel dit uit als de ingebouwde Netatmo-integratie de webhook van dezelfde Netatmo-app nodig heeft."
+        }
+      }
+    }
+  },
+  "selector": {
+    "existing": {
+      "options": {
+        "take_over": "Overnemen: entiteits-ID's, namen en geschiedenis blijven",
+        "new": "Nieuw aanmaken: nieuwe entiteits-ID's, de geschiedenis wordt uit Netatmo geladen"
+      }
+    },
+    "mode": {
+      "options": {
+        "avg": "Gemiddelde",
+        "max": "Hoogste waarde",
+        "min": "Laagste waarde"
+      }
+    }
+  }
+}

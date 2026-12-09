@@ -1,0 +1,296 @@
+{
+  "application_credentials": {
+    "description": "在 [dev.netatmo.com]({apps_url}) 创建你自己的应用，并在其中填入 `{redirect_url}` 作为重定向 URI。然后把它的客户端 ID 和客户端密钥复制到下面的输入框中。"
+  },
+  "config": {
+    "abort": {
+      "already_configured": "此集成已设置。",
+      "authorize_url_timeout": "Netatmo 未及时响应。",
+      "missing_configuration": "尚未保存 Netatmo 应用。请在应用程序凭据中添加它的客户端 ID 和密钥。",
+      "missing_credentials": "尚未保存 Netatmo 应用。请在应用程序凭据中添加它的客户端 ID 和密钥。",
+      "no_url_available": "Home Assistant 没有可供 Netatmo 将你重定向回来的地址。",
+      "oauth_error": "Netatmo 返回了无法使用的响应。",
+      "oauth_failed": "Netatmo 拒绝了登录。",
+      "oauth_timeout": "Netatmo 未及时响应。",
+      "oauth_unauthorized": "Netatmo 拒绝了登录。",
+      "reauth_successful": "已重新登录。",
+      "single_instance_allowed": "此集成已设置。",
+      "user_rejected_authorize": "登录已取消。"
+    },
+    "create_entry": {
+      "default": "已登录 Netatmo。"
+    },
+    "step": {
+      "areas": {
+        "title": "公共气象区域",
+        "data": {
+          "take_over_areas": "要接管的区域"
+        },
+        "data_description": {
+          "take_over_areas": "从内置 Netatmo 集成中选中的区域会保留其实体 ID、名称和历史记录。"
+        }
+      },
+      "device": {
+        "title": "设备 {number}/{total}：{device}",
+        "description": "来自 Netatmo 应用的{model}“{device}”。",
+        "data": {
+          "name": "名称",
+          "existing": "现有实体"
+        },
+        "data_description": {
+          "name": "将成为设备的名称和其实体名称的开头。",
+          "existing": "内置 Netatmo 集成中已有此设备的实体。接管它们会关闭内置集成。"
+        }
+      },
+      "pick_implementation": {
+        "title": "选择 Netatmo 应用"
+      },
+      "reauth_confirm": {
+        "description": "Netatmo 不再接受已保存的登录信息。请重新登录。",
+        "title": "重新登录 Netatmo"
+      },
+      "take_over": {
+        "data": {
+          "take_over": "接管现有实体"
+        },
+        "data_description": {
+          "take_over": "气象实体会保留 ID、名称和历史记录。为此内置 Netatmo 集成会被关闭，其中的其他 Netatmo 设备将停止工作，直到你重新开启它。"
+        },
+        "description": "Netatmo 没有提供设备列表，因此无法逐个设置设备。此 Home Assistant 中已设置内置 Netatmo 集成，可以整体接管其气象实体。",
+        "title": "继续使用现有实体"
+      },
+      "webhook": {
+        "title": "Webhook",
+        "description": "使用 webhook 后，除了定期请求之外，Netatmo 还会主动把气象站的新数值发送给 Home Assistant。这需要一个 Netatmo 能从互联网通过 https 访问的地址。\n\n一个 Netatmo 应用只能容纳少量 webhook 地址。如果内置 Netatmo 集成把同一个应用用于其他设备并且需要 webhook，请在这里将其关闭。之后可以在“配置”中更改。",
+        "data": {
+          "webhook": "使用 webhook"
+        }
+      }
+    }
+  },
+  "entity": {
+    "binary_sensor": {
+      "co2_calibrating": {
+        "name": "CO₂ 校准"
+      }
+    },
+    "sensor": {
+      "absolute_pressure": {
+        "name": "绝对气压"
+      },
+      "api_requests": {
+        "name": "过去一小时的 API 请求"
+      },
+      "battery_voltage": {
+        "name": "电池电压"
+      },
+      "date_max_temp": {
+        "name": "最高温度时间"
+      },
+      "date_max_wind": {
+        "name": "最大风速时间"
+      },
+      "date_min_temp": {
+        "name": "最低温度时间"
+      },
+      "gust_angle": {
+        "name": "阵风风向"
+      },
+      "gust_strength": {
+        "name": "阵风强度"
+      },
+      "last_measurement": {
+        "name": "上次测量"
+      },
+      "last_seen": {
+        "name": "上次在线"
+      },
+      "last_setup": {
+        "name": "安装时间"
+      },
+      "max_temp": {
+        "name": "今日最高温度"
+      },
+      "max_wind_angle": {
+        "name": "最大风速风向"
+      },
+      "max_wind_strength": {
+        "name": "今日最大风速"
+      },
+      "min_temp": {
+        "name": "今日最低温度"
+      },
+      "noise": {
+        "name": "噪音"
+      },
+      "oldest_measurement": {
+        "name": "最早的测量"
+      },
+      "pressure_trend": {
+        "name": "气压趋势",
+        "state": {
+          "up": "上升",
+          "stable": "稳定",
+          "down": "下降"
+        }
+      },
+      "rain": {
+        "name": "当前降水量"
+      },
+      "rf_strength": {
+        "name": "无线信号强度"
+      },
+      "stations": {
+        "name": "气象站"
+      },
+      "stations_rain": {
+        "name": "带雨量计的气象站"
+      },
+      "stations_wind": {
+        "name": "带风速计的气象站"
+      },
+      "sum_rain_1": {
+        "name": "过去一小时降水量"
+      },
+      "sum_rain_24": {
+        "name": "今日降水量"
+      },
+      "sum_rain_24_trend": {
+        "name": "今日降水量趋势",
+        "state": {
+          "up": "上升",
+          "stable": "稳定",
+          "down": "下降"
+        }
+      },
+      "temp_trend": {
+        "name": "温度趋势",
+        "state": {
+          "up": "上升",
+          "stable": "稳定",
+          "down": "下降"
+        }
+      },
+      "webhook_events": {
+        "name": "Webhook 事件"
+      },
+      "webhook_last_event": {
+        "name": "上次 webhook 事件"
+      },
+      "wifi_strength": {
+        "name": "Wi-Fi 信号强度"
+      }
+    }
+  },
+  "options": {
+    "abort": {
+      "no_stations": "Netatmo 尚未提供此区域的任何气象站。"
+    },
+    "error": {
+      "name_exists": "已存在同名的区域。",
+      "name_missing": "请输入名称。"
+    },
+    "step": {
+      "add_area": {
+        "data": {
+          "area_name": "名称",
+          "location": "区域",
+          "mode": "计算方式"
+        },
+        "data_description": {
+          "area_name": "将成为设备的名称和实体名称的开头。",
+          "location": "使用圆圈内的公共气象站。",
+          "mode": "如何把多个气象站的数值合并为一个。"
+        },
+        "title": "添加公共气象区域"
+      },
+      "exclude_stations": {
+        "title": "排除气象站",
+        "data": {
+          "area": "区域"
+        }
+      },
+      "init": {
+        "menu_options": {
+          "station": "气象站的请求和 webhook",
+          "interval": "区域的更新间隔",
+          "add_area": "添加公共气象区域",
+          "remove_area": "移除公共气象区域",
+          "exclude_stations": "从区域中排除气象站",
+          "edit_area": "更改公共气象区域"
+        },
+        "title": "设置"
+      },
+      "interval": {
+        "title": "区域的更新间隔",
+        "description": "每隔多久向 Netatmo 查询一次每个公共气象区域。每个区域每个间隔消耗一次请求。\n\n**你自己的气象站**在“气象站的请求和 webhook”中另有两个间隔。\n\n**计划**：按当前设置，集成每小时发送约 {planned} 次请求，并按 {limit} 次来计划。各区域合计可使用其中的 {budget} 次。\n\n**按区域数量计算的最短间隔**：{table}",
+        "data": {
+          "interval": "间隔"
+        }
+      },
+      "pick_stations": {
+        "title": "从 {area} 中排除气象站",
+        "description": "此区域内有 {total} 个气象站在上报，按离你家由近到远排列。",
+        "data": {
+          "excluded": "已排除的气象站"
+        },
+        "data_description": {
+          "excluded": "它们的数值不再计入。每行显示离你家的距离、地点、温度、该气象站是否带雨量计或风速计，以及上次测量距今多久。"
+        }
+      },
+      "remove_area": {
+        "data": {
+          "weather_areas": "要移除的区域"
+        },
+        "title": "移除公共气象区域"
+      },
+      "edit_area": {
+        "title": "更改公共气象区域",
+        "data": {
+          "area": "区域"
+        }
+      },
+      "change_area": {
+        "title": "更改 {area}",
+        "description": "名称保持不变，因为实体与它绑定。如果想换个名称，请在 Home Assistant 中重命名设备。",
+        "data": {
+          "location": "区域",
+          "mode": "计算方式"
+        },
+        "data_description": {
+          "location": "使用圆圈内的公共气象站。你已排除的气象站仍保持排除。",
+          "mode": "如何把多个气象站的数值合并为一个。"
+        }
+      },
+      "station": {
+        "title": "气象站的请求和 webhook",
+        "description": "按这些设置加上公共气象区域，集成**每小时发送约 {planned} 次请求**；过去 60 分钟内已发送 {sent} 次。计划按每小时 {limit} 次请求制定。超出后不会拦截任何请求：如果 Netatmo 因请求过多而拒绝，日志和通知中会提示。",
+        "data": {
+          "interval_station": "气象站（实时值）",
+          "interval_modules": "模块和所有其他数值",
+          "webhook": "使用 webhook"
+        },
+        "data_description": {
+          "interval_station": "每隔多久向气象站本身查询它此刻的测量值：温度、湿度、CO₂、噪音和绝对气压。0 表示关闭。",
+          "interval_modules": "每隔多久向 Netatmo 查询其余所有内容：模块、降雨总量、当日极值、趋势和电池。模块每 10 分钟上传一次测量值，因此其间不会有更新的数据。",
+          "webhook": "Netatmo 主动发送气象站的新数值。如果内置 Netatmo 集成需要同一个 Netatmo 应用的 webhook，请将其关闭。"
+        }
+      }
+    }
+  },
+  "selector": {
+    "existing": {
+      "options": {
+        "take_over": "接管：实体 ID、名称和历史记录保留",
+        "new": "新建：新的实体 ID，历史记录从 Netatmo 加载"
+      }
+    },
+    "mode": {
+      "options": {
+        "avg": "平均值",
+        "max": "最高值",
+        "min": "最低值"
+      }
+    }
+  }
+}

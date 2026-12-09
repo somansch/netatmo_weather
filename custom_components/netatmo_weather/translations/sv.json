@@ -1,0 +1,296 @@
+{
+  "application_credentials": {
+    "description": "Skapa en egen app på [dev.netatmo.com]({apps_url}) och ange `{redirect_url}` där som omdirigerings-URI. Kopiera sedan appens klient-ID och klienthemlighet till fälten nedan."
+  },
+  "config": {
+    "abort": {
+      "already_configured": "Integrationen är redan konfigurerad.",
+      "authorize_url_timeout": "Netatmo svarade inte i tid.",
+      "missing_configuration": "Ingen Netatmo-app är sparad ännu. Lägg till dess klient-ID och klienthemlighet under Autentiseringsuppgifter för appar.",
+      "missing_credentials": "Ingen Netatmo-app är sparad ännu. Lägg till dess klient-ID och klienthemlighet under Autentiseringsuppgifter för appar.",
+      "no_url_available": "Home Assistant har ingen adress som Netatmo kan skicka dig tillbaka till.",
+      "oauth_error": "Netatmo skickade tillbaka ett svar som inte gick att använda.",
+      "oauth_failed": "Netatmo avvisade inloggningen.",
+      "oauth_timeout": "Netatmo svarade inte i tid.",
+      "oauth_unauthorized": "Netatmo avvisade inloggningen.",
+      "reauth_successful": "Inloggad igen.",
+      "single_instance_allowed": "Integrationen är redan konfigurerad.",
+      "user_rejected_authorize": "Inloggningen avbröts."
+    },
+    "create_entry": {
+      "default": "Inloggad på Netatmo."
+    },
+    "step": {
+      "areas": {
+        "title": "Offentliga väderområden",
+        "data": {
+          "take_over_areas": "Områden att ta över"
+        },
+        "data_description": {
+          "take_over_areas": "De valda områdena i den inbyggda Netatmo-integrationen behåller sina entitets-ID:n, namn och sin historik."
+        }
+      },
+      "device": {
+        "title": "Enhet {number} av {total}: {device}",
+        "description": "{model} ”{device}” från Netatmo-appen.",
+        "data": {
+          "name": "Namn",
+          "existing": "Befintliga entiteter"
+        },
+        "data_description": {
+          "name": "Blir enhetens namn och början på dess entitetsnamn.",
+          "existing": "Den inbyggda Netatmo-integrationen har redan entiteter för den här enheten. Om du tar över dem stängs den inbyggda integrationen av."
+        }
+      },
+      "pick_implementation": {
+        "title": "Välj Netatmo-appen"
+      },
+      "reauth_confirm": {
+        "description": "Netatmo godtar inte längre den sparade inloggningen. Logga in igen.",
+        "title": "Logga in på Netatmo igen"
+      },
+      "take_over": {
+        "data": {
+          "take_over": "Ta över de befintliga entiteterna"
+        },
+        "data_description": {
+          "take_over": "Väderentiteterna behåller sina ID:n, namn och sin historik. Den inbyggda Netatmo-integrationen stängs av för detta, så andra Netatmo-enheter i den stannar tills du slår på den igen."
+        },
+        "description": "Netatmo levererade inte listan över enheter, så de kan inte konfigureras en i taget. Den inbyggda Netatmo-integrationen är konfigurerad i den här Home Assistant: dess väderentiteter kan tas över i sin helhet.",
+        "title": "Fortsätt med de befintliga entiteterna"
+      },
+      "webhook": {
+        "title": "Webhook",
+        "description": "Med webhooken skickar Netatmo själv nya värden från stationen till Home Assistant, utöver de vanliga förfrågningarna. Det kräver en adress som Netatmo kan nå från internet via https.\n\nEn Netatmo-app har bara plats för ett fåtal webhook-adresser. Om den inbyggda Netatmo-integrationen använder samma app för andra enheter och behöver webhooken, stäng då av webhooken här. Det kan ändras senare under Konfigurera.",
+        "data": {
+          "webhook": "Använd webhooken"
+        }
+      }
+    }
+  },
+  "entity": {
+    "binary_sensor": {
+      "co2_calibrating": {
+        "name": "CO₂-kalibrering"
+      }
+    },
+    "sensor": {
+      "absolute_pressure": {
+        "name": "Absolut lufttryck"
+      },
+      "api_requests": {
+        "name": "API-förfrågningar senaste timmen"
+      },
+      "battery_voltage": {
+        "name": "Batterispänning"
+      },
+      "date_max_temp": {
+        "name": "Tidpunkt för högsta temperatur"
+      },
+      "date_max_wind": {
+        "name": "Tidpunkt för starkaste vind"
+      },
+      "date_min_temp": {
+        "name": "Tidpunkt för lägsta temperatur"
+      },
+      "gust_angle": {
+        "name": "Vindbyarnas riktning"
+      },
+      "gust_strength": {
+        "name": "Vindbyarnas styrka"
+      },
+      "last_measurement": {
+        "name": "Senaste mätning"
+      },
+      "last_seen": {
+        "name": "Senast sedd"
+      },
+      "last_setup": {
+        "name": "Konfigurerad"
+      },
+      "max_temp": {
+        "name": "Högsta temperatur idag"
+      },
+      "max_wind_angle": {
+        "name": "Vinkel för starkaste vind"
+      },
+      "max_wind_strength": {
+        "name": "Starkaste vind idag"
+      },
+      "min_temp": {
+        "name": "Lägsta temperatur idag"
+      },
+      "noise": {
+        "name": "Ljudnivå"
+      },
+      "oldest_measurement": {
+        "name": "Äldsta mätning"
+      },
+      "pressure_trend": {
+        "name": "Lufttryckstrend",
+        "state": {
+          "up": "Stigande",
+          "stable": "Stabil",
+          "down": "Fallande"
+        }
+      },
+      "rain": {
+        "name": "Aktuell nederbörd"
+      },
+      "rf_strength": {
+        "name": "Radiosignalstyrka"
+      },
+      "stations": {
+        "name": "Stationer"
+      },
+      "stations_rain": {
+        "name": "Stationer med regnmätare"
+      },
+      "stations_wind": {
+        "name": "Stationer med vindmätare"
+      },
+      "sum_rain_1": {
+        "name": "Nederbörd senaste timmen"
+      },
+      "sum_rain_24": {
+        "name": "Nederbörd idag"
+      },
+      "sum_rain_24_trend": {
+        "name": "Trend för nederbörd idag",
+        "state": {
+          "up": "Stigande",
+          "stable": "Stabil",
+          "down": "Fallande"
+        }
+      },
+      "temp_trend": {
+        "name": "Temperaturtrend",
+        "state": {
+          "up": "Stigande",
+          "stable": "Stabil",
+          "down": "Fallande"
+        }
+      },
+      "webhook_events": {
+        "name": "Webhook-händelser"
+      },
+      "webhook_last_event": {
+        "name": "Senaste webhook-händelse"
+      },
+      "wifi_strength": {
+        "name": "Wi-Fi-signalstyrka"
+      }
+    }
+  },
+  "options": {
+    "abort": {
+      "no_stations": "Netatmo har ännu inte levererat några stationer för det här området."
+    },
+    "error": {
+      "name_exists": "Det finns redan ett område med det här namnet.",
+      "name_missing": "Ange ett namn."
+    },
+    "step": {
+      "add_area": {
+        "data": {
+          "area_name": "Namn",
+          "location": "Område",
+          "mode": "Beräkning"
+        },
+        "data_description": {
+          "area_name": "Blir enhetens namn och början på entitetsnamnen.",
+          "location": "Offentliga stationer inom cirkeln används.",
+          "mode": "Hur värdena från flera stationer blir ett."
+        },
+        "title": "Lägg till ett offentligt väderområde"
+      },
+      "exclude_stations": {
+        "title": "Uteslut stationer",
+        "data": {
+          "area": "Område"
+        }
+      },
+      "init": {
+        "menu_options": {
+          "station": "Stationens förfrågningar och webhook",
+          "interval": "Områdenas uppdateringsintervall",
+          "add_area": "Lägg till ett offentligt väderområde",
+          "remove_area": "Ta bort offentliga väderområden",
+          "exclude_stations": "Uteslut stationer från ett område",
+          "edit_area": "Ändra ett offentligt väderområde"
+        },
+        "title": "Inställningar"
+      },
+      "interval": {
+        "title": "Områdenas uppdateringsintervall",
+        "description": "Hur ofta Netatmo tillfrågas om varje offentligt väderområde. Varje område kostar en förfrågan per intervall.\n\n**Din egen station** har sina egna två intervall under ”Stationens förfrågningar och webhook”.\n\n**Plan:** med de nuvarande inställningarna skickar integrationen ungefär {planned} förfrågningar i timmen och planerar för {limit}. Områdena får tillsammans använda {budget} av dem.\n\n**Kortaste intervall efter antal områden:** {table}",
+        "data": {
+          "interval": "Intervall"
+        }
+      },
+      "pick_stations": {
+        "title": "Uteslut stationer från {area}",
+        "description": "Stationer som rapporterar i det här området: {total}. Den som ligger närmast ditt hem står först.",
+        "data": {
+          "excluded": "Uteslutna stationer"
+        },
+        "data_description": {
+          "excluded": "Deras värden räknas inte längre. Varje rad visar avståndet från ditt hem, ort, temperatur, om stationen har regn- eller vindmätare, och hur gammal dess senaste mätning är."
+        }
+      },
+      "remove_area": {
+        "data": {
+          "weather_areas": "Områden att ta bort"
+        },
+        "title": "Ta bort offentliga väderområden"
+      },
+      "edit_area": {
+        "title": "Ändra ett offentligt väderområde",
+        "data": {
+          "area": "Område"
+        }
+      },
+      "change_area": {
+        "title": "Ändra {area}",
+        "description": "Namnet står kvar, eftersom entiteterna är knutna till det. Byt namn på enheten i Home Assistant om du vill ha ett annat.",
+        "data": {
+          "location": "Område",
+          "mode": "Beräkning"
+        },
+        "data_description": {
+          "location": "Offentliga stationer inom cirkeln används. Stationer som du har uteslutit förblir uteslutna.",
+          "mode": "Hur värdena från flera stationer blir ett."
+        }
+      },
+      "station": {
+        "title": "Stationens förfrågningar och webhook",
+        "description": "Med de här inställningarna och de offentliga väderområdena skickar integrationen ungefär **{planned} förfrågningar i timmen**; under de senaste 60 minuterna skickade den {sent}. Planen är gjord för {limit} förfrågningar i timmen. Inget hålls tillbaka över det: om Netatmo avvisar en förfrågan för att för många har skickats, står det i loggen och i en avisering.",
+        "data": {
+          "interval_station": "Station (livevärden)",
+          "interval_modules": "Moduler och alla andra värden",
+          "webhook": "Använd webhooken"
+        },
+        "data_description": {
+          "interval_station": "Hur ofta stationen själv tillfrågas om vad den mäter just nu: temperatur, luftfuktighet, CO₂, ljudnivå och absolut lufttryck. 0 stänger av detta.",
+          "interval_modules": "Hur ofta Netatmo tillfrågas om allt annat: modulerna, regnsummor, dagens extremvärden, trender och batterier. Modulerna skickar vidare sina mätningar var 10:e minut, så det finns inget nyare däremellan.",
+          "webhook": "Netatmo skickar själv nya värden från stationen. Stäng av detta om den inbyggda Netatmo-integrationen behöver webhooken för samma Netatmo-app."
+        }
+      }
+    }
+  },
+  "selector": {
+    "existing": {
+      "options": {
+        "take_over": "Ta över: entitets-ID:n, namn och historik finns kvar",
+        "new": "Skapa nya: nya entitets-ID:n, historiken hämtas från Netatmo"
+      }
+    },
+    "mode": {
+      "options": {
+        "avg": "Medelvärde",
+        "max": "Högsta värde",
+        "min": "Lägsta värde"
+      }
+    }
+  }
+}
