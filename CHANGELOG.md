@@ -2,6 +2,14 @@
 
 All notable changes to this integration are documented here.
 
+## v1.0.2
+
+### Fixed
+- **The wind direction of a public weather area no longer points north when the wind comes from elsewhere.** Netatmo sends exactly 359° for a wind gauge that has no direction, just as it sends -1. These stations were averaged in as north wind and pulled the area's wind and gust direction north - around one area, 8 of 17 wind gauges reported 359° at the same moment. They are left out of the direction now. Their wind and gust strength still count, and so do they in "Stations with wind gauge".
+
+### Changed
+- **The direction of a public weather area is weighted by the strength of the wind.** A station with a strong wind counts more for the wind direction than one with a light wind, whose direction wanders; the gust direction is weighted by the gust strength in the same way.
+
 ## v1.0.1
 
 ### Fixed

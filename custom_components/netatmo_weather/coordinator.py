@@ -53,6 +53,7 @@ from .const import (
     STATION_MARGIN,
 )
 from .models import (
+    PUBLIC_KEYS,
     PUBLIC_OLDEST,
     PUBLIC_RAIN_TREND,
     PUBLIC_STATIONS,
@@ -70,6 +71,7 @@ from .models import (
     public_stations,
     station_homes,
     trend,
+    weight_key,
 )
 
 _LOGGER = logging.getLogger(__name__)
@@ -559,7 +561,8 @@ class PublicAreaCoordinator(_KeepLastCoordinator[dict[str, Any]]):
         ]
         values = parse_public(stations, excluded)
         data: dict[str, Any] = {
-            key: aggregate(found, mode, key) for key, found in values.items()
+            key: aggregate(values[key], mode, key, values.get(weight_key(key)))
+            for key in PUBLIC_KEYS
         }
         used = [s for s in self.stations if s.station_id not in excluded]
         times = [s.measured for s in used if s.measured]

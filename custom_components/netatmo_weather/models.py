@@ -411,6 +411,23 @@ PUBLIC_DIRECT = {
 PUBLIC_KEYS = (*PUBLIC_TYPED, *PUBLIC_DIRECT)
 # Directions: averaged around the circle, so that 350° and 10° give north.
 PUBLIC_ANGLES = {"windangle_value", "gustangle_value"}
+# A direction counts by the strength of its wind: a strong wind says more
+# about where the wind comes from than a light one, whose direction wanders.
+PUBLIC_ANGLE_WEIGHTS = {
+    "windangle_value": "wind_strength",
+    "gustangle_value": "gust_strength",
+}
+# What Netatmo sends in place of a direction a wind gauge does not have: -1,
+# and 359. Seen on 2026-12-09 around Poing: 8 of 17 wind gauges at exactly
+# 359° with fresh measurements and 4 to 16 km/h of wind, none at 358°, 0° or
+# 1° to 5°, while their neighbours and the weather services had the wind from
+# the west - and two of them a gust from the west at the same moment.
+NO_DIRECTION = 359
+
+
+def weight_key(key: str) -> str:
+    """Return where parse_public keeps the weights of a direction."""
+    return f"{key}_weight"
 # What describes the area's stations instead of the weather.
 PUBLIC_STATIONS = "stations"
 PUBLIC_STATIONS_RAIN = "stations_rain"
@@ -536,6 +553,8 @@ def parse_public(
     Stations the user excluded are left out.
     """
     values: dict[str, list[float]] = {key: [] for key in PUBLIC_KEYS}
+    for key in PUBLIC_ANGLES:
+        values[weight_key(key)] = []
     for station in stations:
         measures = station.get("measures") if isinstance(station, dict) else None
         if not isinstance(measures, dict):
@@ -560,33 +579,58 @@ def parse_public(
                             values[key].append(float(value))
             for key, source in PUBLIC_DIRECT.items():
                 value = measure.get(source)
-                if _is_number(value):
-                    values[key].append(float(value))
+                if not _is_number(value):
+                    continue
+                if key in PUBLIC_ANGLES:
+                    if value < 0 or value == NO_DIRECTION:
+                        continue
+                    strength = measure.get(PUBLIC_ANGLE_WEIGHTS[key])
+                    values[weight_key(key)].append(
+                        max(float(strength), 0.0) if _is_number(strength) else 0.0
+                    )
+                values[key].append(float(value))
     return values
 
 
-def circular_mean(angles: list[float]) -> float | None:
+def circular_mean(
+    angles: list[float], weights: list[float] | None = None
+) -> float | None:
     """Return the mean direction in degrees, or None when there is none.
 
+    With weights every direction counts by its own: the strength of its wind.
+    Without them, or when none of them is above zero, all count the same.
     Winds from opposite directions cancel out; then no direction is given.
     """
-    east = sum(math.sin(math.radians(angle)) for angle in angles)
-    north = sum(math.cos(math.radians(angle)) for angle in angles)
+    if weights is None or len(weights) != len(angles) or not any(weights):
+        weights = [1.0] * len(angles)
+    east = sum(
+        weight * math.sin(math.radians(angle))
+        for angle, weight in zip(angles, weights, strict=True)
+    )
+    north = sum(
+        weight * math.cos(math.radians(angle))
+        for angle, weight in zip(angles, weights, strict=True)
+    )
     if not angles or math.hypot(east, north) < 1e-6:
         return None
     return round(math.degrees(math.atan2(east, north)) % 360, 1) % 360
 
 
-def aggregate(values: list[float], mode: str, key: str | None = None) -> float | None:
+def aggregate(
+    values: list[float],
+    mode: str,
+    key: str | None = None,
+    weights: list[float] | None = None,
+) -> float | None:
     """Reduce the stations' values to one, the way the area is set up.
 
     A direction has no highest or lowest value: it is always the mean
-    direction, whatever the area is set to.
+    direction, whatever the area is set to, weighted when weights are given.
     """
     if not values:
         return None
     if key in PUBLIC_ANGLES:
-        return circular_mean([value for value in values if value >= 0])
+        return circular_mean(values, weights)
     if mode == "max":
         return max(values)
     if mode == "min":

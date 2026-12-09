@@ -70,6 +70,7 @@ That is the whole setup. Everything below covers the individual parts in more de
 **Showing it on a dashboard**
 
 - [Dashboard card](#dashboard-card) - the card that comes with the integration
+  - [The visual editor](#the-visual-editor) - every color, font and symbol, no YAML and no card-mod
 
 **Installing**
 
@@ -182,12 +183,12 @@ Every entity is enabled by default. Wi-Fi and RF strength are signal strengths i
 - **No wind and gust direction as text:** the direction sensors in degrees show the compass direction themselves.
 - **No coordinates as attributes** on the entities.
 - **Precipitation last hour** is a plain measurement in mm instead of a total, because it rises and falls. Statistics the built-in integration recorded for it stay; from the take-over on they hold a mean instead of a sum.
-- **Wind and gust direction of a public weather area** are the mean direction of the stations, whatever calculation the area uses; the built-in integration averages the degrees as plain numbers.
+- **Wind and gust direction of a public weather area** are the mean direction of the stations, whatever calculation the area uses, and every station counts by the strength of its wind. Stations that report -1 or exactly 359° are left out of the direction: Netatmo sends these for a wind gauge without a direction. The built-in integration averages the degrees as plain numbers.
 - **Pressure in hPa** instead of mbar; the values are the same and existing statistics continue.
 
 ## Dashboard card
 
-The integration brings its own card, **Netatmo Weather Station**. It is registered by itself; pick it in the card picker or use `type: custom:netatmo-weather-card`, and Home Assistant suggests it when you add one of the integration's entities to a dashboard. Everything is set in the card's editor, and the YAML only holds what you changed.
+The integration brings its own card, **Netatmo Weather Station**. It is registered by itself; pick it in the card picker or use `type: custom:netatmo-weather-card`, and Home Assistant suggests it when you add one of the integration's entities to a dashboard. Everything is set in [the visual editor](#the-visual-editor), no YAML and no card-mod required.
 
 The card shows the way the data takes and what the devices measure:
 
@@ -202,6 +203,27 @@ There are three formats: **Route** (internet, Wi-Fi, station and one branch per 
 The thresholds the card grades by are settings of the card (Settings → Content → Thresholds). The defaults: Wi-Fi weak below -71 dBm and critical below -86 dBm, radio signal weak below -80 dBm and critical below -90 dBm, battery low below 20 % and critical below 10 %.
 
 The title bar shows the Netatmo logo; under Layout → Symbols it can be replaced by an MDI icon or a picture of your own. When the title and the subtitle are both hidden, the title bar is gone and the status sits at the top right of the drawing.
+
+### The visual editor
+
+<img src="https://raw.githubusercontent.com/somansch/netatmo_weather/main/docs/netatmo-weather-card-editor.jpg" alt="The card's visual editor: the Settings and Layout panels, Layout open on the Colors and fonts tab with one line per text of the card and the color and font fields of the measurement labels" width="45%">
+
+The editor is the one the [Annuals](https://github.com/somansch/annuals), [TomTom](https://github.com/somansch/tomtom), [Market Ticker Ultra](https://github.com/somansch/market_ticker_ultra) and [Tibber Bridge](https://github.com/somansch/tibberbridge) cards have, with the same freedom: what the card shows and how every element of it is drawn - color, font, size, symbol, background - is set in the visual editor, no YAML and no card-mod required. Two panels, of two and three tabs. Every field carries an **i** describing it, and the editor writes only what differs from the default, so a card configured entirely in the interface stays short in YAML.
+
+**Settings**
+
+- **General** - the station, the format, the Netatmo symbol (and whether a tap on it opens Netatmo), the title, the subtitle and the status pill, each on its own switch, and the tap behavior.
+- **Content** - only what the chosen format draws: the parts of the route, every device with its own switch and its place in the order, the blocks below the drawings (extra figures, names and states, measurements, status tiles, battery graphs with the length of their history, details), the thresholds, and the status texts.
+
+**Layout**
+
+- **General** - the card background as a color or an image of your own, and the colors for fine, warning, problem and unknown that every state is drawn in.
+- **Colors and fonts** - one line per text of the card, from the title to the axes of the battery graph. A line opens to its color, font size, bold, italic, capitals, underline and letter spacing.
+- **Symbols** - the Netatmo symbol, the symbols of the route (internet, Wi-Fi, radio link, battery) with a symbol, color and size per state, the connection line with its thickness and opacity, and the size of each device's drawing.
+
+Four cards with nothing but Layout settings changed - a background color and image, status colors, a font look per text, other symbols and a thicker connection line:
+
+<img src="https://raw.githubusercontent.com/somansch/netatmo_weather/main/docs/netatmo-weather-card-custom.jpg" alt="The card restyled in the visual editor: a dark blue background, on the Device card with an image behind it, the title in spaced capitals, yellow main measurements, underlined headings, other symbols for the devices and the signal, and a thick light-blue connection line" width="100%">
 
 ## Installation
 
