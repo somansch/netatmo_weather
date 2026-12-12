@@ -1,0 +1,193 @@
+{
+  "meta": {
+    "title": "適用於 Home Assistant 的 Netatmo Weather Station",
+    "description": "試用 Home Assistant 整合 Netatmo Weather Station 的儀表板面板：真正的面板，由模擬的氣象站提供資料。"
+  },
+  "nav": {
+    "label": "章節",
+    "try": "即時試用面板",
+    "install": "安裝",
+    "theme": "切換淺色與深色",
+    "language": "本頁語言",
+    "docs": "說明文件"
+  },
+  "suggest": {
+    "text": "本頁也有繁體中文版。",
+    "go": "切換",
+    "close": "關閉"
+  },
+  "hero": {
+    "eyebrow": "Home Assistant 整合",
+    "title_before": "你的氣象站，",
+    "title_em": "即時",
+    "title_after": "呈現，一目了然。",
+    "lede": "直接來自氣象站的即時數值、在 Netatmo 建立的自有應用程式、氣象站多年來已量測的資料，還有一張讓你看出一切是否正常的面板。",
+    "marketplace": "在 Marketplace 中開啟",
+    "reasons": [
+      [
+        "2 分鐘",
+        "此刻的室內數值",
+        "每 2 分鐘直接向氣象站查詢一次溫度、濕度、CO₂ 與噪音，取得它當下量測到的數值。"
+      ],
+      [
+        "90 分鐘",
+        "服務中斷不會清空你的儀表板",
+        "Netatmo 的服務沒有回應時，最後的數值會保留，下一次請求也會提早。實體要在 90 分鐘沒有新資料後才會變成無法使用。"
+      ],
+      [
+        "1 個應用程式",
+        "請求只算在你一個人頭上",
+        "整合使用你在 dev.netatmo.com 建立的應用程式登入。查詢頻率由你設定，它會顯示這樣每小時是多少次請求。"
+      ],
+      [
+        "多年",
+        "Netatmo 保存的歷史紀錄",
+        "Home Assistant 沒有長期統計資料的那些小時會從 Netatmo 載入：使用 Home Assistant 之前的時間，以及服務中斷留下的缺口。"
+      ],
+      [
+        "dBm · V",
+        "不只是常見的實體",
+        "絕對氣壓、當日最低與最高溫度及其時間、電池電壓、以 dBm 表示的訊號強度，以及每個裝置上次上線的時間。"
+      ],
+      [
+        "區域",
+        "可以信賴的公共氣象",
+        "只有你畫的圓圈內的氣象站才列入計算，可以排除個別氣象站，並有感測器說明一個數值是根據多少個氣象站得出的。"
+      ]
+    ]
+  },
+  "playground": {
+    "eyebrow": "試玩區",
+    "title": "改一改，弄壞它，看它怎麼告訴你。",
+    "text": "左邊是面板自己的視覺化編輯器，包含它的每一個選項，不需要 YAML，也不需要 card-mod。第二個分頁是氣象站：它的天氣，以及它可能出的狀況。",
+    "tab_editor": "面板編輯器",
+    "tab_station": "氣象站",
+    "editor_hint": "這就是面板自己的編輯器，和 Home Assistant 中顯示的一樣。上傳的圖片只會留在你的瀏覽器裡。",
+    "wrong": "出了什麼狀況",
+    "wind_from": "風向",
+    "wind_speed": "風速",
+    "outdoor": "室外",
+    "indoor": "室內",
+    "rain": "降雨",
+    "ha_language": "Home Assistant 的語言",
+    "units": "單位",
+    "metric": "公制",
+    "us": "美制",
+    "tip": "點擊面板上的數值：在 Home Assistant 中，這會開啟該實體。",
+    "yaml_head": "儀表板儲存的內容",
+    "reset": "重設",
+    "copy": "複製",
+    "yaml_note": "只有你變更過的部分。其餘一律依照面板的預設值，日後的版本才能加以改進。",
+    "note": "本頁的面板就是整合隨附的那個檔案。只有背後的氣象站是虛構的。"
+  },
+  "scenarios": {
+    "ok": [
+      "一切正常",
+      "所有連線與電池都正常。"
+    ],
+    "radio": [
+      "無線訊號弱",
+      "室外模組距離很遠，雨量計幾乎收不到訊號。"
+    ],
+    "battery": [
+      "電池電量低",
+      "風速計電量低，雨量計電量嚴重不足。"
+    ],
+    "module": [
+      "模組離線",
+      "臥室模組已經三小時沒有上線。"
+    ],
+    "station": [
+      "氣象站離線",
+      "氣象站的 Wi-Fi 斷了，沒有新資料進來。"
+    ],
+    "cloud": [
+      "Netatmo 服務中斷",
+      "Netatmo 的服務沒有回應。"
+    ]
+  },
+  "install": {
+    "eyebrow": "安裝",
+    "title": "四個步驟就有面板。",
+    "steps": [
+      [
+        "建立 Netatmo 應用程式",
+        "只要一次，在 dev.netatmo.com 上進行，大約兩分鐘。"
+      ],
+      [
+        "安裝整合",
+        "透過 Marketplace (HACS) 以自訂儲存庫的方式安裝，或手動安裝。接著重新啟動 Home Assistant。"
+      ],
+      [
+        "新增整合",
+        "{settings} → {devices_services} → {add_integration} → Netatmo Weather Station。輸入你的應用程式的用戶端 ID 與密鑰，然後登入。"
+      ],
+      [
+        "把面板放到儀表板上",
+        "{add_card} → Netatmo Weather Station。本頁上的一切都在它的視覺化編輯器中設定。"
+      ]
+    ],
+    "docs": "閱讀說明文件"
+  },
+  "foot": {
+    "unofficial": "非官方。",
+    "disclaimer": "與 Netatmo 無關聯，也未獲 Netatmo 認可或支援。「Netatmo」是 Netatmo SAS 的商標。",
+    "simulated": "本頁的氣象站是模擬的。沒有任何資料會離開你的瀏覽器。"
+  },
+  "toast": {
+    "hint": "在 Home Assistant 中，這會開啟該實體及其歷史紀錄。",
+    "close": "關閉"
+  },
+  "client": {
+    "copied": "已複製",
+    "compass": [
+      "北",
+      "北北東",
+      "東北",
+      "東北東",
+      "東",
+      "東南東",
+      "東南",
+      "南南東",
+      "南",
+      "南南西",
+      "西南",
+      "西南西",
+      "西",
+      "西北西",
+      "西北",
+      "北北西"
+    ],
+    "devices": {
+      "living_room": "客廳",
+      "outdoor": "室外",
+      "rain": "雨量計",
+      "bedroom": "臥室",
+      "wind": "風速計"
+    },
+    "entities": {
+      "temperature": "溫度",
+      "humidity": "濕度",
+      "co2": "二氧化碳",
+      "pressure": "氣壓",
+      "battery_percent": "電量",
+      "reachable": "連線",
+      "windstrength": "風速",
+      "windangle_value": "風向"
+    }
+  },
+  "docs": {
+    "groups": {
+      "start": "開始使用",
+      "features": "功能",
+      "entities": "實體",
+      "automations": "自動化",
+      "card": "儀表板面板",
+      "help": "說明"
+    },
+    "menu": "說明文件",
+    "on_this_page": "本頁內容",
+    "prev": "上一頁",
+    "next": "下一頁"
+  }
+}

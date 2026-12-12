@@ -1,0 +1,193 @@
+{
+  "meta": {
+    "title": "Netatmo Weather Station for Home Assistant",
+    "description": "Try the dashboard card of the Netatmo Weather Station integration for Home Assistant: the real card, fed by a simulated station."
+  },
+  "nav": {
+    "label": "Sections",
+    "try": "Try the card live",
+    "install": "Installation",
+    "theme": "Switch between light and dark",
+    "language": "Language of this page",
+    "docs": "Documentation"
+  },
+  "suggest": {
+    "text": "This page is also available in English.",
+    "go": "Switch",
+    "close": "Close"
+  },
+  "hero": {
+    "eyebrow": "Home Assistant integration",
+    "title_before": "Your weather station, ",
+    "title_em": "live",
+    "title_after": " and at a glance.",
+    "lede": "Live values from the station itself, an app of your own at Netatmo, the years your station has already measured – and a card that shows whether everything works.",
+    "marketplace": "Open in the Marketplace",
+    "reasons": [
+      [
+        "2 min",
+        "Indoor values as they are now",
+        "The station itself is asked every 2 minutes for temperature, humidity, CO₂ and noise as it measures them at that moment."
+      ],
+      [
+        "90 min",
+        "Outages do not empty your dashboard",
+        "When Netatmo's service does not answer, the last values stay and the next request comes sooner. Entities only turn unavailable after 90 minutes without new data."
+      ],
+      [
+        "1 app",
+        "Requests counted for you alone",
+        "The integration signs in with an app you create at dev.netatmo.com. You set how often it asks, and it shows how many requests an hour that makes."
+      ],
+      [
+        "Years",
+        "The history Netatmo keeps",
+        "The hours Home Assistant has no long-term statistics for are loaded from Netatmo: the time before Home Assistant, and gaps left by outages."
+      ],
+      [
+        "dBm · V",
+        "More than the usual entities",
+        "Absolute pressure, the day's lowest and highest temperature with their times, battery voltage, signal strengths in dBm, and when each device was last seen."
+      ],
+      [
+        "Areas",
+        "Public weather you can trust",
+        "Only the stations inside the circle you draw count, single stations can be excluded, and sensors say how many stations a value rests on."
+      ]
+    ]
+  },
+  "playground": {
+    "eyebrow": "Playground",
+    "title": "Change it. Break it. Watch it tell you.",
+    "text": "On the left is the card's own visual editor, with every option it has – no YAML and no card-mod. The second tab is the station: its weather, and what can go wrong with it.",
+    "tab_editor": "Card editor",
+    "tab_station": "Station",
+    "editor_hint": "This is the card's own editor, as Home Assistant shows it. Uploaded images stay in your browser.",
+    "wrong": "What is wrong",
+    "wind_from": "Wind from",
+    "wind_speed": "Wind speed",
+    "outdoor": "Outdoor",
+    "indoor": "Indoor",
+    "rain": "Rain",
+    "ha_language": "Home Assistant's language",
+    "units": "Units",
+    "metric": "Metric",
+    "us": "US customary",
+    "tip": "Click a value on the card: in Home Assistant that opens the entity.",
+    "yaml_head": "What the dashboard stores",
+    "reset": "Reset",
+    "copy": "Copy",
+    "yaml_note": "Only what you changed. Everything else follows the card's defaults, so a later version can improve them.",
+    "note": "The card on this page is the file the integration ships. Only the station behind it is made up."
+  },
+  "scenarios": {
+    "ok": [
+      "All good",
+      "Every link and battery is fine."
+    ],
+    "radio": [
+      "Weak radio",
+      "The outdoor module is far away, the rain gauge almost out of reach."
+    ],
+    "battery": [
+      "Low batteries",
+      "The wind gauge is low, the rain gauge critical."
+    ],
+    "module": [
+      "Module offline",
+      "The bedroom module has not been seen for three hours."
+    ],
+    "station": [
+      "Station offline",
+      "The station lost its Wi-Fi; nothing new arrives."
+    ],
+    "cloud": [
+      "Netatmo outage",
+      "Netatmo's service does not answer."
+    ]
+  },
+  "install": {
+    "eyebrow": "Install",
+    "title": "Four steps to the card.",
+    "steps": [
+      [
+        "Create a Netatmo app",
+        "Once, at dev.netatmo.com. It takes about two minutes."
+      ],
+      [
+        "Install the integration",
+        "Through the Marketplace (HACS) as a custom repository, or by hand. Then restart Home Assistant."
+      ],
+      [
+        "Add the integration",
+        "{settings} → {devices_services} → {add_integration} → Netatmo Weather Station. Enter your app's client ID and secret and sign in."
+      ],
+      [
+        "Put the card on a dashboard",
+        "{add_card} → Netatmo Weather Station. Everything on this page is set in its visual editor."
+      ]
+    ],
+    "docs": "Read the documentation"
+  },
+  "foot": {
+    "unofficial": "Unofficial.",
+    "disclaimer": "Not affiliated with, endorsed by or supported by Netatmo. “Netatmo” is a trademark of Netatmo SAS.",
+    "simulated": "The station on this page is simulated. No data leaves your browser."
+  },
+  "toast": {
+    "hint": "In Home Assistant this opens the entity with its history.",
+    "close": "Close"
+  },
+  "client": {
+    "copied": "Copied",
+    "compass": [
+      "N",
+      "NNE",
+      "NE",
+      "ENE",
+      "E",
+      "ESE",
+      "SE",
+      "SSE",
+      "S",
+      "SSW",
+      "SW",
+      "WSW",
+      "W",
+      "WNW",
+      "NW",
+      "NNW"
+    ],
+    "devices": {
+      "living_room": "Living room",
+      "outdoor": "Outdoor",
+      "rain": "Rain gauge",
+      "bedroom": "Bedroom",
+      "wind": "Wind gauge"
+    },
+    "entities": {
+      "temperature": "Temperature",
+      "humidity": "Humidity",
+      "co2": "Carbon dioxide",
+      "pressure": "Atmospheric pressure",
+      "battery_percent": "Battery",
+      "reachable": "Connectivity",
+      "windstrength": "Wind speed",
+      "windangle_value": "Wind direction"
+    }
+  },
+  "docs": {
+    "groups": {
+      "start": "Getting started",
+      "features": "Features",
+      "entities": "Entities",
+      "automations": "Automations",
+      "card": "Dashboard card",
+      "help": "Help"
+    },
+    "menu": "Documentation",
+    "on_this_page": "On this page",
+    "prev": "Previous",
+    "next": "Next"
+  }
+}

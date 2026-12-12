@@ -1,0 +1,193 @@
+{
+  "meta": {
+    "title": "Netatmo Weather Station for Home Assistant",
+    "description": "Prøv dashbordkortet til integrasjonen Netatmo Weather Station for Home Assistant: det ekte kortet, matet av en simulert stasjon."
+  },
+  "nav": {
+    "label": "Seksjoner",
+    "try": "Prøv kortet live",
+    "install": "Installasjon",
+    "theme": "Bytt mellom lyst og mørkt",
+    "language": "Språket på denne siden",
+    "docs": "Dokumentasjon"
+  },
+  "suggest": {
+    "text": "Denne siden finnes også på norsk bokmål.",
+    "go": "Bytt",
+    "close": "Lukk"
+  },
+  "hero": {
+    "eyebrow": "Integrasjon for Home Assistant",
+    "title_before": "Værstasjonen din, ",
+    "title_em": "live",
+    "title_after": " og med ett blikk.",
+    "lede": "Sanntidsverdier fra stasjonen selv, din egen app hos Netatmo, årene stasjonen din allerede har målt – og et kort som viser om alt virker.",
+    "marketplace": "Åpne i Marketplace",
+    "reasons": [
+      [
+        "2 min",
+        "Inneverdier slik de er nå",
+        "Stasjonen selv spørres hvert 2. minutt om temperatur, luftfuktighet, CO₂ og støy, slik den måler dem i det øyeblikket."
+      ],
+      [
+        "90 min",
+        "Utfall tømmer ikke dashbordet ditt",
+        "Når Netatmos tjeneste ikke svarer, blir de siste verdiene stående, og neste forespørsel kommer tidligere. Entitetene blir først utilgjengelige etter 90 minutter uten nye data."
+      ],
+      [
+        "1 app",
+        "Forespørsler som telles for deg alene",
+        "Integrasjonen logger på med en app du oppretter på dev.netatmo.com. Du bestemmer hvor ofte den spør, og den viser hvor mange forespørsler i timen det blir."
+      ],
+      [
+        "År",
+        "Historikken Netatmo tar vare på",
+        "Timene Home Assistant ikke har langtidsstatistikk for, lastes fra Netatmo: tiden før Home Assistant og hull etter utfall."
+      ],
+      [
+        "dBm · V",
+        "Mer enn de vanlige entitetene",
+        "Absolutt lufttrykk, dagens laveste og høyeste temperatur med tidspunktene, batterispenning, signalstyrker i dBm og når hver enhet sist ble sett."
+      ],
+      [
+        "Områder",
+        "Offentlig vær du kan stole på",
+        "Bare stasjonene innenfor sirkelen du tegner, teller, enkeltstasjoner kan utelates, og sensorer sier hvor mange stasjoner en verdi bygger på."
+      ]
+    ]
+  },
+  "playground": {
+    "eyebrow": "Lekeplass",
+    "title": "Endre det. Ødelegg det. Se det si fra.",
+    "text": "Til venstre står kortets egen visuelle editor, med alle valgene det har – uten YAML og uten card-mod. Den andre fanen er stasjonen: været dens, og hva som kan gå galt med den.",
+    "tab_editor": "Korteditor",
+    "tab_station": "Stasjon",
+    "editor_hint": "Dette er kortets egen editor, slik Home Assistant viser den. Opplastede bilder blir i nettleseren din.",
+    "wrong": "Hva som er galt",
+    "wind_from": "Vind fra",
+    "wind_speed": "Vindhastighet",
+    "outdoor": "Ute",
+    "indoor": "Inne",
+    "rain": "Regn",
+    "ha_language": "Språket i Home Assistant",
+    "units": "Enheter",
+    "metric": "Metrisk",
+    "us": "Amerikanske enheter",
+    "tip": "Klikk på en verdi på kortet: i Home Assistant åpner det entiteten.",
+    "yaml_head": "Det dashbordet lagrer",
+    "reset": "Tilbakestill",
+    "copy": "Kopier",
+    "yaml_note": "Bare det du har endret. Alt annet følger kortets standardverdier, slik at en senere versjon kan forbedre dem.",
+    "note": "Kortet på denne siden er filen integrasjonen leverer. Bare stasjonen bak det er oppdiktet."
+  },
+  "scenarios": {
+    "ok": [
+      "Alt i orden",
+      "Alle forbindelser og batterier er i orden."
+    ],
+    "radio": [
+      "Svakt radiosignal",
+      "Utendørsmodulen er langt unna, regnmåleren nesten utenfor rekkevidde."
+    ],
+    "battery": [
+      "Lave batterier",
+      "Vindmåleren er lav, regnmåleren kritisk."
+    ],
+    "module": [
+      "Modul frakoblet",
+      "Soveromsmodulen har ikke vært sett på tre timer."
+    ],
+    "station": [
+      "Stasjon frakoblet",
+      "Stasjonen har mistet Wi-Fi; ingenting nytt kommer inn."
+    ],
+    "cloud": [
+      "Utfall hos Netatmo",
+      "Netatmos tjeneste svarer ikke."
+    ]
+  },
+  "install": {
+    "eyebrow": "Installer",
+    "title": "Fire steg til kortet.",
+    "steps": [
+      [
+        "Opprett en Netatmo-app",
+        "Én gang, på dev.netatmo.com. Det tar omtrent to minutter."
+      ],
+      [
+        "Installer integrasjonen",
+        "Gjennom Marketplace (HACS) som et egendefinert repo, eller for hånd. Start deretter Home Assistant på nytt."
+      ],
+      [
+        "Legg til integrasjonen",
+        "{settings} → {devices_services} → {add_integration} → Netatmo Weather Station. Skriv inn appens klient-ID og klienthemmelighet, og logg på."
+      ],
+      [
+        "Sett kortet på et dashbord",
+        "{add_card} → Netatmo Weather Station. Alt på denne siden stilles inn i den visuelle editoren."
+      ]
+    ],
+    "docs": "Les dokumentasjonen"
+  },
+  "foot": {
+    "unofficial": "Uoffisiell.",
+    "disclaimer": "Ikke tilknyttet, godkjent av eller støttet av Netatmo. «Netatmo» er et varemerke som tilhører Netatmo SAS.",
+    "simulated": "Stasjonen på denne siden er simulert. Ingen data forlater nettleseren din."
+  },
+  "toast": {
+    "hint": "I Home Assistant åpner dette entiteten med historikken.",
+    "close": "Lukk"
+  },
+  "client": {
+    "copied": "Kopiert",
+    "compass": [
+      "N",
+      "NNØ",
+      "NØ",
+      "ØNØ",
+      "Ø",
+      "ØSØ",
+      "SØ",
+      "SSØ",
+      "S",
+      "SSV",
+      "SV",
+      "VSV",
+      "V",
+      "VNV",
+      "NV",
+      "NNV"
+    ],
+    "devices": {
+      "living_room": "Stue",
+      "outdoor": "Ute",
+      "rain": "Regnmåler",
+      "bedroom": "Soverom",
+      "wind": "Vindmåler"
+    },
+    "entities": {
+      "temperature": "Temperatur",
+      "humidity": "Luftfuktighet",
+      "co2": "Karbondioksid",
+      "pressure": "Atmosfærisk trykk",
+      "battery_percent": "Batteri",
+      "reachable": "Tilkobling",
+      "windstrength": "Vindstyrke",
+      "windangle_value": "Vindretning"
+    }
+  },
+  "docs": {
+    "groups": {
+      "start": "Kom i gang",
+      "features": "Funksjoner",
+      "entities": "Entiteter",
+      "automations": "Automasjoner",
+      "card": "Dashbordkort",
+      "help": "Hjelp"
+    },
+    "menu": "Dokumentasjon",
+    "on_this_page": "På denne siden",
+    "prev": "Forrige",
+    "next": "Neste"
+  }
+}

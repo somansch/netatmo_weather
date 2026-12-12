@@ -1,0 +1,193 @@
+{
+  "meta": {
+    "title": "适用于 Home Assistant 的 Netatmo Weather Station",
+    "description": "试用 Home Assistant 集成 Netatmo Weather Station 的仪表盘卡片：真实的卡片，数据来自一个模拟的气象站。"
+  },
+  "nav": {
+    "label": "章节",
+    "try": "在线试用卡片",
+    "install": "安装",
+    "theme": "切换浅色和深色",
+    "language": "本页语言",
+    "docs": "文档"
+  },
+  "suggest": {
+    "text": "本页也有简体中文版。",
+    "go": "切换",
+    "close": "关闭"
+  },
+  "hero": {
+    "eyebrow": "Home Assistant 集成",
+    "title_before": "你的气象站，",
+    "title_em": "实时",
+    "title_after": "呈现，一目了然。",
+    "lede": "直接来自气象站的实时数值，一个你自己在 Netatmo 创建的应用，气象站多年来已测得的数据——还有一张能看出一切是否正常的卡片。",
+    "marketplace": "在 Marketplace 中打开",
+    "reasons": [
+      [
+        "2 分钟",
+        "室内数值，就是此刻的数值",
+        "每 2 分钟直接向气象站本身查询一次温度、湿度、CO₂ 和噪音，得到的是它此刻测到的数值。"
+      ],
+      [
+        "90 分钟",
+        "服务中断不会清空你的仪表盘",
+        "Netatmo 的服务没有响应时，最后的数值会保留，下一次请求会提前。只有 90 分钟没有新数据，实体才会变为不可用。"
+      ],
+      [
+        "1 个应用",
+        "只为你一人计数的请求",
+        "集成用你在 dev.netatmo.com 创建的应用登录。多久查询一次由你决定，它会显示这样每小时有多少次请求。"
+      ],
+      [
+        "多年",
+        "Netatmo 保存的历史记录",
+        "Home Assistant 没有长期统计数据的那些小时会从 Netatmo 加载：使用 Home Assistant 之前的时间，以及服务中断留下的空缺。"
+      ],
+      [
+        "dBm · V",
+        "比常见的实体更多",
+        "绝对气压、当日最低和最高温度及其时间、电池电压、以 dBm 表示的信号强度，以及每台设备上次在线的时间。"
+      ],
+      [
+        "区域",
+        "值得信赖的公共气象数据",
+        "只有你所画圆圈内的气象站才计入，可以排除单个气象站，传感器还会说明一个数值基于多少个气象站。"
+      ]
+    ]
+  },
+  "playground": {
+    "eyebrow": "试用区",
+    "title": "改一改，弄坏它，看它怎么告诉你。",
+    "text": "左边是卡片自带的可视化编辑器，包含它的全部选项——不需要 YAML，也不需要 card-mod。第二个标签页是气象站：它的天气，以及它可能出的问题。",
+    "tab_editor": "卡片编辑器",
+    "tab_station": "气象站",
+    "editor_hint": "这就是卡片自带的编辑器，和 Home Assistant 中显示的一样。上传的图片只留在你的浏览器里。",
+    "wrong": "哪里有问题",
+    "wind_from": "风向",
+    "wind_speed": "风速",
+    "outdoor": "室外",
+    "indoor": "室内",
+    "rain": "降雨",
+    "ha_language": "Home Assistant 的语言",
+    "units": "单位",
+    "metric": "公制",
+    "us": "美制",
+    "tip": "点击卡片上的某个数值：在 Home Assistant 中，这会打开对应的实体。",
+    "yaml_head": "仪表盘保存的内容",
+    "reset": "重置",
+    "copy": "复制",
+    "yaml_note": "只有你改动过的内容。其余一切都沿用卡片的默认值，这样以后的版本还能改进它们。",
+    "note": "本页上的卡片就是集成附带的那个文件。只有它背后的气象站是虚构的。"
+  },
+  "scenarios": {
+    "ok": [
+      "一切正常",
+      "所有连接和电池都正常。"
+    ],
+    "radio": [
+      "无线信号弱",
+      "室外模块离得很远，雨量计几乎超出信号范围。"
+    ],
+    "battery": [
+      "电池电量低",
+      "风速计电量低，雨量计电量严重不足。"
+    ],
+    "module": [
+      "模块离线",
+      "卧室模块已有三小时没有上线。"
+    ],
+    "station": [
+      "气象站离线",
+      "气象站的 Wi-Fi 断了；没有新数据到达。"
+    ],
+    "cloud": [
+      "Netatmo 服务中断",
+      "Netatmo 的服务没有响应。"
+    ]
+  },
+  "install": {
+    "eyebrow": "安装",
+    "title": "四步用上卡片。",
+    "steps": [
+      [
+        "创建 Netatmo 应用",
+        "只需一次，在 dev.netatmo.com 上完成，大约两分钟。"
+      ],
+      [
+        "安装集成",
+        "通过 Marketplace (HACS) 作为自定义存储库安装，或者手动安装。然后重启 Home Assistant。"
+      ],
+      [
+        "添加集成",
+        "{settings} → {devices_services} → {add_integration} → Netatmo Weather Station。输入你的应用的客户端 ID 和客户端密钥，然后登录。"
+      ],
+      [
+        "把卡片放到仪表盘上",
+        "{add_card} → Netatmo Weather Station。本页上的一切都在它的可视化编辑器中设置。"
+      ]
+    ],
+    "docs": "阅读文档"
+  },
+  "foot": {
+    "unofficial": "非官方。",
+    "disclaimer": "与 Netatmo 没有关联，也未获得 Netatmo 的认可或支持。“Netatmo”是 Netatmo SAS 的商标。",
+    "simulated": "本页上的气象站是模拟的。没有任何数据离开你的浏览器。"
+  },
+  "toast": {
+    "hint": "在 Home Assistant 中，这会打开实体及其历史记录。",
+    "close": "关闭"
+  },
+  "client": {
+    "copied": "已复制",
+    "compass": [
+      "北",
+      "北东北",
+      "东北",
+      "东东北",
+      "东",
+      "东东南",
+      "东南",
+      "南东南",
+      "南",
+      "南西南",
+      "西南",
+      "西西南",
+      "西",
+      "西西北",
+      "西北",
+      "北西北"
+    ],
+    "devices": {
+      "living_room": "客厅",
+      "outdoor": "室外",
+      "rain": "雨量计",
+      "bedroom": "卧室",
+      "wind": "风速计"
+    },
+    "entities": {
+      "temperature": "温度",
+      "humidity": "湿度",
+      "co2": "二氧化碳",
+      "pressure": "大气压",
+      "battery_percent": "电池",
+      "reachable": "连通性",
+      "windstrength": "风速",
+      "windangle_value": "风向"
+    }
+  },
+  "docs": {
+    "groups": {
+      "start": "入门",
+      "features": "功能",
+      "entities": "实体",
+      "automations": "自动化",
+      "card": "仪表盘卡片",
+      "help": "帮助"
+    },
+    "menu": "文档",
+    "on_this_page": "本页内容",
+    "prev": "上一页",
+    "next": "下一页"
+  }
+}

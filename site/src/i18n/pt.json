@@ -1,0 +1,193 @@
+{
+  "meta": {
+    "title": "Netatmo Weather Station para o Home Assistant",
+    "description": "Experimente o cartão de dashboard da integração Netatmo Weather Station para o Home Assistant: o cartão verdadeiro, alimentado por uma estação simulada."
+  },
+  "nav": {
+    "label": "Secções",
+    "try": "Experimentar o cartão em direto",
+    "install": "Instalação",
+    "theme": "Alternar entre claro e escuro",
+    "language": "Idioma desta página",
+    "docs": "Documentação"
+  },
+  "suggest": {
+    "text": "Esta página também está disponível em português.",
+    "go": "Mudar",
+    "close": "Fechar"
+  },
+  "hero": {
+    "eyebrow": "Integração para o Home Assistant",
+    "title_before": "A sua estação meteorológica, ",
+    "title_em": "em direto",
+    "title_after": " e num relance.",
+    "lede": "Valores em direto da própria estação, uma aplicação sua na Netatmo, os anos que a sua estação já mediu – e um cartão que mostra se tudo funciona.",
+    "marketplace": "Abrir no Marketplace",
+    "reasons": [
+      [
+        "2 min",
+        "Valores interiores como estão agora",
+        "A cada 2 minutos pergunta-se à própria estação a temperatura, a humidade, o CO₂ e o ruído, tal como os mede nesse momento."
+      ],
+      [
+        "90 min",
+        "As falhas não esvaziam o seu dashboard",
+        "Quando o serviço da Netatmo não responde, os últimos valores mantêm-se e o pedido seguinte chega mais cedo. As entidades só ficam indisponíveis após 90 minutos sem dados novos."
+      ],
+      [
+        "1 app",
+        "Pedidos contados só para si",
+        "A integração inicia sessão com uma aplicação que cria em dev.netatmo.com. Define com que frequência ela pergunta, e ela mostra quantos pedidos por hora isso dá."
+      ],
+      [
+        "Anos",
+        "O histórico que a Netatmo guarda",
+        "As horas para as quais o Home Assistant não tem estatísticas de longo prazo são carregadas da Netatmo: o tempo anterior ao Home Assistant e as lacunas deixadas por falhas."
+      ],
+      [
+        "dBm · V",
+        "Mais do que as entidades habituais",
+        "Pressão absoluta, a temperatura mínima e máxima do dia com as respetivas horas, tensão da bateria, intensidades de sinal em dBm e quando cada dispositivo foi visto pela última vez."
+      ],
+      [
+        "Zonas",
+        "Meteorologia pública em que pode confiar",
+        "Só contam as estações dentro do círculo que desenha, é possível excluir estações individuais, e há sensores que dizem em quantas estações assenta um valor."
+      ]
+    ]
+  },
+  "playground": {
+    "eyebrow": "Experimentar",
+    "title": "Altere-o. Estrague-o. Veja-o avisar.",
+    "text": "À esquerda está o editor visual do próprio cartão, com todas as opções que tem – sem YAML e sem card-mod. O segundo separador é a estação: o tempo que lá faz e o que pode correr mal com ela.",
+    "tab_editor": "Editor do cartão",
+    "tab_station": "Estação",
+    "editor_hint": "Este é o editor do próprio cartão, tal como o Home Assistant o mostra. As imagens carregadas ficam no seu navegador.",
+    "wrong": "O que está mal",
+    "wind_from": "Vento de",
+    "wind_speed": "Velocidade do vento",
+    "outdoor": "Exterior",
+    "indoor": "Interior",
+    "rain": "Chuva",
+    "ha_language": "Idioma do Home Assistant",
+    "units": "Unidades",
+    "metric": "Métricas",
+    "us": "Dos EUA",
+    "tip": "Clique num valor do cartão: no Home Assistant isso abre a entidade.",
+    "yaml_head": "O que o dashboard guarda",
+    "reset": "Repor",
+    "copy": "Copiar",
+    "yaml_note": "Só o que alterou. Tudo o resto segue as predefinições do cartão, para que uma versão posterior as possa melhorar.",
+    "note": "O cartão desta página é o ficheiro que a integração traz. Só a estação por trás dele é inventada."
+  },
+  "scenarios": {
+    "ok": [
+      "Tudo bem",
+      "Todas as ligações e baterias estão bem."
+    ],
+    "radio": [
+      "Rádio fraco",
+      "O módulo exterior está longe, o pluviómetro quase fora de alcance."
+    ],
+    "battery": [
+      "Baterias fracas",
+      "O anemómetro está fraco, o pluviómetro crítico."
+    ],
+    "module": [
+      "Módulo inacessível",
+      "O módulo do quarto não é visto há três horas."
+    ],
+    "station": [
+      "Estação inacessível",
+      "A estação perdeu o Wi-Fi; não chega nada de novo."
+    ],
+    "cloud": [
+      "Falha da Netatmo",
+      "O serviço da Netatmo não responde."
+    ]
+  },
+  "install": {
+    "eyebrow": "Instalar",
+    "title": "Quatro passos até ao cartão.",
+    "steps": [
+      [
+        "Criar uma aplicação Netatmo",
+        "Uma só vez, em dev.netatmo.com. Demora cerca de dois minutos."
+      ],
+      [
+        "Instalar a integração",
+        "Através do Marketplace (HACS) como repositório personalizado, ou à mão. Depois reinicie o Home Assistant."
+      ],
+      [
+        "Adicionar a integração",
+        "{settings} → {devices_services} → {add_integration} → Netatmo Weather Station. Introduza o ID de cliente e o segredo de cliente da sua aplicação e inicie sessão."
+      ],
+      [
+        "Pôr o cartão num dashboard",
+        "{add_card} → Netatmo Weather Station. Tudo o que está nesta página é definido no seu editor visual."
+      ]
+    ],
+    "docs": "Ler a documentação"
+  },
+  "foot": {
+    "unofficial": "Não oficial.",
+    "disclaimer": "Sem afiliação com a Netatmo, nem aprovação ou suporte da sua parte. “Netatmo” é uma marca registada da Netatmo SAS.",
+    "simulated": "A estação desta página é simulada. Nenhum dado sai do seu navegador."
+  },
+  "toast": {
+    "hint": "No Home Assistant isto abre a entidade com o seu histórico.",
+    "close": "Fechar"
+  },
+  "client": {
+    "copied": "Copiado",
+    "compass": [
+      "N",
+      "NNE",
+      "NE",
+      "ENE",
+      "E",
+      "ESE",
+      "SE",
+      "SSE",
+      "S",
+      "SSO",
+      "SO",
+      "OSO",
+      "O",
+      "ONO",
+      "NO",
+      "NNO"
+    ],
+    "devices": {
+      "living_room": "Sala de estar",
+      "outdoor": "Exterior",
+      "rain": "Pluviómetro",
+      "bedroom": "Quarto",
+      "wind": "Anemómetro"
+    },
+    "entities": {
+      "temperature": "Temperatura",
+      "humidity": "Humidade",
+      "co2": "Dióxido de carbono",
+      "pressure": "Pressão atmosférica",
+      "battery_percent": "Bateria",
+      "reachable": "Conectividade",
+      "windstrength": "Velocidade do vento",
+      "windangle_value": "Direção do vento"
+    }
+  },
+  "docs": {
+    "groups": {
+      "start": "Primeiros passos",
+      "features": "Funcionalidades",
+      "entities": "Entidades",
+      "automations": "Automatizações",
+      "card": "Cartão de dashboard",
+      "help": "Ajuda"
+    },
+    "menu": "Documentação",
+    "on_this_page": "Nesta página",
+    "prev": "Anterior",
+    "next": "Seguinte"
+  }
+}

@@ -1,0 +1,193 @@
+{
+  "meta": {
+    "title": "Netatmo Weather Station för Home Assistant",
+    "description": "Prova dashboardkortet i integrationen Netatmo Weather Station för Home Assistant: det riktiga kortet, matat av en simulerad station."
+  },
+  "nav": {
+    "label": "Avsnitt",
+    "try": "Prova kortet live",
+    "install": "Installation",
+    "theme": "Växla mellan ljust och mörkt",
+    "language": "Språk på den här sidan",
+    "docs": "Dokumentation"
+  },
+  "suggest": {
+    "text": "Den här sidan finns också på svenska.",
+    "go": "Byt",
+    "close": "Stäng"
+  },
+  "hero": {
+    "eyebrow": "Integration för Home Assistant",
+    "title_before": "Din väderstation, ",
+    "title_em": "live",
+    "title_after": " och med en enda blick.",
+    "lede": "Livevärden direkt från stationen, en egen app hos Netatmo, åren som din station redan har mätt – och ett kort som visar om allt fungerar.",
+    "marketplace": "Öppna i Marketplace",
+    "reasons": [
+      [
+        "2 min",
+        "Innevärden som de är just nu",
+        "Stationen själv tillfrågas var 2:a minut om temperatur, luftfuktighet, CO₂ och ljudnivå, så som den mäter dem i det ögonblicket."
+      ],
+      [
+        "90 min",
+        "Avbrott tömmer inte din dashboard",
+        "När Netatmos tjänst inte svarar står de senaste värdena kvar och nästa förfrågan kommer tidigare. Entiteter blir otillgängliga först efter 90 minuter utan nya data."
+      ],
+      [
+        "1 app",
+        "Förfrågningar som räknas för dig ensam",
+        "Integrationen loggar in med en app som du skapar på dev.netatmo.com. Du bestämmer hur ofta den frågar, och den visar hur många förfrågningar i timmen det blir."
+      ],
+      [
+        "År",
+        "Historiken som Netatmo sparar",
+        "Timmarna som Home Assistant saknar långtidsstatistik för hämtas från Netatmo: tiden före Home Assistant och luckor efter avbrott."
+      ],
+      [
+        "dBm · V",
+        "Mer än de vanliga entiteterna",
+        "Absolut lufttryck, dagens lägsta och högsta temperatur med tidpunkter, batterispänning, signalstyrkor i dBm och när varje enhet senast sågs."
+      ],
+      [
+        "Områden",
+        "Offentligt väder som du kan lita på",
+        "Bara stationerna inom cirkeln du ritar räknas, enskilda stationer kan uteslutas, och sensorer anger hur många stationer ett värde bygger på."
+      ]
+    ]
+  },
+  "playground": {
+    "eyebrow": "Prova själv",
+    "title": "Ändra det. Stör det. Se hur det säger till.",
+    "text": "Till vänster finns kortets egen visuella redigerare med alla alternativ den har – utan YAML och utan card-mod. Den andra fliken är stationen: dess väder och vad som kan gå fel med den.",
+    "tab_editor": "Kortredigerare",
+    "tab_station": "Station",
+    "editor_hint": "Det här är kortets egen redigerare, så som Home Assistant visar den. Uppladdade bilder stannar i din webbläsare.",
+    "wrong": "Vad som är fel",
+    "wind_from": "Vind från",
+    "wind_speed": "Vindhastighet",
+    "outdoor": "Ute",
+    "indoor": "Inne",
+    "rain": "Regn",
+    "ha_language": "Språk i Home Assistant",
+    "units": "Enheter",
+    "metric": "Metriska",
+    "us": "Amerikanska",
+    "tip": "Klicka på ett värde på kortet: i Home Assistant öppnar det entiteten.",
+    "yaml_head": "Vad dashboarden sparar",
+    "reset": "Återställ",
+    "copy": "Kopiera",
+    "yaml_note": "Bara det du har ändrat. Allt annat följer kortets standardvärden, så att en senare version kan förbättra dem.",
+    "note": "Kortet på den här sidan är filen som integrationen levererar. Bara stationen bakom det är påhittad."
+  },
+  "scenarios": {
+    "ok": [
+      "Allt bra",
+      "Alla förbindelser och batterier är i ordning."
+    ],
+    "radio": [
+      "Svag radio",
+      "Utomhusmodulen är långt borta, regnmätaren nästan utom räckhåll."
+    ],
+    "battery": [
+      "Svaga batterier",
+      "Vindmätarens batteri är lågt, regnmätarens kritiskt."
+    ],
+    "module": [
+      "Modul offline",
+      "Sovrumsmodulen har inte setts på tre timmar."
+    ],
+    "station": [
+      "Station offline",
+      "Stationen har tappat sitt Wi-Fi; inget nytt kommer in."
+    ],
+    "cloud": [
+      "Netatmo-avbrott",
+      "Netatmos tjänst svarar inte."
+    ]
+  },
+  "install": {
+    "eyebrow": "Installera",
+    "title": "Fyra steg till kortet.",
+    "steps": [
+      [
+        "Skapa en Netatmo-app",
+        "En gång, på dev.netatmo.com. Det tar ungefär två minuter."
+      ],
+      [
+        "Installera integrationen",
+        "Via Marketplace (HACS) som ett anpassat arkiv (custom repository), eller för hand. Starta sedan om Home Assistant."
+      ],
+      [
+        "Lägg till integrationen",
+        "{settings} → {devices_services} → {add_integration} → Netatmo Weather Station. Ange din apps klient-ID och klienthemlighet och logga in."
+      ],
+      [
+        "Lägg kortet på en dashboard",
+        "{add_card} → Netatmo Weather Station. Allt på den här sidan ställs in i dess visuella redigerare."
+      ]
+    ],
+    "docs": "Läs dokumentationen"
+  },
+  "foot": {
+    "unofficial": "Inofficiell.",
+    "disclaimer": "Inte knuten till, godkänd av eller stödd av Netatmo. ”Netatmo” är ett varumärke som tillhör Netatmo SAS.",
+    "simulated": "Stationen på den här sidan är simulerad. Inga data lämnar din webbläsare."
+  },
+  "toast": {
+    "hint": "I Home Assistant öppnar det här entiteten med dess historik.",
+    "close": "Stäng"
+  },
+  "client": {
+    "copied": "Kopierat",
+    "compass": [
+      "N",
+      "NNO",
+      "NO",
+      "ONO",
+      "O",
+      "OSO",
+      "SO",
+      "SSO",
+      "S",
+      "SSV",
+      "SV",
+      "VSV",
+      "V",
+      "VNV",
+      "NV",
+      "NNV"
+    ],
+    "devices": {
+      "living_room": "Vardagsrum",
+      "outdoor": "Ute",
+      "rain": "Regnmätare",
+      "bedroom": "Sovrum",
+      "wind": "Vindmätare"
+    },
+    "entities": {
+      "temperature": "Temperatur",
+      "humidity": "Luftfuktighet",
+      "co2": "Koldioxid",
+      "pressure": "Lufttryck",
+      "battery_percent": "Batteri",
+      "reachable": "Anslutning",
+      "windstrength": "Vindhastighet",
+      "windangle_value": "Vindriktning"
+    }
+  },
+  "docs": {
+    "groups": {
+      "start": "Kom igång",
+      "features": "Funktioner",
+      "entities": "Entiteter",
+      "automations": "Automationer",
+      "card": "Dashboardkort",
+      "help": "Hjälp"
+    },
+    "menu": "Dokumentation",
+    "on_this_page": "På den här sidan",
+    "prev": "Föregående",
+    "next": "Nästa"
+  }
+}

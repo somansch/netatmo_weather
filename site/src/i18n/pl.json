@@ -1,0 +1,193 @@
+{
+  "meta": {
+    "title": "Netatmo Weather Station dla Home Assistant",
+    "description": "Wypróbuj kartę dashboardu integracji Netatmo Weather Station dla Home Assistant: prawdziwą kartę, zasilaną przez symulowaną stację."
+  },
+  "nav": {
+    "label": "Sekcje",
+    "try": "Wypróbuj kartę na żywo",
+    "install": "Instalacja",
+    "theme": "Przełącz między jasnym a ciemnym",
+    "language": "Język tej strony",
+    "docs": "Dokumentacja"
+  },
+  "suggest": {
+    "text": "Ta strona jest dostępna także po polsku.",
+    "go": "Przełącz",
+    "close": "Zamknij"
+  },
+  "hero": {
+    "eyebrow": "Integracja dla Home Assistant",
+    "title_before": "Twoja stacja pogodowa, ",
+    "title_em": "na żywo",
+    "title_after": " i na pierwszy rzut oka.",
+    "lede": "Bieżące wartości prosto ze stacji, własna aplikacja w Netatmo, lata, które twoja stacja już zmierzyła – i karta, która pokazuje, czy wszystko działa.",
+    "marketplace": "Otwórz w Marketplace",
+    "reasons": [
+      [
+        "2 min",
+        "Wartości wewnątrz takie, jakie są teraz",
+        "Sama stacja jest co 2 minuty odpytywana o temperaturę, wilgotność, CO₂ i hałas, tak jak mierzy je w danej chwili."
+      ],
+      [
+        "90 min",
+        "Awarie nie opróżniają twojego dashboardu",
+        "Gdy usługa Netatmo nie odpowiada, ostatnie wartości zostają, a następne żądanie przychodzi wcześniej. Encje stają się niedostępne dopiero po 90 minutach bez nowych danych."
+      ],
+      [
+        "1 aplikacja",
+        "Żądania liczone tylko dla ciebie",
+        "Integracja loguje się przez aplikację, którą tworzysz na dev.netatmo.com. Ty ustalasz, jak często pyta, a ona pokazuje, ile żądań na godzinę z tego wychodzi."
+      ],
+      [
+        "Lata",
+        "Historia, którą przechowuje Netatmo",
+        "Godziny, dla których Home Assistant nie ma statystyk długoterminowych, są wczytywane z Netatmo: czas sprzed Home Assistant i luki po awariach."
+      ],
+      [
+        "dBm · V",
+        "Więcej niż zwykłe encje",
+        "Ciśnienie bezwzględne, najniższa i najwyższa temperatura dnia wraz z czasem ich wystąpienia, napięcie baterii, siły sygnału w dBm oraz to, kiedy ostatnio widziano każde urządzenie."
+      ],
+      [
+        "Obszary",
+        "Publiczna pogoda, której możesz ufać",
+        "Liczą się tylko stacje wewnątrz okręgu, który narysujesz, pojedyncze stacje można wykluczyć, a sensory podają, na ilu stacjach opiera się wartość."
+      ]
+    ]
+  },
+  "playground": {
+    "eyebrow": "Plac zabaw",
+    "title": "Zmień ją. Zepsuj ją. Sama ci o tym powie.",
+    "text": "Po lewej jest własny edytor wizualny karty ze wszystkimi jej opcjami – bez YAML i bez card-mod. Druga karta to stacja: jej pogoda i to, co może się w niej zepsuć.",
+    "tab_editor": "Edytor karty",
+    "tab_station": "Stacja",
+    "editor_hint": "To własny edytor karty, taki, jakim pokazuje go Home Assistant. Przesłane obrazy zostają w twojej przeglądarce.",
+    "wrong": "Co nie działa",
+    "wind_from": "Wiatr z kierunku",
+    "wind_speed": "Prędkość wiatru",
+    "outdoor": "Na zewnątrz",
+    "indoor": "Wewnątrz",
+    "rain": "Deszcz",
+    "ha_language": "Język Home Assistant",
+    "units": "Jednostki",
+    "metric": "Metryczne",
+    "us": "Amerykańskie",
+    "tip": "Kliknij wartość na karcie: w Home Assistant otwiera to encję.",
+    "yaml_head": "Co zapisuje dashboard",
+    "reset": "Resetuj",
+    "copy": "Kopiuj",
+    "yaml_note": "Tylko to, co zmienisz. Cała reszta wynika z ustawień domyślnych karty, więc późniejsza wersja może je ulepszyć.",
+    "note": "Karta na tej stronie to plik, który dostarcza integracja. Zmyślona jest tylko stacja, która za nią stoi."
+  },
+  "scenarios": {
+    "ok": [
+      "Wszystko w porządku",
+      "Każde połączenie i każda bateria są w porządku."
+    ],
+    "radio": [
+      "Słaby sygnał radiowy",
+      "Moduł zewnętrzny jest daleko, deszczomierz prawie poza zasięgiem."
+    ],
+    "battery": [
+      "Słabe baterie",
+      "Bateria wiatromierza jest słaba, deszczomierza – krytyczna."
+    ],
+    "module": [
+      "Moduł niedostępny",
+      "Modułu w sypialni nie widziano od trzech godzin."
+    ],
+    "station": [
+      "Stacja niedostępna",
+      "Stacja straciła Wi-Fi; nie przychodzi nic nowego."
+    ],
+    "cloud": [
+      "Awaria Netatmo",
+      "Usługa Netatmo nie odpowiada."
+    ]
+  },
+  "install": {
+    "eyebrow": "Instalacja",
+    "title": "Cztery kroki do karty.",
+    "steps": [
+      [
+        "Utwórz aplikację Netatmo",
+        "Jeden raz, na dev.netatmo.com. Zajmuje to około dwóch minut."
+      ],
+      [
+        "Zainstaluj integrację",
+        "Przez Marketplace (HACS) jako niestandardowe repozytorium albo ręcznie. Następnie uruchom ponownie Home Assistant."
+      ],
+      [
+        "Dodaj integrację",
+        "{settings} → {devices_services} → {add_integration} → Netatmo Weather Station. Wpisz identyfikator klienta i sekret klienta swojej aplikacji i zaloguj się."
+      ],
+      [
+        "Umieść kartę na dashboardzie",
+        "{add_card} → Netatmo Weather Station. Wszystko, co widzisz na tej stronie, ustawia się w jej edytorze wizualnym."
+      ]
+    ],
+    "docs": "Przeczytaj dokumentację"
+  },
+  "foot": {
+    "unofficial": "Nieoficjalne.",
+    "disclaimer": "Projekt nie jest powiązany z Netatmo ani przez Netatmo zatwierdzony czy wspierany. „Netatmo” jest znakiem towarowym Netatmo SAS.",
+    "simulated": "Stacja na tej stronie jest symulowana. Żadne dane nie opuszczają twojej przeglądarki."
+  },
+  "toast": {
+    "hint": "W Home Assistant otwiera to encję z jej historią.",
+    "close": "Zamknij"
+  },
+  "client": {
+    "copied": "Skopiowano",
+    "compass": [
+      "N",
+      "NNE",
+      "NE",
+      "ENE",
+      "E",
+      "ESE",
+      "SE",
+      "SSE",
+      "S",
+      "SSW",
+      "SW",
+      "WSW",
+      "W",
+      "WNW",
+      "NW",
+      "NNW"
+    ],
+    "devices": {
+      "living_room": "Salon",
+      "outdoor": "Na zewnątrz",
+      "rain": "Deszczomierz",
+      "bedroom": "Sypialnia",
+      "wind": "Wiatromierz"
+    },
+    "entities": {
+      "temperature": "Temperatura",
+      "humidity": "Wilgotność",
+      "co2": "Dwutlenek węgla",
+      "pressure": "Ciśnienie atmosferyczne",
+      "battery_percent": "Bateria",
+      "reachable": "Łączność",
+      "windstrength": "Prędkość wiatru",
+      "windangle_value": "Kierunek wiatru"
+    }
+  },
+  "docs": {
+    "groups": {
+      "start": "Pierwsze kroki",
+      "features": "Funkcje",
+      "entities": "Encje",
+      "automations": "Automatyzacje",
+      "card": "Karta dashboardu",
+      "help": "Pomoc"
+    },
+    "menu": "Dokumentacja",
+    "on_this_page": "Na tej stronie",
+    "prev": "Wstecz",
+    "next": "Dalej"
+  }
+}

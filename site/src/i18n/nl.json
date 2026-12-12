@@ -1,0 +1,193 @@
+{
+  "meta": {
+    "title": "Netatmo Weather Station voor Home Assistant",
+    "description": "Probeer de dashboardkaart van de integratie Netatmo Weather Station voor Home Assistant uit: de echte kaart, gevoed door een gesimuleerd station."
+  },
+  "nav": {
+    "label": "Onderdelen",
+    "try": "Probeer de kaart live",
+    "install": "Installatie",
+    "theme": "Wisselen tussen licht en donker",
+    "language": "Taal van deze pagina",
+    "docs": "Documentatie"
+  },
+  "suggest": {
+    "text": "Deze pagina is er ook in het Nederlands.",
+    "go": "Wisselen",
+    "close": "Sluiten"
+  },
+  "hero": {
+    "eyebrow": "Integratie voor Home Assistant",
+    "title_before": "Je weerstation, ",
+    "title_em": "live",
+    "title_after": " en in één oogopslag.",
+    "lede": "Live-waarden van het station zelf, een eigen app bij Netatmo, de jaren die je station al heeft gemeten – en een kaart die laat zien of alles werkt.",
+    "marketplace": "Openen in de Marketplace",
+    "reasons": [
+      [
+        "2 min",
+        "Binnenwaarden zoals ze nu zijn",
+        "Het station zelf wordt elke 2 minuten gevraagd naar temperatuur, luchtvochtigheid, CO₂ en geluid, zoals het die op dat moment meet."
+      ],
+      [
+        "90 min",
+        "Storingen maken je dashboard niet leeg",
+        "Als de dienst van Netatmo niet antwoordt, blijven de laatste waarden staan en komt het volgende verzoek eerder. Entiteiten worden pas na 90 minuten zonder nieuwe gegevens niet beschikbaar."
+      ],
+      [
+        "1 app",
+        "Verzoeken die alleen voor jou tellen",
+        "De integratie meldt zich aan met een app die je op dev.netatmo.com aanmaakt. Jij bepaalt hoe vaak ze vraagt, en ze laat zien hoeveel verzoeken per uur dat oplevert."
+      ],
+      [
+        "Jaren",
+        "De geschiedenis die Netatmo bewaart",
+        "De uren waarvoor Home Assistant geen langetermijnstatistieken heeft, worden uit Netatmo geladen: de tijd vóór Home Assistant en gaten door storingen."
+      ],
+      [
+        "dBm · V",
+        "Meer dan de gebruikelijke entiteiten",
+        "Absolute luchtdruk, de laagste en hoogste temperatuur van de dag met hun tijdstippen, batterijspanning, signaalsterktes in dBm en wanneer elk apparaat voor het laatst is gezien."
+      ],
+      [
+        "Gebieden",
+        "Openbaar weer waarop je kunt vertrouwen",
+        "Alleen de stations binnen de cirkel die je tekent tellen mee, losse stations kun je uitsluiten, en sensoren zeggen op hoeveel stations een waarde berust."
+      ]
+    ]
+  },
+  "playground": {
+    "eyebrow": "Uitproberen",
+    "title": "Verander hem. Verstoor hem. Hij vertelt je wat er mis is.",
+    "text": "Links staat de eigen visuele editor van de kaart, met elke optie die hij heeft – zonder YAML en zonder card-mod. Het tweede tabblad is het station: het weer, en wat er mis mee kan gaan.",
+    "tab_editor": "Kaarteditor",
+    "tab_station": "Station",
+    "editor_hint": "Dit is de eigen editor van de kaart, zoals Home Assistant hem toont. Geüploade afbeeldingen blijven in je browser.",
+    "wrong": "Wat er mis is",
+    "wind_from": "Wind uit",
+    "wind_speed": "Windsnelheid",
+    "outdoor": "Buiten",
+    "indoor": "Binnen",
+    "rain": "Regen",
+    "ha_language": "Taal van Home Assistant",
+    "units": "Eenheden",
+    "metric": "Metrisch",
+    "us": "Amerikaanse eenheden",
+    "tip": "Klik op een waarde op de kaart: in Home Assistant opent dat de entiteit.",
+    "yaml_head": "Wat het dashboard opslaat",
+    "reset": "Herstellen",
+    "copy": "Kopiëren",
+    "yaml_note": "Alleen wat je hebt gewijzigd. Al het andere volgt de standaardwaarden van de kaart, zodat een latere versie ze kan verbeteren.",
+    "note": "De kaart op deze pagina is het bestand dat de integratie meelevert. Alleen het station erachter is verzonnen."
+  },
+  "scenarios": {
+    "ok": [
+      "Alles in orde",
+      "Elke verbinding en elke batterij is in orde."
+    ],
+    "radio": [
+      "Zwak radiosignaal",
+      "De buitenmodule staat ver weg, de regenmeter bijna buiten bereik."
+    ],
+    "battery": [
+      "Lage batterijen",
+      "De windmeter is laag, de regenmeter kritiek."
+    ],
+    "module": [
+      "Module niet bereikbaar",
+      "De module in de slaapkamer is al drie uur niet gezien."
+    ],
+    "station": [
+      "Station niet bereikbaar",
+      "Het station is zijn wifi kwijt; er komt niets nieuws binnen."
+    ],
+    "cloud": [
+      "Netatmo-storing",
+      "De dienst van Netatmo antwoordt niet."
+    ]
+  },
+  "install": {
+    "eyebrow": "Installeren",
+    "title": "Vier stappen naar de kaart.",
+    "steps": [
+      [
+        "Maak een Netatmo-app aan",
+        "Eenmalig, op dev.netatmo.com. Het kost ongeveer twee minuten."
+      ],
+      [
+        "Installeer de integratie",
+        "Via de Marketplace (HACS) als aangepaste repository, of met de hand. Start daarna Home Assistant opnieuw op."
+      ],
+      [
+        "Voeg de integratie toe",
+        "{settings} → {devices_services} → {add_integration} → Netatmo Weather Station. Vul de client-ID en het client-secret van je app in en meld je aan."
+      ],
+      [
+        "Zet de kaart op een dashboard",
+        "{add_card} → Netatmo Weather Station. Alles op deze pagina stel je in de visuele editor van de kaart in."
+      ]
+    ],
+    "docs": "Lees de documentatie"
+  },
+  "foot": {
+    "unofficial": "Onofficieel.",
+    "disclaimer": "Niet verbonden met, goedgekeurd door of ondersteund door Netatmo. “Netatmo” is een handelsmerk van Netatmo SAS.",
+    "simulated": "Het station op deze pagina is gesimuleerd. Er verlaten geen gegevens je browser."
+  },
+  "toast": {
+    "hint": "In Home Assistant opent dit de entiteit met haar geschiedenis.",
+    "close": "Sluiten"
+  },
+  "client": {
+    "copied": "Gekopieerd",
+    "compass": [
+      "N",
+      "NNO",
+      "NO",
+      "ONO",
+      "O",
+      "OZO",
+      "ZO",
+      "ZZO",
+      "Z",
+      "ZZW",
+      "ZW",
+      "WZW",
+      "W",
+      "WNW",
+      "NW",
+      "NNW"
+    ],
+    "devices": {
+      "living_room": "Woonkamer",
+      "outdoor": "Buiten",
+      "rain": "Regenmeter",
+      "bedroom": "Slaapkamer",
+      "wind": "Windmeter"
+    },
+    "entities": {
+      "temperature": "Temperatuur",
+      "humidity": "Luchtvochtigheid",
+      "co2": "Kooldioxide",
+      "pressure": "Atmosferische druk",
+      "battery_percent": "Batterij",
+      "reachable": "Connectiviteit",
+      "windstrength": "Windsnelheid",
+      "windangle_value": "Windrichting"
+    }
+  },
+  "docs": {
+    "groups": {
+      "start": "Aan de slag",
+      "features": "Functies",
+      "entities": "Entiteiten",
+      "automations": "Automatiseringen",
+      "card": "Dashboardkaart",
+      "help": "Hulp"
+    },
+    "menu": "Documentatie",
+    "on_this_page": "Op deze pagina",
+    "prev": "Vorige",
+    "next": "Volgende"
+  }
+}

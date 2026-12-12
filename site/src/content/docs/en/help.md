@@ -1,0 +1,12 @@
+---
+title: "Help and contribution"
+description: "Where to report a problem, how to contribute, and the disclaimer."
+---
+
+If you find a problem, feel free to open an issue and I will do my best to help. If you have something to contribute, your help is greatly appreciated! If you want to add a new feature, please open a pull request first so we can discuss the details.
+
+## Disclaimer
+
+This custom integration is not officially endorsed or supported by Netatmo. It uses Netatmo's public API with an app and an account of your own; Netatmo can change that API and its limits. Provided as is, without warranty - use it at your own risk.
+
+[![Buy Me A Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://buymeacoffee.com/ou4lgpvlju)

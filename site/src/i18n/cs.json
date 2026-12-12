@@ -1,0 +1,193 @@
+{
+  "meta": {
+    "title": "Netatmo Weather Station pro Home Assistant",
+    "description": "Vyzkoušejte kartu pro dashboard z integrace Netatmo Weather Station pro Home Assistant: skutečnou kartu, které dodává data simulovaná stanice."
+  },
+  "nav": {
+    "label": "Oddíly",
+    "try": "Vyzkoušet kartu naživo",
+    "install": "Instalace",
+    "theme": "Přepnout mezi světlým a tmavým vzhledem",
+    "language": "Jazyk této stránky",
+    "docs": "Dokumentace"
+  },
+  "suggest": {
+    "text": "Tato stránka je k dispozici také v češtině.",
+    "go": "Přepnout",
+    "close": "Zavřít"
+  },
+  "hero": {
+    "eyebrow": "Integrace pro Home Assistant",
+    "title_before": "Vaše meteostanice, ",
+    "title_em": "živě",
+    "title_after": " a na první pohled.",
+    "lede": "Živé hodnoty přímo ze stanice, vlastní aplikace u Netatmo, roky, které vaše stanice už naměřila – a karta, která ukazuje, zda vše funguje.",
+    "marketplace": "Otevřít v Marketplace",
+    "reasons": [
+      [
+        "2 min",
+        "Vnitřní hodnoty, jaké jsou právě teď",
+        "Samotná stanice je každé 2 minuty dotazována na teplotu, vlhkost, CO₂ a hluk tak, jak je v tu chvíli měří."
+      ],
+      [
+        "90 min",
+        "Výpadky vám dashboard nevyprázdní",
+        "Když služba Netatmo neodpovídá, poslední hodnoty zůstávají a další požadavek přijde dříve. Entity se stanou nedostupnými až po 90 minutách bez nových dat."
+      ],
+      [
+        "1 aplikace",
+        "Požadavky počítané jen pro vás",
+        "Integrace se přihlašuje aplikací, kterou si vytvoříte na dev.netatmo.com. Sami určíte, jak často se ptá, a ona ukáže, kolik požadavků za hodinu to dělá."
+      ],
+      [
+        "Roky",
+        "Historie, kterou Netatmo uchovává",
+        "Hodiny, pro které Home Assistant nemá dlouhodobé statistiky, se načtou z Netatmo: doba před Home Assistant a mezery po výpadcích."
+      ],
+      [
+        "dBm · V",
+        "Víc než obvyklé entity",
+        "Absolutní tlak, nejnižší a nejvyšší teplota dne s jejich časy, napětí baterie, síly signálu v dBm a kdy bylo každé zařízení naposledy viděno."
+      ],
+      [
+        "Oblasti",
+        "Veřejné počasí, kterému můžete věřit",
+        "Počítají se jen stanice uvnitř kruhu, který nakreslíte, jednotlivé stanice lze vyloučit a senzory říkají, o kolik stanic se hodnota opírá."
+      ]
+    ]
+  },
+  "playground": {
+    "eyebrow": "Hřiště",
+    "title": "Změňte ji. Rozbijte ji. Sledujte, jak vám to řekne.",
+    "text": "Vlevo je vlastní vizuální editor karty se všemi jejími volbami – bez YAML a bez card-mod. Druhá záložka je stanice: její počasí a to, co se na ní může pokazit.",
+    "tab_editor": "Editor karty",
+    "tab_station": "Stanice",
+    "editor_hint": "Toto je vlastní editor karty, jak ho zobrazuje Home Assistant. Nahrané obrázky zůstávají ve vašem prohlížeči.",
+    "wrong": "Co je špatně",
+    "wind_from": "Vítr z",
+    "wind_speed": "Rychlost větru",
+    "outdoor": "Venku",
+    "indoor": "Uvnitř",
+    "rain": "Déšť",
+    "ha_language": "Jazyk Home Assistant",
+    "units": "Jednotky",
+    "metric": "Metrické",
+    "us": "Americké",
+    "tip": "Klikněte na hodnotu na kartě: v Home Assistant se tím otevře entita.",
+    "yaml_head": "Co si dashboard ukládá",
+    "reset": "Obnovit",
+    "copy": "Kopírovat",
+    "yaml_note": "Jen to, co jste změnili. Vše ostatní se řídí výchozími hodnotami karty, takže je pozdější verze může vylepšit.",
+    "note": "Karta na této stránce je soubor, který integrace dodává. Vymyšlená je jen stanice za ní."
+  },
+  "scenarios": {
+    "ok": [
+      "Vše v pořádku",
+      "Každé spojení i každá baterie jsou v pořádku."
+    ],
+    "radio": [
+      "Slabý rádiový signál",
+      "Venkovní modul je daleko, srážkoměr téměř mimo dosah."
+    ],
+    "battery": [
+      "Slabé baterie",
+      "Anemometr má slabou baterii, srážkoměr kritickou."
+    ],
+    "module": [
+      "Modul bez spojení",
+      "Modul v ložnici nebyl viděn už tři hodiny."
+    ],
+    "station": [
+      "Stanice bez spojení",
+      "Stanice ztratila Wi-Fi; nic nového nepřichází."
+    ],
+    "cloud": [
+      "Výpadek Netatmo",
+      "Služba Netatmo neodpovídá."
+    ]
+  },
+  "install": {
+    "eyebrow": "Instalace",
+    "title": "Čtyři kroky ke kartě.",
+    "steps": [
+      [
+        "Vytvořte aplikaci Netatmo",
+        "Jednou, na dev.netatmo.com. Zabere to asi dvě minuty."
+      ],
+      [
+        "Nainstalujte integraci",
+        "Přes Marketplace (HACS) jako vlastní repozitář, nebo ručně. Potom restartujte Home Assistant."
+      ],
+      [
+        "Přidejte integraci",
+        "{settings} → {devices_services} → {add_integration} → Netatmo Weather Station. Zadejte ID klienta a tajný klíč své aplikace a přihlaste se."
+      ],
+      [
+        "Umístěte kartu na dashboard",
+        "{add_card} → Netatmo Weather Station. Vše na této stránce se nastavuje v jejím vizuálním editoru."
+      ]
+    ],
+    "docs": "Přečíst dokumentaci"
+  },
+  "foot": {
+    "unofficial": "Neoficiální.",
+    "disclaimer": "Bez vazby na společnost Netatmo, bez jejího schválení a bez její podpory. „Netatmo“ je ochranná známka společnosti Netatmo SAS.",
+    "simulated": "Stanice na této stránce je simulovaná. Žádná data neopouštějí váš prohlížeč."
+  },
+  "toast": {
+    "hint": "V Home Assistant se tím otevře entita se svou historií.",
+    "close": "Zavřít"
+  },
+  "client": {
+    "copied": "Zkopírováno",
+    "compass": [
+      "S",
+      "SSV",
+      "SV",
+      "VSV",
+      "V",
+      "VJV",
+      "JV",
+      "JJV",
+      "J",
+      "JJZ",
+      "JZ",
+      "ZJZ",
+      "Z",
+      "ZSZ",
+      "SZ",
+      "SSZ"
+    ],
+    "devices": {
+      "living_room": "Obývací pokoj",
+      "outdoor": "Venku",
+      "rain": "Srážkoměr",
+      "bedroom": "Ložnice",
+      "wind": "Anemometr"
+    },
+    "entities": {
+      "temperature": "Teplota",
+      "humidity": "Vlhkost vzduchu",
+      "co2": "Oxid uhličitý",
+      "pressure": "Atmosférický tlak",
+      "battery_percent": "Baterie",
+      "reachable": "Připojení",
+      "windstrength": "Rychlost větru",
+      "windangle_value": "Směr větru"
+    }
+  },
+  "docs": {
+    "groups": {
+      "start": "Začínáme",
+      "features": "Funkce",
+      "entities": "Entity",
+      "automations": "Automatizace",
+      "card": "Karta pro dashboard",
+      "help": "Nápověda"
+    },
+    "menu": "Dokumentace",
+    "on_this_page": "Na této stránce",
+    "prev": "Předchozí",
+    "next": "Další"
+  }
+}

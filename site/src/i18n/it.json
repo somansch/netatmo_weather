@@ -1,0 +1,193 @@
+{
+  "meta": {
+    "title": "Netatmo Weather Station per Home Assistant",
+    "description": "Prova la scheda per dashboard dell'integrazione Netatmo Weather Station per Home Assistant: la scheda vera, alimentata da una stazione simulata."
+  },
+  "nav": {
+    "label": "Sezioni",
+    "try": "Prova la scheda dal vivo",
+    "install": "Installazione",
+    "theme": "Passa dal tema chiaro a quello scuro",
+    "language": "Lingua di questa pagina",
+    "docs": "Documentazione"
+  },
+  "suggest": {
+    "text": "Questa pagina è disponibile anche in italiano.",
+    "go": "Cambia",
+    "close": "Chiudi"
+  },
+  "hero": {
+    "eyebrow": "Integrazione per Home Assistant",
+    "title_before": "La tua stazione meteo, ",
+    "title_em": "dal vivo",
+    "title_after": " e a colpo d'occhio.",
+    "lede": "Valori in tempo reale direttamente dalla stazione, una tua app su Netatmo, gli anni che la tua stazione ha già misurato – e una scheda che mostra se tutto funziona.",
+    "marketplace": "Apri nel Marketplace",
+    "reasons": [
+      [
+        "2 min",
+        "I valori interni come sono adesso",
+        "Ogni 2 minuti viene chiesto alla stazione stessa quali sono temperatura, umidità, CO₂ e rumore, così come li misura in quel momento."
+      ],
+      [
+        "90 min",
+        "Le interruzioni non svuotano la tua dashboard",
+        "Quando il servizio di Netatmo non risponde, gli ultimi valori restano e la richiesta successiva arriva prima. Le entità diventano non disponibili solo dopo 90 minuti senza nuovi dati."
+      ],
+      [
+        "1 app",
+        "Richieste contate solo per te",
+        "L'integrazione accede con un'app che crei su dev.netatmo.com. Decidi tu ogni quanto chiede, e lei mostra quante richieste all'ora ne risultano."
+      ],
+      [
+        "Anni",
+        "La cronologia che Netatmo conserva",
+        "Le ore per cui Home Assistant non ha statistiche a lungo termine vengono caricate da Netatmo: il periodo prima di Home Assistant e i vuoti lasciati dalle interruzioni."
+      ],
+      [
+        "dBm · V",
+        "Più delle solite entità",
+        "Pressione assoluta, la temperatura minima e massima del giorno con i loro orari, tensione della batteria, intensità dei segnali in dBm e quando ogni dispositivo è stato visto l'ultima volta."
+      ],
+      [
+        "Aree",
+        "Meteo pubblico di cui ti puoi fidare",
+        "Contano solo le stazioni all'interno del cerchio che disegni, le singole stazioni si possono escludere e dei sensori dicono su quante stazioni si basa un valore."
+      ]
+    ]
+  },
+  "playground": {
+    "eyebrow": "Area di prova",
+    "title": "Cambiala. Rompila. Guarda come te lo dice.",
+    "text": "A sinistra c'è l'editor visivo della scheda, con tutte le sue opzioni – senza YAML e senza card-mod. La seconda scheda è la stazione: il suo meteo e ciò che può andare storto.",
+    "tab_editor": "Editor della scheda",
+    "tab_station": "Stazione",
+    "editor_hint": "Questo è l'editor della scheda, così come lo mostra Home Assistant. Le immagini caricate restano nel tuo browser.",
+    "wrong": "Cosa non va",
+    "wind_from": "Vento da",
+    "wind_speed": "Velocità del vento",
+    "outdoor": "Esterno",
+    "indoor": "Interno",
+    "rain": "Pioggia",
+    "ha_language": "Lingua di Home Assistant",
+    "units": "Unità",
+    "metric": "Metriche",
+    "us": "Statunitensi",
+    "tip": "Fai clic su un valore della scheda: in Home Assistant questo apre l'entità.",
+    "yaml_head": "Cosa salva la dashboard",
+    "reset": "Ripristina",
+    "copy": "Copia",
+    "yaml_note": "Solo ciò che hai cambiato. Tutto il resto segue i valori predefiniti della scheda, così una versione successiva può migliorarli.",
+    "note": "La scheda in questa pagina è il file fornito con l'integrazione. Solo la stazione che c'è dietro è inventata."
+  },
+  "scenarios": {
+    "ok": [
+      "Tutto a posto",
+      "Ogni collegamento e ogni batteria sono a posto."
+    ],
+    "radio": [
+      "Segnale radio debole",
+      "Il modulo esterno è lontano, il pluviometro quasi fuori portata."
+    ],
+    "battery": [
+      "Batterie scariche",
+      "L'anemometro è scarico, il pluviometro critico."
+    ],
+    "module": [
+      "Modulo non raggiungibile",
+      "Il modulo della camera da letto non viene visto da tre ore."
+    ],
+    "station": [
+      "Stazione non raggiungibile",
+      "La stazione ha perso il Wi-Fi; non arriva nulla di nuovo."
+    ],
+    "cloud": [
+      "Interruzione di Netatmo",
+      "Il servizio di Netatmo non risponde."
+    ]
+  },
+  "install": {
+    "eyebrow": "Installazione",
+    "title": "Quattro passi fino alla scheda.",
+    "steps": [
+      [
+        "Crea un'app Netatmo",
+        "Una volta sola, su dev.netatmo.com. Bastano circa due minuti."
+      ],
+      [
+        "Installa l'integrazione",
+        "Tramite il Marketplace (HACS) come repository personalizzato, oppure a mano. Poi riavvia Home Assistant."
+      ],
+      [
+        "Aggiungi l'integrazione",
+        "{settings} → {devices_services} → {add_integration} → Netatmo Weather Station. Inserisci l'ID client e il segreto client della tua app e accedi."
+      ],
+      [
+        "Metti la scheda su una dashboard",
+        "{add_card} → Netatmo Weather Station. Tutto ciò che vedi in questa pagina si imposta nel suo editor visivo."
+      ]
+    ],
+    "docs": "Leggi la documentazione"
+  },
+  "foot": {
+    "unofficial": "Non ufficiale.",
+    "disclaimer": "Non affiliato a Netatmo, né approvato o supportato da Netatmo. “Netatmo” è un marchio di Netatmo SAS.",
+    "simulated": "La stazione in questa pagina è simulata. Nessun dato lascia il tuo browser."
+  },
+  "toast": {
+    "hint": "In Home Assistant questo apre l'entità con la sua cronologia.",
+    "close": "Chiudi"
+  },
+  "client": {
+    "copied": "Copiato",
+    "compass": [
+      "N",
+      "NNE",
+      "NE",
+      "ENE",
+      "E",
+      "ESE",
+      "SE",
+      "SSE",
+      "S",
+      "SSO",
+      "SO",
+      "OSO",
+      "O",
+      "ONO",
+      "NO",
+      "NNO"
+    ],
+    "devices": {
+      "living_room": "Soggiorno",
+      "outdoor": "Esterno",
+      "rain": "Pluviometro",
+      "bedroom": "Camera da letto",
+      "wind": "Anemometro"
+    },
+    "entities": {
+      "temperature": "Temperatura",
+      "humidity": "Umidità",
+      "co2": "Anidride carbonica",
+      "pressure": "Pressione atmosferica",
+      "battery_percent": "Batteria",
+      "reachable": "Connettività",
+      "windstrength": "Velocità del vento",
+      "windangle_value": "Direzione del vento"
+    }
+  },
+  "docs": {
+    "groups": {
+      "start": "Per iniziare",
+      "features": "Funzioni",
+      "entities": "Entità",
+      "automations": "Automazioni",
+      "card": "Scheda per dashboard",
+      "help": "Aiuto"
+    },
+    "menu": "Documentazione",
+    "on_this_page": "In questa pagina",
+    "prev": "Precedente",
+    "next": "Successiva"
+  }
+}
