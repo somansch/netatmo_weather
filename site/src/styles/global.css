@@ -456,8 +456,9 @@ input[type="range"] { width: 100%; accent-color: var(--accent); margin: 0; }
 @media (max-width: 600px) {
   .top nav a { display: none; }
   .top nav a:first-child { display: block; }
-  .top .language-select { margin-left: auto; }
-  .brand span { display: none; }
+  .top { gap: 12px; }
+  .top .language-select { margin-left: auto; min-width: 0; }
+  .brand span, .version { display: none; }
   .reasons, .steps { grid-template-columns: minmax(0, 1fr); }
 }
 @media (prefers-reduced-motion: reduce) {
