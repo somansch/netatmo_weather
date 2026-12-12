@@ -7,6 +7,7 @@
 [![Downloads](https://img.shields.io/github/downloads/somansch/netatmo_weather/total?style=for-the-badge&label=Downloads)](https://github.com/somansch/netatmo_weather/releases)
 [![Downloads latest](https://img.shields.io/github/downloads/somansch/netatmo_weather/latest/total?style=for-the-badge&label=Downloads%20latest)](https://github.com/somansch/netatmo_weather/releases/latest)
 [![Version](https://img.shields.io/github/v/release/somansch/netatmo_weather?style=for-the-badge&label=Version&color=e83ef7)](https://github.com/somansch/netatmo_weather/releases/latest) <!-- ha-marketplace:exclude-end -->
+[![Website](https://img.shields.io/badge/Website-Docs%20%26%20Live%20Demo-E17000?style=for-the-badge&logo=githubpages&logoColor=white)](https://somansch.github.io/netatmo_weather/)
 [![Buy me a coffee](https://img.shields.io/badge/-Buy%20me%20a%20%E2%98%95%2F%F0%9F%8D%BA-ff6b6b?style=for-the-badge&logo=buymeacoffee&logoColor=white)](https://buymeacoffee.com/ou4lgpvlju)
 
 > **Unofficial.** Not affiliated with, endorsed by or supported by Netatmo. "Netatmo" is a trademark of Netatmo SAS.
