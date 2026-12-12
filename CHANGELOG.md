@@ -2,6 +2,16 @@
 
 All notable changes to this integration are documented here.
 
+## v1.0.3
+
+No change to the integration or the card - this version brings the new website and the shorter README to the Marketplace.
+
+### Added
+- **A website with the documentation and a live demo of the card.** At [somansch.github.io/netatmo_weather](https://somansch.github.io/netatmo_weather/) you can try the card and its visual editor in the browser, on a made-up station, before installing anything. The documentation moved there too, in the 15 languages of the card.
+
+### Changed
+- **The README is short now.** It keeps the overview, the quick start and the installation, and links to the website for everything else. A new badge in the header leads there.
+
 ## v1.0.2
 
 ### Fixed
@@ -17,4 +27,4 @@ All notable changes to this integration are documented here.
 
 ## v1.0.0
 
-Initial release: the Netatmo Weather Station with a Netatmo app of your own - live values of the station every two minutes, the modules in step with their measurements, values that stay through Netatmo's short outages, the history Netatmo keeps loaded into the long-term statistics, public weather areas, a take-over of the built-in integration's entities, and a dashboard card of its own. Everything it does is described in the [README](README.md).
+Initial release: the Netatmo Weather Station with a Netatmo app of your own - live values of the station every two minutes, the modules in step with their measurements, values that stay through Netatmo's short outages, the history Netatmo keeps loaded into the long-term statistics, public weather areas, a take-over of the built-in integration's entities, and a dashboard card of its own. Everything it does is described in the [documentation](https://somansch.github.io/netatmo_weather/docs/).
