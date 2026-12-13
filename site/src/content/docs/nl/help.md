@@ -3,7 +3,7 @@ title: "Hulp en bijdragen"
 description: "Waar je een probleem meldt, hoe je kunt bijdragen, en de disclaimer."
 ---
 
-Als je een probleem vindt, open dan gerust een issue en ik doe mijn best om te helpen. Als je iets wilt bijdragen, wordt je hulp zeer gewaardeerd! Wil je een nieuwe functie toevoegen, open dan eerst een pull request, zodat we de details kunnen bespreken.
+Als je een probleem vindt, open dan gerust een issue en ik doe mijn best om te helpen. Als je iets wilt bijdragen, wordt je hulp zeer gewaardeerd! Wil je een nieuwe functie toevoegen, open dan eerst een issue, zodat we de details kunnen bespreken.
 
 ## Disclaimer
 

@@ -3,7 +3,7 @@ title: "Hjelp og bidrag"
 description: "Hvor du melder et problem, hvordan du bidrar, og ansvarsfraskrivelsen."
 ---
 
-Hvis du finner et problem, er det bare å opprette en sak (issue), så skal jeg gjøre mitt beste for å hjelpe. Hvis du har noe å bidra med, settes hjelpen din stor pris på! Hvis du vil legge til en ny funksjon, ber jeg deg åpne en pull request først, slik at vi kan diskutere detaljene.
+Hvis du finner et problem, er det bare å opprette en sak (issue), så skal jeg gjøre mitt beste for å hjelpe. Hvis du har noe å bidra med, settes hjelpen din stor pris på! Hvis du vil legge til en ny funksjon, ber jeg deg opprette en sak (issue) først, slik at vi kan diskutere detaljene.
 
 ## Ansvarsfraskrivelse
 

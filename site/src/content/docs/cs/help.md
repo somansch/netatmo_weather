@@ -3,7 +3,7 @@ title: "Nápověda a příspěvky"
 description: "Kde nahlásit problém, jak přispět a vyloučení odpovědnosti."
 ---
 
-Pokud narazíte na problém, klidně založte issue a udělám, co bude v mých silách, abych pomohl. Pokud máte čím přispět, velmi si vaší pomoci vážím! Chcete-li přidat novou funkci, otevřete prosím nejprve pull request, abychom mohli probrat podrobnosti.
+Pokud narazíte na problém, klidně založte issue a udělám, co bude v mých silách, abych pomohl. Pokud máte čím přispět, velmi si vaší pomoci vážím! Chcete-li přidat novou funkci, otevřete prosím nejprve issue, abychom mohli probrat podrobnosti.
 
 ## Vyloučení odpovědnosti
 

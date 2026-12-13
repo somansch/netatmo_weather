@@ -3,7 +3,7 @@ title: "Ajuda e contribuição"
 description: "Onde comunicar um problema, como contribuir, e a exclusão de responsabilidade."
 ---
 
-Se encontrar um problema, esteja à vontade para abrir um issue e farei o meu melhor para ajudar. Se tiver algo com que contribuir, a sua ajuda é muito bem-vinda! Se quiser acrescentar uma nova funcionalidade, abra primeiro um pull request para podermos discutir os pormenores.
+Se encontrar um problema, esteja à vontade para abrir um issue e farei o meu melhor para ajudar. Se tiver algo com que contribuir, a sua ajuda é muito bem-vinda! Se quiser acrescentar uma nova funcionalidade, abra primeiro um issue para podermos discutir os pormenores.
 
 ## Exclusão de responsabilidade
 

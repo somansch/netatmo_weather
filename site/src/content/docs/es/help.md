@@ -3,7 +3,7 @@ title: "Ayuda y contribución"
 description: "Dónde informar de un problema, cómo contribuir y el descargo de responsabilidad."
 ---
 
-Si encuentras un problema, no dudes en abrir una incidencia (issue) y haré todo lo posible por ayudar. Si tienes algo que aportar, ¡tu ayuda es muy bienvenida! Si quieres añadir una función nueva, abre primero un pull request para que podamos hablar de los detalles.
+Si encuentras un problema, no dudes en abrir una incidencia (issue) y haré todo lo posible por ayudar. Si tienes algo que aportar, ¡tu ayuda es muy bienvenida! Si quieres añadir una función nueva, abre primero una incidencia para que podamos hablar de los detalles.
 
 ## Descargo de responsabilidad
 

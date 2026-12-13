@@ -3,7 +3,7 @@ title: "Pomoc i współpraca"
 description: "Gdzie zgłosić problem, jak pomóc w rozwoju i zastrzeżenie."
 ---
 
-Jeśli znajdziesz problem, śmiało otwórz zgłoszenie (issue), a zrobię, co w mojej mocy, żeby pomóc. Jeśli chcesz coś wnieść do projektu, twoja pomoc będzie bardzo mile widziana! Jeśli chcesz dodać nową funkcję, otwórz najpierw pull request, żebyśmy mogli omówić szczegóły.
+Jeśli znajdziesz problem, śmiało otwórz zgłoszenie (issue), a zrobię, co w mojej mocy, żeby pomóc. Jeśli chcesz coś wnieść do projektu, twoja pomoc będzie bardzo mile widziana! Jeśli chcesz dodać nową funkcję, otwórz najpierw zgłoszenie, żebyśmy mogli omówić szczegóły.
 
 ## Zastrzeżenie
 
