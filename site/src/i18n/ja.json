@@ -133,6 +133,8 @@
     "unofficial": "非公式です。",
     "disclaimer": "Netatmo との提携、Netatmo による推奨やサポートはありません。「Netatmo」は Netatmo SAS の商標です。",
     "simulated": "このページのステーションはシミュレーションです。データがブラウザーの外に出ることはありません。",
+    "more": "その他の統合:",
+    "more_text": "ほかの統合は {hub} でご覧いただけます。",
     "thanks": "私の統合がお役に立ったなら、コーヒーかビールを一杯いただけると嬉しいです。",
     "coffee": "Buy me a ☕/🍺"
   },

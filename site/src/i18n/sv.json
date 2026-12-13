@@ -133,6 +133,8 @@
     "unofficial": "Inofficiell.",
     "disclaimer": "Inte knuten till, godkänd av eller stödd av Netatmo. ”Netatmo” är ett varumärke som tillhör Netatmo SAS.",
     "simulated": "Stationen på den här sidan är simulerad. Inga data lämnar din webbläsare.",
+    "more": "Fler integrationer:",
+    "more_text": "Ta en titt på {hub} för att utforska mina andra integrationer.",
     "thanks": "Om någon av mina integrationer har hjälpt dig blir jag glad för en kaffe eller en öl.",
     "coffee": "Buy me a ☕/🍺"
   },

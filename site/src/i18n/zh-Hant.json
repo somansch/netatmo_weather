@@ -133,6 +133,8 @@
     "unofficial": "非官方。",
     "disclaimer": "與 Netatmo 無關聯，也未獲 Netatmo 認可或支援。「Netatmo」是 Netatmo SAS 的商標。",
     "simulated": "本頁的氣象站是模擬的。沒有任何資料會離開你的瀏覽器。",
+    "more": "更多整合：",
+    "more_text": "歡迎到 {hub} 看看我的其他整合。",
     "thanks": "如果我的某個整合幫到了你，歡迎請我喝杯咖啡或啤酒。",
     "coffee": "Buy me a ☕/🍺"
   },

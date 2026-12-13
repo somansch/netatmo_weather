@@ -133,6 +133,8 @@
     "unofficial": "Onofficieel.",
     "disclaimer": "Niet verbonden met, goedgekeurd door of ondersteund door Netatmo. “Netatmo” is een handelsmerk van Netatmo SAS.",
     "simulated": "Het station op deze pagina is gesimuleerd. Er verlaten geen gegevens je browser.",
+    "more": "Meer integraties:",
+    "more_text": "Kijk op {hub} om mijn andere integraties te ontdekken.",
     "thanks": "Als een van mijn integraties je heeft geholpen, ben ik blij met een kop koffie of een biertje.",
     "coffee": "Buy me a ☕/🍺"
   },

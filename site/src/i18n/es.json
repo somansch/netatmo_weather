@@ -133,6 +133,8 @@
     "unofficial": "No oficial.",
     "disclaimer": "Sin afiliación, aval ni soporte de Netatmo. «Netatmo» es una marca registrada de Netatmo SAS.",
     "simulated": "La estación de esta página es simulada. Ningún dato sale de tu navegador.",
+    "more": "Más integraciones:",
+    "more_text": "Echa un vistazo a {hub} para descubrir mis otras integraciones.",
     "thanks": "Si alguna de mis integraciones te ha ayudado, me alegraría un café o una cerveza.",
     "coffee": "Buy me a ☕/🍺"
   },

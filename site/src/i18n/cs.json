@@ -133,6 +133,8 @@
     "unofficial": "Neoficiální.",
     "disclaimer": "Bez vazby na společnost Netatmo, bez jejího schválení a bez její podpory. „Netatmo“ je ochranná známka společnosti Netatmo SAS.",
     "simulated": "Stanice na této stránce je simulovaná. Žádná data neopouštějí váš prohlížeč.",
+    "more": "Další integrace:",
+    "more_text": "Podívejte se na {hub} a prozkoumejte mé další integrace.",
     "thanks": "Pokud vám některá z mých integrací pomohla, potěší mě káva nebo pivo.",
     "coffee": "Buy me a ☕/🍺"
   },
