@@ -132,7 +132,9 @@
   "foot": {
     "unofficial": "非官方。",
     "disclaimer": "与 Netatmo 没有关联，也未获得 Netatmo 的认可或支持。“Netatmo”是 Netatmo SAS 的商标。",
-    "simulated": "本页上的气象站是模拟的。没有任何数据离开你的浏览器。"
+    "simulated": "本页上的气象站是模拟的。没有任何数据离开你的浏览器。",
+    "thanks": "如果我的某个集成帮到了你，欢迎请我喝杯咖啡或啤酒。",
+    "coffee": "Buy me a ☕/🍺"
   },
   "toast": {
     "hint": "在 Home Assistant 中，这会打开实体及其历史记录。",

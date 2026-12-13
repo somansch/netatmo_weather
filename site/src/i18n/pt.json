@@ -132,7 +132,9 @@
   "foot": {
     "unofficial": "Não oficial.",
     "disclaimer": "Sem afiliação com a Netatmo, nem aprovação ou suporte da sua parte. “Netatmo” é uma marca registada da Netatmo SAS.",
-    "simulated": "A estação desta página é simulada. Nenhum dado sai do seu navegador."
+    "simulated": "A estação desta página é simulada. Nenhum dado sai do seu navegador.",
+    "thanks": "Se alguma das minhas integrações o ajudou, ficaria contente com um café ou uma cerveja.",
+    "coffee": "Buy me a ☕/🍺"
   },
   "toast": {
     "hint": "No Home Assistant isto abre a entidade com o seu histórico.",

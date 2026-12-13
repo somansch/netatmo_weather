@@ -132,7 +132,9 @@
   "foot": {
     "unofficial": "Nieoficjalne.",
     "disclaimer": "Projekt nie jest powiązany z Netatmo ani przez Netatmo zatwierdzony czy wspierany. „Netatmo” jest znakiem towarowym Netatmo SAS.",
-    "simulated": "Stacja na tej stronie jest symulowana. Żadne dane nie opuszczają twojej przeglądarki."
+    "simulated": "Stacja na tej stronie jest symulowana. Żadne dane nie opuszczają twojej przeglądarki.",
+    "thanks": "Jeśli któraś z moich integracji ci pomogła, ucieszy mnie kawa albo piwo.",
+    "coffee": "Buy me a ☕/🍺"
   },
   "toast": {
     "hint": "W Home Assistant otwiera to encję z jej historią.",

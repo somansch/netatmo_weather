@@ -132,7 +132,9 @@
   "foot": {
     "unofficial": "Non ufficiale.",
     "disclaimer": "Non affiliato a Netatmo, né approvato o supportato da Netatmo. “Netatmo” è un marchio di Netatmo SAS.",
-    "simulated": "La stazione in questa pagina è simulata. Nessun dato lascia il tuo browser."
+    "simulated": "La stazione in questa pagina è simulata. Nessun dato lascia il tuo browser.",
+    "thanks": "Se una delle mie integrazioni ti è stata utile, un caffè o una birra mi farebbe piacere.",
+    "coffee": "Buy me a ☕/🍺"
   },
   "toast": {
     "hint": "In Home Assistant questo apre l'entità con la sua cronologia.",

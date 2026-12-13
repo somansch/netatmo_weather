@@ -132,7 +132,9 @@
   "foot": {
     "unofficial": "Onofficieel.",
     "disclaimer": "Niet verbonden met, goedgekeurd door of ondersteund door Netatmo. “Netatmo” is een handelsmerk van Netatmo SAS.",
-    "simulated": "Het station op deze pagina is gesimuleerd. Er verlaten geen gegevens je browser."
+    "simulated": "Het station op deze pagina is gesimuleerd. Er verlaten geen gegevens je browser.",
+    "thanks": "Als een van mijn integraties je heeft geholpen, ben ik blij met een kop koffie of een biertje.",
+    "coffee": "Buy me a ☕/🍺"
   },
   "toast": {
     "hint": "In Home Assistant opent dit de entiteit met haar geschiedenis.",

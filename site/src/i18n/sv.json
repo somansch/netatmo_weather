@@ -132,7 +132,9 @@
   "foot": {
     "unofficial": "Inofficiell.",
     "disclaimer": "Inte knuten till, godkänd av eller stödd av Netatmo. ”Netatmo” är ett varumärke som tillhör Netatmo SAS.",
-    "simulated": "Stationen på den här sidan är simulerad. Inga data lämnar din webbläsare."
+    "simulated": "Stationen på den här sidan är simulerad. Inga data lämnar din webbläsare.",
+    "thanks": "Om någon av mina integrationer har hjälpt dig blir jag glad för en kaffe eller en öl.",
+    "coffee": "Buy me a ☕/🍺"
   },
   "toast": {
     "hint": "I Home Assistant öppnar det här entiteten med dess historik.",

@@ -132,7 +132,9 @@
   "foot": {
     "unofficial": "Inoffiziell.",
     "disclaimer": "Nicht mit Netatmo verbunden, von Netatmo weder unterstützt noch empfohlen. „Netatmo“ ist eine Marke der Netatmo SAS.",
-    "simulated": "Die Station auf dieser Seite ist simuliert. Es verlassen keine Daten deinen Browser."
+    "simulated": "Die Station auf dieser Seite ist simuliert. Es verlassen keine Daten deinen Browser.",
+    "thanks": "Wenn dir eine meiner Integrationen geholfen hat, freue ich mich über einen Kaffee oder ein Bier.",
+    "coffee": "Buy me a ☕/🍺"
   },
   "toast": {
     "hint": "In Home Assistant öffnet das die Entität mit ihrem Verlauf.",
