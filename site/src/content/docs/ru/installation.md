@@ -21,7 +21,6 @@ description: "Установка интеграции через Marketplace (HA
 
 1. Нажмите кнопку выше — или откройте Marketplace (HACS) в Home Assistant, выберите в меню с тремя точками пользовательские репозитории (**Custom repositories**) и добавьте `https://github.com/somansch/netatmo_weather` с типом **Integration**
 2. Найдите «Netatmo Weather Station» и нажмите кнопку загрузки (**Download**)
-3. Перезапустите Home Assistant
 
 ## Вручную
 

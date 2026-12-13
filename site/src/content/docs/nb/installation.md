@@ -21,7 +21,6 @@ Den anbefalte måten. Inntil Netatmo Weather Station står i standardlisten til 
 
 1. Klikk på knappen ovenfor – eller åpne Marketplace (HACS) i Home Assistant, velg **egendefinerte repoer (Custom repositories)** fra de tre prikkene, og legg til `https://github.com/somansch/netatmo_weather` som **Integration**
 2. Søk etter «Netatmo Weather Station» og klikk på **Last ned (Download)**
-3. Start Home Assistant på nytt
 
 ## Manuelt
 

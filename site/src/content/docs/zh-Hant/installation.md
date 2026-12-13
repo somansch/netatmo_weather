@@ -21,7 +21,6 @@ description: "透過 Marketplace (HACS) 或手動安裝整合。"
 
 1. 點擊上方的按鈕，或在 Home Assistant 中開啟 Marketplace (HACS)，從三個點的選單選擇**自訂儲存庫 (Custom repositories)**，並把 `https://github.com/somansch/netatmo_weather` 新增為**整合 (Integration)**
 2. 搜尋「Netatmo Weather Station」並點擊**下載 (Download)**
-3. 重新啟動 Home Assistant
 
 ## 手動
 

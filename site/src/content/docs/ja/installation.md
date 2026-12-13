@@ -21,7 +21,6 @@ Home Assistant **2026.9** 以降と、[自分専用の Netatmo アプリ](../net
 
 1. 上のボタンをクリックします。または、Home Assistant で Marketplace (HACS) を開き、3 点メニューからカスタムリポジトリ (**Custom repositories**) を選び、`https://github.com/somansch/netatmo_weather` を種類「統合」(**Integration**) として追加します
 2. 「Netatmo Weather Station」を検索し、ダウンロード (**Download**) をクリックします
-3. Home Assistant を再起動します
 
 ## 手動
 
