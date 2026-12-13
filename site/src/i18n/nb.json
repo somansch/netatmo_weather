@@ -116,7 +116,7 @@
       ],
       [
         "Installer integrasjonen",
-        "Gjennom Marketplace (HACS) som et egendefinert repo, eller for hånd. Start deretter Home Assistant på nytt."
+        "Gjennom Marketplace (HACS) som et egendefinert repo, eller for hånd."
       ],
       [
         "Legg til integrasjonen",

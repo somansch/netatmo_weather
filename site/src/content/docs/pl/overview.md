@@ -20,7 +20,7 @@ Zostań przy wbudowanej integracji, jeśli używasz **termostatów, kamer, dzwon
 ## Szybki start
 
 1. **Utwórz aplikację Netatmo** na dev.netatmo.com – jeden raz, dwie minuty. Zobacz [Utwórz aplikację Netatmo](netatmo-app/).
-2. **Zainstaluj** przez [Marketplace (HACS)](installation/#marketplace-hacs) albo [ręcznie](installation/#ręcznie), a następnie uruchom ponownie Home Assistant.
+2. **Zainstaluj** przez [Marketplace (HACS)](installation/#marketplace-hacs) albo [ręcznie](installation/#ręcznie).
 3. Przejdź do **Ustawienia → Urządzenia oraz usługi → Dodaj integrację** i wyszukaj „Netatmo Weather Station”. Wpisz identyfikator klienta i sekret klienta swojej aplikacji, a następnie zaloguj się w Netatmo.
 4. Konfiguracja pokazuje każdą stację i każdy moduł, jedno po drugim: nadaj nazwę i wybierz, czy urządzenie [przejmuje](setup/#przejęcie-z-wbudowanej-integracji) encje, które ma już dla niego wbudowana integracja.
 5. Wybierz, czy używać [webhooka](webhook/). Gotowe – historia zaczyna się wczytywać w tle.

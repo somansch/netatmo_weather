@@ -20,7 +20,7 @@ Zůstaňte u vestavěné integrace, pokud používáte **termostaty, kamery, zvo
 ## Rychlý start
 
 1. **Vytvořte aplikaci Netatmo** na dev.netatmo.com - jednou, dvě minuty. Viz [Vytvoření aplikace Netatmo](netatmo-app/).
-2. **Nainstalujte** integraci přes [Marketplace (HACS)](installation/#marketplace-hacs) nebo [ručně](installation/#ručně) a potom restartujte Home Assistant.
+2. **Nainstalujte** integraci přes [Marketplace (HACS)](installation/#marketplace-hacs) nebo [ručně](installation/#ručně).
 3. Přejděte do **Nastavení → Zařízení a služby → Přidat integraci** a vyhledejte „Netatmo Weather Station“. Zadejte ID klienta a tajný klíč klienta své aplikace a potom se přihlaste u Netatmo.
 4. Průvodce nastavením ukáže každou stanici a každý modul, jeden po druhém: dejte zařízení název a zvolte, zda [převezme](setup/#převzetí-z-vestavěné-integrace) entity, které pro něj vestavěná integrace už má.
 5. Zvolte, zda se má používat [webhook](webhook/). Hotovo - historie se začne načítat na pozadí.

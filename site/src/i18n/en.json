@@ -116,7 +116,7 @@
       ],
       [
         "Install the integration",
-        "Through the Marketplace (HACS) as a custom repository, or by hand. Then restart Home Assistant."
+        "Through the Marketplace (HACS) as a custom repository, or by hand."
       ],
       [
         "Add the integration",

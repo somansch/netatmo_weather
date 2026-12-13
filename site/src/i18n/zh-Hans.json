@@ -116,7 +116,7 @@
       ],
       [
         "安装集成",
-        "通过 Marketplace (HACS) 作为自定义存储库安装，或者手动安装。然后重启 Home Assistant。"
+        "通过 Marketplace (HACS) 作为自定义存储库安装，或者手动安装。"
       ],
       [
         "添加集成",

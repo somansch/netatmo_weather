@@ -20,7 +20,7 @@ Stay with the built-in integration if you use Netatmo's **thermostats, cameras, 
 ## Quick start
 
 1. **Create a Netatmo app** at dev.netatmo.com - once, two minutes. See [Create a Netatmo app](netatmo-app/).
-2. **Install** via [Marketplace (HACS)](installation/#marketplace-hacs) or [manually](installation/#manual), then restart Home Assistant.
+2. **Install** via [Marketplace (HACS)](installation/#marketplace-hacs) or [manually](installation/#manual).
 3. Go to **Settings → Devices & services → Add integration** and search for "Netatmo Weather Station". Enter the client ID and the client secret of your app, then sign in at Netatmo.
 4. The setup shows every station and module, one after the other: give it a name, and choose whether it [takes over](setup/#taking-over-from-the-built-in-integration) the entities the built-in integration already has for it.
 5. Choose whether to use the [webhook](webhook/). Done - the history starts loading in the background.

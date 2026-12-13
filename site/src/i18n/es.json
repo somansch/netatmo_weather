@@ -116,7 +116,7 @@
       ],
       [
         "Instala la integración",
-        "A través del Marketplace (HACS) como repositorio personalizado, o a mano. Después reinicia Home Assistant."
+        "A través del Marketplace (HACS) como repositorio personalizado, o a mano."
       ],
       [
         "Añade la integración",

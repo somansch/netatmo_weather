@@ -20,7 +20,7 @@ Home Assistant 已經有一個 Netatmo 整合，對許多人來說那就夠用�
 ## 快速上手
 
 1. 在 dev.netatmo.com **建立 Netatmo 應用程式**，只要一次，兩分鐘。請參閱[建立 Netatmo 應用程式](netatmo-app/)。
-2. 透過 [Marketplace (HACS)](installation/#marketplace-hacs) 或[手動](installation/#手動)**安裝**，然後重新啟動 Home Assistant。
+2. 透過 [Marketplace (HACS)](installation/#marketplace-hacs) 或[手動](installation/#手動)**安裝**。
 3. 前往**設定 → 裝置與服務 → 增加整合**，搜尋「Netatmo Weather Station」。輸入你的應用程式的用戶端 ID 與用戶端密鑰，然後在 Netatmo 登入。
 4. 設定流程會逐一顯示每個氣象站與模組：為它取個名稱，並選擇它是否[接管](setup/#從內建整合接管)內建整合已為它建立的實體。
 5. 選擇是否使用 [webhook](webhook/)。完成，歷史紀錄會在背景開始載入。

@@ -20,7 +20,7 @@ Stanna hos den inbyggda integrationen om du använder Netatmos **termostater, ka
 ## Snabbstart
 
 1. **Skapa en Netatmo-app** på dev.netatmo.com – en gång, två minuter. Se [Skapa en Netatmo-app](netatmo-app/).
-2. **Installera** via [Marketplace (HACS)](installation/#marketplace-hacs) eller [manuellt](installation/#manuellt), och starta sedan om Home Assistant.
+2. **Installera** via [Marketplace (HACS)](installation/#marketplace-hacs) eller [manuellt](installation/#manuellt).
 3. Gå till **Inställningar → Enheter och tjänster → Lägg till integration** och sök efter ”Netatmo Weather Station”. Ange din apps klient-ID och klienthemlighet, och logga sedan in hos Netatmo.
 4. Konfigurationen visar varje station och modul, en i taget: ge den ett namn och välj om den [tar över](setup/#ta-över-från-den-inbyggda-integrationen) entiteterna som den inbyggda integrationen redan har för den.
 5. Välj om [webhooken](webhook/) ska användas. Klart – historiken börjar hämtas i bakgrunden.

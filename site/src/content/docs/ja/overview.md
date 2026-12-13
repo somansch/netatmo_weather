@@ -20,7 +20,7 @@ Netatmo の**サーモスタット、カメラ、ドアベルなどほかの製�
 ## クイックスタート
 
 1. dev.netatmo.com で **Netatmo アプリを作成**します。一度だけ、2 分で終わります。[Netatmo アプリを作成する](netatmo-app/)を参照してください。
-2. [Marketplace (HACS)](installation/#marketplace-hacs) から、または[手動](installation/#手動)で**インストール**し、Home Assistant を再起動します。
+2. [Marketplace (HACS)](installation/#marketplace-hacs) から、または[手動](installation/#手動)で**インストール**します。
 3. **設定 → デバイスとサービス → 統合を追加** を開き、「Netatmo Weather Station」を検索します。アプリのクライアント ID とクライアントシークレットを入力し、Netatmo にサインインします。
 4. セットアップでは、ステーションとモジュールが 1 台ずつ順に表示されます。名前を付け、組み込みの統合がそのデバイス用にすでに持っているエンティティを[引き継ぐ](setup/#組み込みの統合から引き継ぐ)かどうかを選びます。
 5. [Webhook](webhook/) を使うかどうかを選びます。これで完了です。履歴の読み込みがバックグラウンドで始まります。

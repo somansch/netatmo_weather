@@ -20,7 +20,7 @@ Restez avec l'intégration native si vous utilisez les **thermostats, caméras, 
 ## Démarrage rapide
 
 1. **Créez une application Netatmo** sur dev.netatmo.com - une seule fois, deux minutes. Voir [Créer une application Netatmo](netatmo-app/).
-2. **Installez** l'intégration via le [Marketplace (HACS)](installation/#marketplace-hacs) ou [à la main](installation/#installation-manuelle), puis redémarrez Home Assistant.
+2. **Installez** l'intégration via le [Marketplace (HACS)](installation/#marketplace-hacs) ou [à la main](installation/#installation-manuelle).
 3. Allez dans **Paramètres → Appareils et services → Ajouter une intégration** et recherchez « Netatmo Weather Station ». Saisissez l'ID client et le secret client de votre application, puis connectez-vous chez Netatmo.
 4. La configuration affiche chaque station et chaque module, l'un après l'autre : donnez-lui un nom, et choisissez s'il [reprend](setup/#reprise-depuis-lintégration-native) les entités que l'intégration native possède déjà pour lui.
 5. Choisissez d'utiliser ou non le [webhook](webhook/). C'est fait - l'historique commence à se charger en arrière-plan.

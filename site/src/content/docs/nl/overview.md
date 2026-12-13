@@ -20,7 +20,7 @@ Blijf bij de ingebouwde integratie als je **thermostaten, camera's, deurbellen o
 ## Snelle start
 
 1. **Maak een Netatmo-app aan** op dev.netatmo.com - eenmalig, twee minuten. Zie [Een Netatmo-app aanmaken](netatmo-app/).
-2. **Installeer** via de [Marketplace (HACS)](installation/#marketplace-hacs) of [handmatig](installation/#handmatig), en start daarna Home Assistant opnieuw op.
+2. **Installeer** via de [Marketplace (HACS)](installation/#marketplace-hacs) of [handmatig](installation/#handmatig).
 3. Ga naar **Instellingen → Apparaten en diensten → Integratie toevoegen** en zoek naar "Netatmo Weather Station". Vul de client-ID en het client-secret van je app in en meld je daarna aan bij Netatmo.
 4. De installatie toont elk station en elke module, een voor een: geef het apparaat een naam en kies of het de entiteiten [overneemt](setup/#overnemen-van-de-ingebouwde-integratie) die de ingebouwde integratie er al voor heeft.
 5. Kies of je de [webhook](webhook/) wilt gebruiken. Klaar - de geschiedenis wordt op de achtergrond geladen.
