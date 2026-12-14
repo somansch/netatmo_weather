@@ -2,6 +2,15 @@
 
 All notable changes to this integration are documented here.
 
+## v1.0.4
+
+### Security
+- **An icon in the card's configuration can no longer carry code.** The status tiles put the cloud icon and the device icons into the page without escaping them. A card configuration copied from someone else could have run a script in the browser of everyone who opened that dashboard with the status tiles on. These icons are escaped now, like all the others.
+
+### Fixed
+- **The diagnostics download no longer contains personal data from Netatmo's events.** Only a few fields at the top level of an event were masked. The account with its email address, the home, the names, the device addresses and the coordinates are masked now at any depth. If you posted a diagnostics file in public before, check its `recent_events`.
+- **The options open while the integration is not running**, for example when Netatmo had an outage during the start. "Own station" shows a dash in place of the number of requests sent, and excluding stations says that they are not known right now. Both ended in an unknown error before.
+
 ## v1.0.3
 
 No change to the integration or the card - this version brings the new website and the shorter README to the Marketplace.

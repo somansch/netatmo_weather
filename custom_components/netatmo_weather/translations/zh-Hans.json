@@ -184,7 +184,8 @@
   },
   "options": {
     "abort": {
-      "no_stations": "Netatmo 尚未提供此区域的任何气象站。"
+      "no_stations": "Netatmo 尚未提供此区域的任何气象站。",
+      "not_loaded": "此集成当前未运行，因此无法得知其气象站。请在 Netatmo 恢复响应后重试。"
     },
     "error": {
       "name_exists": "已存在同名的区域。",

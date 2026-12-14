@@ -34,6 +34,29 @@ TO_REDACT = {
     "home_ids",
 }
 
+# What identifies the person, the home or a device in a webhook event, at any
+# depth: Netatmo can nest the account, the home and the modules.
+TO_REDACT_EVENT = TO_REDACT | {
+    "user",
+    "user_id",
+    "email",
+    "mail",
+    "home",
+    "home_id",
+    "home_name",
+    "device_id",
+    "module_id",
+    "bridge",
+    "id",
+    "_id",
+    "name",
+    "station_name",
+    "module_name",
+    "coordinates",
+    "location",
+    "place",
+}
+
 
 def _time(value: Any) -> str | None:
     return value.isoformat() if value is not None else None
@@ -84,7 +107,9 @@ async def async_get_config_entry_diagnostics(
             "events_rejected": hook.events_rejected,
             "last_event": _time(hook.last_event),
             "last_measurement": _time(hook.last_measurement),
-            "recent_events": list(hook.recent),
+            "recent_events": [
+                async_redact_data(event, TO_REDACT_EVENT) for event in hook.recent
+            ],
         },
         "requests": {
             "last_hour": runtime.api.requests_last_hour,

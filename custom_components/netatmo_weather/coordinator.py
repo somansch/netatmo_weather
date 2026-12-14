@@ -170,6 +170,7 @@ class WebhookState:
     # The addresses Netatmo holds for this app, and those this instance replaced.
     registered: list[str] = field(default_factory=list)
     replaced: list[str] = field(default_factory=list)
+    # The last events as received; the diagnostics redact them.
     recent: deque[dict[str, Any]] = field(
         default_factory=lambda: deque(maxlen=EVENT_LOG_SIZE)
     )

@@ -184,7 +184,8 @@
   },
   "options": {
     "abort": {
-      "no_stations": "Netatmo has not delivered any stations for this area yet."
+      "no_stations": "Netatmo has not delivered any stations for this area yet.",
+      "not_loaded": "The integration is not running right now, so its stations are not known. Try again once Netatmo answers."
     },
     "error": {
       "name_exists": "An area with this name already exists.",

@@ -184,7 +184,8 @@
   },
   "options": {
     "abort": {
-      "no_stations": "Netatmo nie dostarczyło jeszcze żadnych stacji dla tego obszaru."
+      "no_stations": "Netatmo nie dostarczyło jeszcze żadnych stacji dla tego obszaru.",
+      "not_loaded": "Integracja obecnie nie działa, więc jej stacje nie są znane. Spróbuj ponownie, gdy Netatmo będzie odpowiadać."
     },
     "error": {
       "name_exists": "Obszar o tej nazwie już istnieje.",

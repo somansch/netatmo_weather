@@ -184,7 +184,8 @@
   },
   "options": {
     "abort": {
-      "no_stations": "Netatmo pro tuto oblast zatím nedodalo žádné stanice."
+      "no_stations": "Netatmo pro tuto oblast zatím nedodalo žádné stanice.",
+      "not_loaded": "Integrace právě neběží, proto nejsou její stanice známy. Zkuste to znovu, až bude Netatmo odpovídat."
     },
     "error": {
       "name_exists": "Oblast s tímto názvem už existuje.",

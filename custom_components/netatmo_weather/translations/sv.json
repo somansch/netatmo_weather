@@ -184,7 +184,8 @@
   },
   "options": {
     "abort": {
-      "no_stations": "Netatmo har ännu inte levererat några stationer för det här området."
+      "no_stations": "Netatmo har ännu inte levererat några stationer för det här området.",
+      "not_loaded": "Integrationen körs inte just nu, så dess stationer är inte kända. Försök igen när Netatmo svarar."
     },
     "error": {
       "name_exists": "Det finns redan ett område med det här namnet.",

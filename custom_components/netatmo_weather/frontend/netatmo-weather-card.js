@@ -5938,7 +5938,7 @@
       const config = this._config;
       return (
         `<div class="tile ${level}${entity ? " link" : ""}"${moreInfo(entity)}>` +
-        `<div class="tile-label" style="${elementStyle(config, "tile")}"><ha-icon icon="${icon}"></ha-icon><span>${escapeHtml(label)}</span></div>` +
+        `<div class="tile-label" style="${elementStyle(config, "tile")}"><ha-icon icon="${escapeHtml(icon)}"></ha-icon><span>${escapeHtml(label)}</span></div>` +
         `<div class="tile-value state" style="${elementStyle(config, "tile_value")}">${escapeHtml(value)}</div>` +
         `<div class="tile-sub" style="${elementStyle(config, "tile")}">${escapeHtml(sub)}</div>` +
         `</div>`

@@ -33,16 +33,6 @@ from .coordinator import NetatmoConfigEntry, StationCoordinator, WebhookState
 _LOGGER = logging.getLogger(__name__)
 
 SIGNATURE_HEADER = "X-Netatmo-secret"
-# Top-level fields of an event that identify the person or the home.
-_PRIVATE_FIELDS = ("user_id", "home_id", "home_name", "device_id")
-
-
-def _redacted(payload: dict[str, Any]) -> dict[str, Any]:
-    """Return an event without the fields that identify the user."""
-    return {
-        key: ("**REDACTED**" if key in _PRIVATE_FIELDS else value)
-        for key, value in payload.items()
-    }
 
 
 async def _client_secret(hass: HomeAssistant, entry: NetatmoConfigEntry) -> str | None:
@@ -344,7 +334,7 @@ async def _async_handle(
 
     state.events_received += 1
     state.last_event = dt_util.utcnow()
-    state.recent.append(_redacted(payload))
+    state.recent.append(payload)
     push_type = payload.get("push_type")
     _LOGGER.debug("Webhook event %s received", push_type)
 

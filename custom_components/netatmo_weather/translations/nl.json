@@ -184,7 +184,8 @@
   },
   "options": {
     "abort": {
-      "no_stations": "Netatmo heeft voor dit gebied nog geen stations geleverd."
+      "no_stations": "Netatmo heeft voor dit gebied nog geen stations geleverd.",
+      "not_loaded": "De integratie draait op dit moment niet, daarom zijn de stations niet bekend. Probeer het opnieuw zodra Netatmo antwoordt."
     },
     "error": {
       "name_exists": "Er bestaat al een gebied met deze naam.",

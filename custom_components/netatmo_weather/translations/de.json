@@ -184,7 +184,8 @@
   },
   "options": {
     "abort": {
-      "no_stations": "Netatmo hat für dieses Gebiet noch keine Stationen geliefert."
+      "no_stations": "Netatmo hat für dieses Gebiet noch keine Stationen geliefert.",
+      "not_loaded": "Die Integration läuft gerade nicht, deshalb sind ihre Stationen nicht bekannt. Versuche es erneut, sobald Netatmo antwortet."
     },
     "error": {
       "name_exists": "Ein Gebiet mit diesem Namen gibt es schon.",

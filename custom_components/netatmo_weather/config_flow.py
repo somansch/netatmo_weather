@@ -14,6 +14,7 @@ from homeassistant.components import webhook
 from homeassistant.config_entries import (
     SOURCE_REAUTH,
     ConfigEntry,
+    ConfigEntryState,
     ConfigFlowResult,
     OptionsFlow,
 )
@@ -406,6 +407,11 @@ class NetatmoWeatherOptionsFlow(OptionsFlow):
         """Return the unit after a number of minutes, in the instance's language."""
         return str(for_language(LABEL_WORDS, self.hass.config.language)["unit_minutes"])
 
+    @property
+    def _loaded(self) -> bool:
+        """Return True while the entry runs; only then it has runtime data."""
+        return self.config_entry.state is ConfigEntryState.LOADED
+
     async def async_step_init(
         self, user_input: dict[str, Any] | None = None
     ) -> ConfigFlowResult:
@@ -473,7 +479,11 @@ class NetatmoWeatherOptionsFlow(OptionsFlow):
             ),
             description_placeholders={
                 "planned": str(requests_planned(options)),
-                "sent": str(self.config_entry.runtime_data.api.requests_last_hour),
+                "sent": (
+                    str(self.config_entry.runtime_data.api.requests_last_hour)
+                    if self._loaded
+                    else "–"
+                ),
                 "limit": str(API_LIMIT_PER_HOUR),
             },
         )
@@ -558,6 +568,8 @@ class NetatmoWeatherOptionsFlow(OptionsFlow):
                 data={**self.config_entry.options, CONF_WEATHER_AREAS: areas}
             )
 
+        if not self._loaded:
+            return self.async_abort(reason="not_loaded")
         excluded = list(area.get(CONF_EXCLUDED) or [])
         coordinator = self.config_entry.runtime_data.areas.get(self._area)
         away = {

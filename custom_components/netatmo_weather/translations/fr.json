@@ -184,7 +184,8 @@
   },
   "options": {
     "abort": {
-      "no_stations": "Netatmo n'a encore fourni aucune station pour cette zone."
+      "no_stations": "Netatmo n'a encore fourni aucune station pour cette zone.",
+      "not_loaded": "L'intégration ne fonctionne pas pour le moment, ses stations ne sont donc pas connues. Réessayez dès que Netatmo répond."
     },
     "error": {
       "name_exists": "Une zone portant ce nom existe déjà.",
