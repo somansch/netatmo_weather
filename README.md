@@ -1,7 +1,7 @@
 <!-- ha-marketplace:exclude-start -->
 # <img src="https://raw.githubusercontent.com/somansch/netatmo_weather/main/custom_components/netatmo_weather/brand/icon.png" width="40" height="40" align="top"> Netatmo Weather Station Integration for Home Assistant - live values, your own Netatmo app, and the history Netatmo keeps
 
-[![Marketplace (HACS)](https://img.shields.io/badge/Marketplace%20%28HACS%29-Custom-41BDF5?style=for-the-badge&logo=homeassistantcommunitystore&logoColor=white)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=somansch&repository=netatmo_weather&category=Integration)
+[![Marketplace (HACS)](https://img.shields.io/badge/Marketplace%20%28HACS%29-Default-41BDF5?style=for-the-badge&logo=homeassistantcommunitystore&logoColor=white)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=somansch&repository=netatmo_weather&category=Integration)
 [![Home Assistant](https://img.shields.io/badge/Home%20Assistant-2026.9%2B-41BDF5?style=for-the-badge&logo=homeassistant&logoColor=white)](https://www.home-assistant.io/)
 [![License](https://img.shields.io/github/license/somansch/netatmo_weather?style=for-the-badge)](https://github.com/somansch/netatmo_weather/blob/main/LICENSE)
 [![Downloads](https://img.shields.io/github/downloads/somansch/netatmo_weather/total?style=for-the-badge&label=Downloads)](https://github.com/somansch/netatmo_weather/releases)
@@ -69,12 +69,12 @@ Two things, in one download:
 
 ### Marketplace (HACS)
 
-The recommended way. Until Netatmo Weather Station is in the Marketplace's default list, add it as a custom repository:
+The recommended way. Netatmo Weather Station is in the default list of the Marketplace - the store Home Assistant 2026.11 ships, HACS on earlier versions - so there is no repository to add:
 
 [![Open Marketplace repository on My Home Assistant](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=somansch&repository=netatmo_weather&category=Integration)
 
-1. Click the button above - or open Marketplace (HACS) in Home Assistant, choose **Custom repositories** from the three dots, and add `https://github.com/somansch/netatmo_weather` as an **Integration**
-2. Search for "Netatmo Weather Station" and click **Download**
+1. Click the button above, or open Marketplace (HACS) in Home Assistant and search for "Netatmo Weather Station"
+2. Click **Download**
 
 ### Manual
 

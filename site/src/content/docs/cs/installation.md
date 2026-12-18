@@ -15,12 +15,12 @@ Dvě věci v jednom stažení:
 
 ## Marketplace (HACS)
 
-Doporučený způsob. Dokud Netatmo Weather Station není ve výchozím seznamu Marketplace, přidejte ji jako vlastní repozitář:
+Doporučený způsob. Netatmo Weather Station je ve výchozím seznamu Marketplace – obchodu, který dodává Home Assistant 2026.11, ve starších verzích HACS – takže není třeba přidávat žádný repozitář:
 
 [![Otevřít repozitář Marketplace v My Home Assistant](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=somansch&repository=netatmo_weather&category=Integration)
 
-1. Klikněte na tlačítko výše - nebo v Home Assistant otevřete Marketplace (HACS), v nabídce pod třemi tečkami zvolte vlastní repozitáře (**Custom repositories**) a přidejte `https://github.com/somansch/netatmo_weather` jako integraci (**Integration**)
-2. Vyhledejte „Netatmo Weather Station“ a klikněte na stažení (**Download**)
+1. Klikněte na tlačítko výše, nebo v Home Assistantu otevřete Marketplace (HACS) a vyhledejte „Netatmo Weather Station“
+2. Klikněte na **Stáhnout**
 
 ## Ručně
 

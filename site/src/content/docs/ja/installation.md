@@ -15,12 +15,12 @@ Home Assistant **2026.9** 以降と、[自分専用の Netatmo アプリ](../net
 
 ## Marketplace (HACS)
 
-おすすめの方法です。Netatmo Weather Station が Marketplace の既定のリストに入るまでは、カスタムリポジトリとして追加します。
+推奨の方法です。Netatmo Weather StationはMarketplaceの既定のリストに入っています。MarketplaceはHome Assistant 2026.11に付属するストアで、それより前のバージョンではHACSです。リポジトリを追加する必要はありません。
 
 [![My Home Assistant で Marketplace のリポジトリを開く](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=somansch&repository=netatmo_weather&category=Integration)
 
-1. 上のボタンをクリックします。または、Home Assistant で Marketplace (HACS) を開き、3 点メニューからカスタムリポジトリ (**Custom repositories**) を選び、`https://github.com/somansch/netatmo_weather` を種類「統合」(**Integration**) として追加します
-2. 「Netatmo Weather Station」を検索し、ダウンロード (**Download**) をクリックします
+1. 上のボタンをクリックするか、Home AssistantでMarketplace (HACS) を開いて「Netatmo Weather Station」を検索します
+2. **ダウンロード** をクリックします
 
 ## 手動
 

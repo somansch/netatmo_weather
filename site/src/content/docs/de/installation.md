@@ -15,12 +15,12 @@ Zwei Dinge in einem Download:
 
 ## Marketplace (HACS)
 
-Der empfohlene Weg. Bis Netatmo Weather Station in der Standardliste des Marketplace steht, füge es als benutzerdefiniertes Repository hinzu:
+Der empfohlene Weg. Netatmo Weather Station steht in der Standardliste des Marketplace – des Stores, den Home Assistant 2026.11 mitbringt, HACS in früheren Versionen –, es ist also kein Repository hinzuzufügen:
 
 [![Marketplace-Repository in My Home Assistant öffnen](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=somansch&repository=netatmo_weather&category=Integration)
 
-1. Klicke auf die Schaltfläche oben – oder öffne den Marketplace (HACS) in Home Assistant, wähle über die drei Punkte die benutzerdefinierten Repositories und füge `https://github.com/somansch/netatmo_weather` als **Integration** hinzu
-2. Suche nach „Netatmo Weather Station“ und lade es herunter
+1. Klicke auf den Knopf oben, oder öffne den Marketplace (HACS) in Home Assistant und suche nach „Netatmo Weather Station“
+2. Klicke auf **Herunterladen**
 
 ## Manuell
 

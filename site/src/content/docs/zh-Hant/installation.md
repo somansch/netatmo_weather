@@ -15,12 +15,12 @@ description: "透過 Marketplace (HACS) 或手動安裝整合。"
 
 ## Marketplace (HACS)
 
-建議的方式。在 Netatmo Weather Station 進入 Marketplace 的預設清單之前，請把它新增為自訂儲存庫：
+建議的方式。Netatmo Weather Station 在 Marketplace 的預設清單中——也就是 Home Assistant 2026.11 內建的商店，較舊的版本則是 HACS——因此不必新增儲存庫：
 
 [![在 My Home Assistant 上開啟 Marketplace 儲存庫](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=somansch&repository=netatmo_weather&category=Integration)
 
-1. 點擊上方的按鈕，或在 Home Assistant 中開啟 Marketplace (HACS)，從三個點的選單選擇**自訂儲存庫 (Custom repositories)**，並把 `https://github.com/somansch/netatmo_weather` 新增為**整合 (Integration)**
-2. 搜尋「Netatmo Weather Station」並點擊**下載 (Download)**
+1. 點擊上方按鈕，或在 Home Assistant 中開啟 Marketplace (HACS) 並搜尋「Netatmo Weather Station」
+2. 點擊 **下載**
 
 ## 手動
 

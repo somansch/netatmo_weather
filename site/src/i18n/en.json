@@ -116,7 +116,7 @@
       ],
       [
         "Install the integration",
-        "Through the Marketplace (HACS) as a custom repository, or by hand."
+        "Through the Marketplace (HACS), where it is in the default list, or by hand."
       ],
       [
         "Add the integration",
